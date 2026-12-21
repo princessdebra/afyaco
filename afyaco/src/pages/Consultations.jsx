@@ -6,6 +6,7 @@ import bannerImg from '../assets/banners/consultations.jpg';
 import { api, getCurrentMemberId } from '../api/client';
 import { fetchAppointments } from '../api/appointments';
 import RescheduleModal from '../components/RescheduleModal';
+import StartCallModal from '../components/StartCallModal';
 
 const FEAT_KEYS = ['video', 'chat', 'followup', 'history'];
 const FEATS = [['video', '', 'Video Consultation', 'See a doctor in real time'], ['chat', 'violet', 'Chat Consultation', 'Get quick text-based advice'], ['users', 'blue', 'Follow-up Care', 'Track your recovery'], ['file', 'green', 'View History', 'Access past consultations']];
@@ -19,6 +20,7 @@ export default function Consultations() {
   const [rescheduling, setRescheduling] = useState(false);
   const [showReschedule, setShowReschedule] = useState(false);
   const [unreadChatCount, setUnreadChatCount] = useState(0);
+  const [callModalIntent, setCallModalIntent] = useState(null); // null | 'video' | 'chat'
   const ready = ok.every(Boolean);
   const navigate = useNavigate();
 
@@ -42,13 +44,19 @@ export default function Consultations() {
   const past = (appts?.past || []).filter((a) => a.type === 'Virtual' || a.status === 'cancelled');
 
   function handleJoin() {
-    if (next) navigate(`/portal/call/${next.id}`);
-    else navigate('/portal/find-care?category=telemedicine');
+    setCallModalIntent('video');
   }
 
   function handleChat() {
-    if (next) navigate(`/portal/chat/${next.id}`);
-    else navigate('/portal/find-care?category=telemedicine');
+    setCallModalIntent('chat');
+  }
+
+  // Distinct from the tile's handleJoin above: this is the "Join Call"
+  // button on an already-visible, already-identified upcoming appointment —
+  // the member can see exactly which doctor/time it is before clicking, so
+  // there's no ambiguity to resolve with the picker modal.
+  function joinUpcoming() {
+    if (next) navigate(`/portal/call/${next.id}`);
   }
 
   function handleFollowUp() {
@@ -100,7 +108,7 @@ export default function Consultations() {
                   <div className="datebox"><small>{next.m}</small><b>{next.d}</b><small>{next.t}</small></div>
                   <span className="avatar">{initials(next.doc)}</span>
                   <div className="grow"><b>{next.doc}</b><small>{next.spec} · {next.place}</small><span className="pill violet">Video Consultation</span> <span className="pill">{next.note}</span></div>
-                  <button className="btn primary sm" disabled={!ready} style={!ready ? { opacity: .5 } : null} onClick={handleJoin}>
+                  <button className="btn primary sm" disabled={!ready} style={!ready ? { opacity: .5 } : null} onClick={joinUpcoming}>
                     <Icon name="video" /> Join Call
                   </button>
                   <button className="btn sm" onClick={() => setShowReschedule(true)}>Reschedule</button>
@@ -135,6 +143,9 @@ export default function Consultations() {
           <div className="notice"><Icon name="alert" /><div>In an emergency call <b>0800 720 000</b> — don't wait for a video visit.</div></div>
         </aside>
       </div>
+      {callModalIntent && (
+        <StartCallModal intent={callModalIntent} past={past} onClose={() => setCallModalIntent(null)} />
+      )}
     </>
   );
 }

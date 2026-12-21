@@ -15,6 +15,11 @@ function toUiPrescription(r) {
     status: dispensed ? 'Completed' : 'Active',
     refills: dispensed ? `Dispensed ${fmtDate(r.fulfilment?.fulfilled_at)} · ${r.fulfilment?.provider_name || ''}` : r.fulfilment?.provider_name ? `Placed with ${r.fulfilment.provider_name}` : 'Not yet dispensed',
     auth: !r.requires_preauth ? 'Not required' : dispensed || r.fulfilment?.status === 'accepted' ? 'Approved' : 'Pre-authorisation submitted',
+    needsPharmacy: !r.fulfilment,
+    fulfilmentStatus: r.fulfilment?.status || null,
+    order: r.fulfilment ? { id: r.fulfilment.order_id, kind: 'pharmacy', status: r.fulfilment.status, provider_name: r.fulfilment.provider_name, provider_location: r.fulfilment.provider_location, delivery_address: r.fulfilment.delivery_address } : null,
+    external: Boolean(d.external_upload),
+    fileId: d.file_id || null,
   };
 }
 
@@ -44,6 +49,9 @@ function toUiLabTest(r) {
     lab: r.fulfilment?.provider_name || '—',
     status,
     resultRef: r.fulfilment?.result_ref || null,
+    needsCollectionChoice: !r.fulfilment,
+    collectionMethod: d.collection_method || null,
+    order: r.fulfilment ? { id: r.fulfilment.order_id, kind: 'laboratory', status: r.fulfilment.status, provider_name: r.fulfilment.provider_name, provider_location: r.fulfilment.provider_location, delivery_address: r.fulfilment.delivery_address } : null,
   };
 }
 

@@ -7,7 +7,7 @@ import { session } from '../api/client';
 const ROLE_LABEL = {
   member: 'Member',
   provider_participant: 'Provider staff',
-  minet_ops: 'MIP operations',
+  insurer_ops: 'Insurer operations',
   tenant_admin: 'Tenant admin',
   clinician: 'Clinician',
   pharmacy: 'Pharmacy',

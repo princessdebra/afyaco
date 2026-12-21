@@ -4,6 +4,7 @@ import Icon from '../../components/Icon';
 import { initials } from '../../components/Brand';
 import { api } from '../../api/client';
 import useWebRTC from '../../hooks/useWebRTC';
+import ClinicalActionsModal from '../../components/ClinicalActionsModal';
 
 function useElapsed(startedAt) {
   const [seconds, setSeconds] = useState(0);
@@ -34,6 +35,8 @@ export default function ProviderVideoCall() {
   const [camOn, setCamOn] = useState(true);
   const [ending, setEnding] = useState(false);
   const [startedAt, setStartedAt] = useState(null);
+  const [showActions, setShowActions] = useState(false);
+  const [actionDone, setActionDone] = useState('');
   const elapsed = useElapsed(startedAt);
 
   const { remoteStream, callState, diag } = useWebRTC(consultation?.id, localStream);
@@ -147,8 +150,25 @@ export default function ProviderVideoCall() {
             </div>
           </div>
         </div>
-        <button className="btn sm" style={{ background: 'transparent', color: '#fff', borderColor: 'rgba(255,255,255,.3)', flexShrink: 0, whiteSpace: 'nowrap' }} onClick={() => navigate('/provider/appointments')}><Icon name="x" /> Minimize</button>
+        <div style={{ display: 'flex', gap: 8, flexShrink: 0 }}>
+          <button className="btn sm" style={{ background: 'transparent', color: '#fff', borderColor: 'rgba(255,255,255,.3)', whiteSpace: 'nowrap' }} onClick={() => setShowActions(true)} disabled={!consultation}><Icon name="file" /> Clinical actions</button>
+          <button className="btn sm" style={{ background: 'transparent', color: '#fff', borderColor: 'rgba(255,255,255,.3)', whiteSpace: 'nowrap' }} onClick={() => navigate('/provider/appointments')}><Icon name="x" /> Minimize</button>
+        </div>
       </div>
+      {actionDone && (
+        <div className="notice ok" style={{ position: 'fixed', top: 70, right: 20, zIndex: 1500, maxWidth: 320 }}>
+          <Icon name="check" /><div>{actionDone}</div>
+          <button className="btn sm" onClick={() => setActionDone('')} aria-label="Dismiss"><Icon name="x" /></button>
+        </div>
+      )}
+      {showActions && (
+        <ClinicalActionsModal
+          consultationId={consultation?.id}
+          memberId={member?.id}
+          onClose={() => setShowActions(false)}
+          onDone={(msg) => { setShowActions(false); setActionDone(msg); }}
+        />
+      )}
       {diag && (
         <div style={{ position: 'absolute', top: 54, left: 8, zIndex: 5, fontSize: 9.5, fontFamily: 'monospace', background: 'rgba(0,0,0,.55)', color: '#9effc0', padding: '4px 7px', borderRadius: 6, lineHeight: 1.5 }}>
           path:{diag.path} sent:{diag.sendingFrames} decoded:{diag.recvFrames} bytes:{diag.recvBytes} lost:{diag.packetsLost}

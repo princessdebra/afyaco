@@ -31,8 +31,13 @@
         });
         setTimeout(function () {
           var root = document.getElementById('root');
-          if (root && !root.hasChildNodes()) show('Nothing rendered after 4s — React never mounted, no error was thrown. Likely a network/script-loading failure.');
-        }, 4000);
+          // 15s, not 4s: `vite dev` serves ~60 unbundled files per load, and
+          // over a tunnel (ngrok, etc.) each one pays real round-trip
+          // latency — a slow-but-working dev-mode load over a tunnel was
+          // previously misreported here as a failure. `npm run preview`
+          // (a built bundle) doesn't have this problem.
+          if (root && !root.hasChildNodes()) show('Nothing rendered after 15s — React never mounted, no error was thrown. Likely a network/script-loading failure.');
+        }, 15000);
       })();
     </script>
     <script type="module" src="/src/main.jsx"></script>

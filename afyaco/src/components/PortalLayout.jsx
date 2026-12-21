@@ -4,6 +4,7 @@ import { Brand } from './Brand';
 import UserMenu from './UserMenu';
 import NotificationBell from './NotificationBell';
 import ToastStack from './ToastStack';
+import WellnessWidget from './WellnessWidget';
 import useNotifications from '../hooks/useNotifications';
 
 const NAV = [
@@ -53,6 +54,7 @@ export default function PortalLayout() {
       </nav>
       <main className="main"><Outlet /></main>
       <ToastStack toasts={toasts} dismissToast={dismissToast} />
+      <WellnessWidget />
     </div>
   );
 }

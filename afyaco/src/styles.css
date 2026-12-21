@@ -25,7 +25,12 @@
 }
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
-html, body { overflow-x: hidden; max-width: 100%; }
+/* `clip`, not `hidden`. Both stop sideways overflow, but `hidden` turns the
+   body into a scroll container, and that silently kills `position: sticky`
+   for everything inside it — which is why the sidebar scrolled away despite
+   being sticky. `clip` creates no scroll container, so sticky keeps working.
+   The `hidden` line stays first as a fallback for browsers without `clip`. */
+html, body { overflow-x: hidden; overflow-x: clip; max-width: 100%; }
 body { margin: 0; font-family: var(--font); color: var(--navy); background: var(--bg); font-size: 14px; line-height: 1.5; -webkit-font-smoothing: antialiased; }
 h1, h2, h3, h4, p { margin: 0; }
 a { color: inherit; text-decoration: none; }
@@ -175,7 +180,9 @@ ul { margin: 0; padding: 0; list-style: none; }
 .avatar { width: 34px; height: 34px; border-radius: 50%; background: linear-gradient(135deg, var(--teal-primary), #3478d4); color: #fff; display: grid; place-items: center; font-weight: 700; font-size: 12px; flex: none; }
 .avatar.green { background: linear-gradient(160deg, #cfe9e4, #9ccfc6); }
 .user b { font-size: 12.5px; display: block; line-height: 1.2; } .user small { font-size: 10.5px; color: var(--muted); }
-.sidebar { background: #fff; border-right: 1px solid var(--border); padding: 16px 12px; display: flex; flex-direction: column; gap: 4px; position: sticky; top: 64px; height: calc(100vh - 64px); }
+/* Pinned under the topbar for the full viewport height. overflow-y lets the
+   nav scroll inside itself on a short screen instead of being cut off. */
+.sidebar { background: #fff; border-right: 1px solid var(--border); padding: 16px 12px; display: flex; flex-direction: column; gap: 4px; position: sticky; top: 64px; height: calc(100vh - 64px); overflow-y: auto; scrollbar-width: thin; }
 .sidebar a { display: flex; align-items: center; gap: 12px; padding: 10px 12px; border-radius: 10px; font-size: 13px; font-weight: 500; color: var(--slate); }
 .sidebar a .icon { font-size: 16px; }
 .sidebar a:hover { background: var(--bg); }
@@ -189,8 +196,8 @@ ul { margin: 0; padding: 0; list-style: none; }
 .banner .actions { display: flex; gap: 10px; margin-top: 18px; flex-wrap: wrap; }
 .banner .art { display: grid; place-items: center; font-size: 96px; color: rgba(0,127,115,.35); position: relative; }
 .banner .art .script { position: absolute; top: 0; right: 0; font-family: var(--script); font-size: 24px; color: var(--navy); line-height: 1.1; text-align: right; }
-.banner.photo { padding-right: 0; grid-template-columns: 1.15fr 1fr; }
-.banner.photo .art { margin: -36px 0 -36px 0; height: 220px; align-self: stretch; }
+.banner.photo { padding-right: 0; grid-template-columns: 1.2fr 1fr; }
+.banner.photo .art { margin: -36px 0; align-self: stretch; min-height: 220px; }
 .banner.photo .art .script { top: 24px; right: 28px; color: var(--navy); text-shadow: 0 1px 10px rgba(255,255,255,.5); }
 .banner .art-photo { width: 100%; height: 100%; min-height: 180px; object-fit: cover; }
 .banner.photo .art-photo {
@@ -289,10 +296,163 @@ ul { margin: 0; padding: 0; list-style: none; }
 .donut { width: 84px; height: 84px; border-radius: 50%; display: grid; place-items: center; background: conic-gradient(var(--teal-primary) calc(var(--v) * 1%), #e8eef3 0); } .donut div { width: 66px; height: 66px; border-radius: 50%; background: #fff; display: grid; place-items: center; text-align: center; font-size: 22px; font-weight: 800; line-height: 1; } .donut small { display: block; font-size: 10px; font-weight: 500; color: var(--muted); }
 .vitals { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; } .vitals .card { padding: 14px; } .vitals b { font-size: 22px; } .vitals small { font-size: 10px; color: var(--muted); display: block; }
 .line { width: 100%; height: 130px; }
-.banner.photo { grid-template-columns: 1.2fr 1fr; }
 .rowitem { display: flex; gap: 14px; align-items: center; padding: 14px; border: 1px solid var(--border); border-radius: 12px; margin-bottom: 10px; background: #fff; flex-wrap: wrap; } .rowitem .grow { flex: 1; min-width: 160px; } .rowitem b { font-size: 13px; } .rowitem small { display: block; font-size: 11px; color: var(--slate); }
 .amount { background: var(--teal-pale); border: 1px solid var(--teal-soft); border-radius: 12px; padding: 14px 18px; text-align: right; } .amount b { font-size: 28px; color: var(--navy); display: block; }
 .total td { font-weight: 700; background: var(--bg); }
 .cr { color: var(--green); }
+@media (max-width: 860px) {
+  .banner.photo { padding: 28px 24px 0; }
+  .banner.photo .art { margin: 20px -24px 0; min-height: 0; height: 170px; align-self: auto; }
+  .banner.photo .art-photo { min-height: 0; border-radius: 0 0 20px 20px; mask-image: none; -webkit-mask-image: none; }
+  .banner.photo .art .script { display: none; }
+}
 @media (max-width: 1100px) { .statrow, .cat, .vitals { grid-template-columns: repeat(2, 1fr); } .docgrid { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 860px) { .statrow, .cat, .vitals, .docgrid, .kv { grid-template-columns: 1fr; } }
+
+/* ---- Clinical Actions modal ---- */
+.ca-overlay { position: fixed; inset: 0; background: rgba(15, 30, 28, .45); display: grid; place-items: center; z-index: 2000; padding: 16px; }
+/* Explicit text color, deliberately — this modal gets mounted from the
+   Video Call page too, whose root sets color:#fff for its own dark UI;
+   without this, unstyled headings here would silently inherit white text
+   on this modal's white background. Never rely on inheriting from whatever
+   page happens to open this. */
+.ca-modal { max-width: 740px; width: 100%; padding: 0; max-height: 90vh; display: flex; flex-direction: column; background: #fff; color: var(--navy); border: 1px solid var(--border); border-radius: var(--r-card); box-shadow: var(--shadow-lg); }
+.ca-head { display: flex; align-items: center; justify-content: space-between; padding: 16px 20px; border-bottom: 1px solid var(--border); flex-shrink: 0; }
+.ca-head h3 { margin: 0; font-size: 16px; }
+.ca-close { border-radius: 50%; width: 36px; height: 36px; min-width: 36px; padding: 0; }
+
+/* Patient summary banner — sticky under the header, capped height */
+.ca-banner { padding: 14px 20px; border-bottom: 1px solid var(--border); background: var(--bg); flex-shrink: 0; position: sticky; top: 0; z-index: 2; }
+.ca-banner-top { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
+.ca-banner-name { font-weight: 700; font-size: 13.5px; color: var(--navy); max-width: 260px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ca-banner-sub { font-size: 11.5px; color: var(--slate); }
+.ca-chip-groups { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px 20px; }
+.ca-chip-group { display: flex; gap: 8px; min-width: 0; }
+.ca-chip-label { flex: none; width: 66px; font-size: 10px; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--slate); padding-top: 3px; }
+.ca-chip-list { display: flex; flex-wrap: wrap; gap: 5px; min-width: 0; align-items: center; }
+.ca-chip { display: inline-flex; align-items: center; gap: 4px; max-width: 140px; padding: 2px 9px; border-radius: var(--r-pill); font-size: 10.5px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ca-chip.allergy { background: #fbe8e8; color: #a3242a; }
+.ca-chip.condition { background: #eef2f6; color: var(--slate); }
+.ca-chip.more { background: transparent; border: 1px dashed var(--border); color: var(--slate); cursor: pointer; }
+.ca-chip-none { font-size: 11px; color: var(--slate); }
+
+/* Tabs as a real tablist */
+.ca-tablist { display: flex; gap: 4px; padding: 10px 20px 0; border-bottom: 1px solid var(--border); flex-shrink: 0; }
+.ca-tab { position: relative; background: none; border: 0; padding: 10px 16px; font-size: 13px; font-weight: 700; color: var(--slate); border-bottom: 2.5px solid transparent; margin-bottom: -1px; display: inline-flex; align-items: center; gap: 7px; border-radius: 6px 6px 0 0; }
+.ca-tab:hover { color: var(--teal-deep); background: var(--teal-pale); }
+.ca-tab[aria-selected="true"] { color: var(--teal-deep); border-color: var(--teal-primary); }
+.ca-tab-count { background: var(--teal-deep); color: #fff; font-size: 10px; font-weight: 700; min-width: 16px; height: 16px; border-radius: 9px; display: inline-grid; place-items: center; padding: 0 4px; }
+
+/* Scrollable body with slim scrollbar + fade at the scroll edges */
+.ca-body { padding: 20px 20px 28px; overflow-y: auto; flex: 1; scrollbar-width: thin; scrollbar-color: var(--border) transparent; background:
+  linear-gradient(#fff 30%, rgba(255,255,255,0)) local, linear-gradient(rgba(255,255,255,0), #fff 70%) local,
+  linear-gradient(rgba(16,42,67,.08), rgba(16,42,67,0)) scroll, linear-gradient(rgba(16,42,67,0), rgba(16,42,67,.08)) scroll;
+  background-repeat: no-repeat; background-size: 100% 24px, 100% 24px, 100% 10px, 100% 10px; background-position: 0 0, 0 100%, 0 0, 0 100%; }
+.ca-body::-webkit-scrollbar { width: 8px; }
+.ca-body::-webkit-scrollbar-thumb { background: var(--border); border-radius: 8px; }
+.ca-body::-webkit-scrollbar-track { background: transparent; }
+
+.ca-footer { display: flex; align-items: center; justify-content: space-between; padding: 14px 20px; border-top: 1px solid var(--border); flex-shrink: 0; gap: 10px; flex-wrap: wrap; }
+.ca-footer-hint { font-size: 11.5px; color: var(--slate); }
+
+/* Basket mini-list, shown inline below each tab's form */
+.ca-basket { margin-top: 18px; border-top: 1px dashed var(--border); padding-top: 14px; }
+.ca-basket-title { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; color: var(--slate); margin-bottom: 8px; }
+.ca-basket-item { display: flex; align-items: center; gap: 10px; padding: 8px 10px; border: 1px solid var(--border); border-radius: 10px; margin-bottom: 6px; }
+.ca-basket-item small { display: block; color: var(--slate); }
+
+/* Blocking allergy alert in the Prescription tab */
+.ca-alert-block { border: 1.5px solid var(--red, #d64545); background: #fdeceb; border-radius: 12px; padding: 12px 14px; display: flex; gap: 10px; align-items: flex-start; }
+.ca-alert-block b { color: #a3242a; }
+
+/* ICD-11 combobox */
+.ca-combobox-list { border: 1px solid var(--border); border-radius: 10px; padding: 4px; max-height: 190px; overflow-y: auto; }
+.ca-combobox-option { width: 100%; text-align: left; border: 0; background: transparent; padding: 8px 10px; border-radius: 8px; display: block; }
+.ca-combobox-option:hover, .ca-combobox-option[aria-selected="true"] { background: var(--teal-pale); }
+.ca-icd-selected { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-radius: 12px; background: var(--teal-soft); border: 1px solid var(--teal-primary); }
+.ca-icd-code { font-family: ui-monospace, 'SF Mono', Consolas, monospace; font-size: 10.5px; font-weight: 700; background: #fff; color: var(--teal-deep); border-radius: var(--r-pill); padding: 2px 8px; flex: none; }
+.ca-icd-clear { margin-left: auto; border-radius: 50%; width: 28px; height: 28px; min-width: 28px; padding: 0; flex: none; }
+
+/* Custom checkbox — teal accent, 44px touch target, visible focus ring */
+.ca-check { display: flex; align-items: center; gap: 10px; min-height: 44px; font-size: 12.5px; cursor: pointer; }
+.ca-check input[type="checkbox"] { width: 18px; height: 18px; accent-color: var(--teal-primary); flex: none; }
+.ca-check input[type="checkbox"]:focus-visible { outline: 2px solid var(--teal-primary); outline-offset: 2px; }
+
+@media (prefers-reduced-motion: reduce) { .ca-modal, .ca-tab, .ca-chip { transition: none !important; animation: none !important; } }
+
+@media (max-width: 860px) {
+  .ca-overlay { padding: 0; }
+  .ca-modal { max-width: none; width: 100%; height: 100%; max-height: none; border-radius: 0; }
+  .ca-chip-groups { grid-template-columns: 1fr; }
+}
+
+
+/* ---- AI Health Tools ---- */
+.ai-tools ul, .ai-tools ol { list-style: revert; }
+.plan-form { background: var(--teal-pale); border-radius: 14px; padding: 14px; }
+.plan-inputs { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; background: var(--teal-pale); border-radius: 14px; padding: 10px 14px; font-size: 13px; }
+.plan-inputs span { flex: 1 1 220px; }
+.plan { margin-top: 16px; display: grid; gap: 14px; }
+.plan-head h4 { font-size: 18px; margin: 2px 0 4px; }
+.plan-head p { font-size: 13px; color: var(--slate); max-width: 70ch; }
+.plan-eyebrow { text-transform: uppercase; letter-spacing: .08em; font-size: 10.5px; font-weight: 700; color: var(--teal-deep); }
+.plan-adapted { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; margin-top: 8px; }
+.plan-days { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 2px; }
+.plan-days button { flex: 1 1 0; min-width: 150px; text-align: left; background: #fff; border: 1px solid var(--border); border-radius: 12px; padding: 10px 12px; cursor: pointer; font: inherit; }
+.plan-days button b { display: block; font-size: 13px; }
+.plan-days button small { display: block; font-size: 11.5px; color: var(--slate); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.plan-days button.on { border-color: var(--teal-primary); background: var(--teal-soft); box-shadow: inset 0 0 0 1px var(--teal-primary); }
+.plan-days button.on b { color: var(--teal-dark); }
+.plan-bookend { display: flex; gap: 10px; align-items: baseline; font-size: 12.5px; color: var(--slate); border-left: 3px solid var(--teal-soft); padding: 2px 0 2px 10px; }
+.plan-bookend b { color: var(--teal-deep); font-size: 11px; text-transform: uppercase; letter-spacing: .06em; white-space: nowrap; }
+.plan-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 12px; }
+.plan-ex { border: 1px solid var(--border); border-radius: 14px; padding: 14px; display: flex; flex-direction: column; gap: 8px; background: #fff; min-width: 0; }
+.plan-ex header { display: flex; align-items: center; gap: 8px; }
+.plan-ex header b { font-size: 14px; min-width: 0; }
+.plan-num { flex: 0 0 24px; height: 24px; border-radius: 50%; background: var(--teal-soft); color: var(--teal-dark); font-size: 12px; font-weight: 700; display: grid; place-items: center; }
+.plan-dose { display: flex; align-items: baseline; gap: 6px 12px; flex-wrap: wrap; }
+.plan-dose b { font-size: 20px; letter-spacing: -.01em; }
+.plan-dose span { font-size: 12px; color: var(--slate); }
+.plan-ex p { font-size: 12.5px; color: var(--slate); }
+.plan-ex p b { color: inherit; font-weight: 700; }
+.plan-ex footer { display: flex; align-items: center; justify-content: space-between; gap: 8px; flex-wrap: wrap; margin-top: auto; padding-top: 8px; border-top: 1px solid var(--border); }
+.plan-link { background: none; border: 0; padding: 4px 0; font: inherit; font-size: 12.5px; font-weight: 600; color: var(--teal-deep); cursor: pointer; display: inline-flex; align-items: center; gap: 6px; }
+.plan-link:hover { text-decoration: underline; }
+.plan-notes { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 12px; }
+.plan-notes > div { background: var(--bg); border-radius: 14px; padding: 14px; font-size: 12.5px; }
+.plan-notes b { display: block; font-size: 13px; margin-bottom: 6px; }
+.plan-notes ul { padding-left: 18px; margin: 0; }
+.plan-notes li { margin-bottom: 4px; }
+
+.kpi-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
+.kpi { border: 1px solid var(--border); border-radius: 14px; padding: 12px 14px; background: #fff; min-width: 0; }
+.kpi > small { display: block; font-size: 11.5px; color: var(--slate); }
+.kpi > b { display: block; font-size: 26px; line-height: 1.2; letter-spacing: -.01em; font-variant-numeric: tabular-nums; }
+.kpi > b span { font-size: 13px; font-weight: 500; color: var(--slate); }
+.bmi-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 5px; }
+.bmi { margin: 26px 2px 4px; }
+.bmi-track { position: relative; display: flex; gap: 2px; height: 10px; }
+.bmi-track i { flex-basis: 0; border-radius: 3px; }
+.bmi-track i:first-child { border-radius: 5px 3px 3px 5px; }
+.bmi-track i:nth-last-child(2) { border-radius: 3px 5px 5px 3px; }
+.bmi-marker { position: absolute; top: -5px; width: 6px; height: 20px; margin-left: -3px; border-radius: 3px; background: var(--navy); box-shadow: 0 0 0 2px #fff; }
+.bmi-marker em { position: absolute; bottom: 22px; left: 50%; transform: translateX(-50%); font-style: normal; font-size: 11.5px; font-weight: 700; color: var(--navy); white-space: nowrap; }
+.bmi-labels { display: flex; gap: 2px; margin-top: 8px; }
+.bmi-labels span { flex-basis: 0; min-width: 0; font-size: 11.5px; color: var(--slate); }
+.bmi-labels span.on { color: var(--navy); font-weight: 700; }
+.bmi-labels small { display: block; font-size: 10.5px; font-weight: 400; color: var(--slate); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.progress-forms { display: grid; grid-template-columns: minmax(220px, 1fr) minmax(280px, 2fr); gap: 12px; margin-top: 16px; align-items: start; }
+@media (max-width: 760px) { .progress-forms { grid-template-columns: 1fr; } }
+.plan-form input, .plan-form select { background: #fff; }
+.coach-setup { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; align-items: start; }
+.ai-tools ol.coach-steps { list-style: none; margin: 0; padding: 0; counter-reset: step; display: grid; gap: 10px; }
+.coach-steps li { counter-increment: step; display: flex; gap: 12px; align-items: flex-start; border: 1px solid var(--border); border-radius: 14px; padding: 12px 14px; background: #fff; }
+.coach-steps li::before { content: counter(step); flex: 0 0 26px; height: 26px; border-radius: 50%; background: var(--teal-soft); color: var(--teal-dark); font-size: 12.5px; font-weight: 700; display: grid; place-items: center; }
+.coach-steps b { display: block; font-size: 13px; }
+.coach-steps span { font-size: 12.5px; color: var(--slate); }
+
+.ai-tools ol.coach-queue { list-style: none; margin: 8px 0 0; padding: 0; counter-reset: q; display: grid; gap: 6px; }
+.coach-queue li { counter-increment: q; display: flex; align-items: center; gap: 10px; background: #fff; border: 1px solid var(--border); border-radius: 10px; padding: 8px 10px; }
+.coach-queue li::before { content: counter(q); flex: 0 0 22px; height: 22px; border-radius: 50%; background: var(--teal-soft); color: var(--teal-dark); font-size: 11.5px; font-weight: 700; display: grid; place-items: center; }
+.coach-queue b { display: block; font-size: 13px; }
+.coach-queue small { font-size: 11.5px; color: var(--slate); }

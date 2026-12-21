@@ -28,9 +28,13 @@ import ProviderChat from './pages/provider/Chat';
 import ProviderDashboard from './pages/provider/Dashboard';
 import ProviderClaims from './pages/provider/Claims';
 import ProviderVideoCall from './pages/provider/VideoCall';
+import ProviderOrderInquiries from './pages/provider/OrderInquiries';
 import VideoCall from './pages/VideoCall';
 import ChatConsultation from './pages/ChatConsultation';
 import Notifications from './pages/Notifications';
+import ProviderWellnessFlags from './pages/provider/WellnessFlags';
+import ProviderWellnessSupport from './pages/provider/WellnessSupport';
+import ProviderContentReview from './pages/provider/ContentReview';
 import { FACILITY_ROLES, MEMBER_ROLES } from './constants/roles';
 
 createRoot(document.getElementById('root')).render(
@@ -66,6 +70,10 @@ createRoot(document.getElementById('root')).render(
           <Route path="chat/:appointmentId" element={<ProviderChat />} />
           <Route path="call/:appointmentId" element={<ProviderVideoCall />} />
           <Route path="hospital/encounter" element={<ProviderHospitalEncounter />} />
+          <Route path="orders" element={<ProviderOrderInquiries />} />
+          <Route path="wellness-flags/:conversationId" element={<ProviderWellnessFlags />} />
+          <Route path="wellness-support" element={<ProviderWellnessSupport />} />
+          <Route path="content-review" element={<ProviderContentReview />} />
           <Route path="notifications" element={<Notifications />} />
           <Route path="support" element={<Support />} />
         </Route>

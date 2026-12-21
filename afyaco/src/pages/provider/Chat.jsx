@@ -5,6 +5,7 @@ import { initials } from '../../components/Brand';
 import ConversationList from '../../components/ConversationList';
 import { api } from '../../api/client';
 import useChatRoom from '../../hooks/useChatRoom';
+import ClinicalActionsModal from '../../components/ClinicalActionsModal';
 
 function fmtTime(d) {
   return d.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' });
@@ -19,6 +20,8 @@ export default function ProviderChat() {
   const [setupError, setSetupError] = useState('');
   const [draft, setDraft] = useState('');
   const [ending, setEnding] = useState(false);
+  const [showActions, setShowActions] = useState(false);
+  const [actionDone, setActionDone] = useState('');
   const listEndRef = useRef(null);
   const textareaRef = useRef(null);
 
@@ -120,8 +123,25 @@ export default function ProviderChat() {
             <small className="slate" style={{ fontSize: 11 }}>{member?.scheme || 'Member'} · <span style={{ color: connected ? '#2ecc71' : 'var(--muted)' }}>{connected ? 'Connected' : 'Connecting…'}</span></small>
           </div>
         </div>
-        <button className="btn sm" onClick={handleEnd} disabled={ending}><Icon name="x" /> {ending ? 'Ending…' : 'End Consultation'}</button>
+        <div style={{ display: 'flex', gap: 8 }}>
+          <button className="btn sm" onClick={() => setShowActions(true)} disabled={!consultation}><Icon name="file" /> Clinical actions</button>
+          <button className="btn sm" onClick={handleEnd} disabled={ending}><Icon name="x" /> {ending ? 'Ending…' : 'End Consultation'}</button>
+        </div>
       </div>
+      {actionDone && (
+        <div className="notice ok" style={{ position: 'fixed', top: 70, right: 20, zIndex: 1500, maxWidth: 320 }}>
+          <Icon name="check" /><div>{actionDone}</div>
+          <button className="btn sm" onClick={() => setActionDone('')} aria-label="Dismiss"><Icon name="x" /></button>
+        </div>
+      )}
+      {showActions && (
+        <ClinicalActionsModal
+          consultationId={consultation?.id}
+          memberId={member?.id}
+          onClose={() => setShowActions(false)}
+          onDone={(msg) => { setShowActions(false); setActionDone(msg); }}
+        />
+      )}
 
       <div style={{ overflowY: 'auto', padding: '20px 16%' }}>
         {(setupError || error) && <div className="notice"><Icon name="alert" /><div>{setupError || error}</div></div>}

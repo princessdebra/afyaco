@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react';
-import { useNavigate, useParams } from 'react-router-dom';
+import { useNavigate, useParams, useSearchParams } from 'react-router-dom';
 import Icon from '../components/Icon';
 import { initials } from '../components/Brand';
 import ConversationList from '../components/ConversationList';
@@ -15,11 +15,12 @@ function fmtTime(d) {
 export default function ChatConsultation() {
   const { appointmentId } = useParams();
   const navigate = useNavigate();
+  const [searchParams] = useSearchParams();
   const [provider, setProvider] = useState(null);
   const [consultation, setConsultation] = useState(null);
   const [conversations, setConversations] = useState(null);
   const [setupError, setSetupError] = useState('');
-  const [draft, setDraft] = useState('');
+  const [draft, setDraft] = useState(() => searchParams.get('draft') === 'callback' ? "Hi, I'd like to request a callback when you're free — please call me back when you can." : '');
   const [recording, setRecording] = useState(false);
   const [micLang, setMicLang] = useState('en-US');
   const [micError, setMicError] = useState('');

@@ -5,6 +5,8 @@ import { Banner, StatRow } from '../components/Brand';
 import bannerImg from '../assets/banners/lab-tests.jpg';
 import { fetchLabTests } from '../api/recommendations';
 import { api, getCurrentMemberId } from '../api/client';
+import ProviderPickerModal from '../components/ProviderPickerModal';
+import OrderInquiryModal from '../components/OrderInquiryModal';
 
 const POPULAR = [['Complete Blood Count (CBC)', 1200], ['Lipid Profile', 1800], ['Thyroid Function Test (TFT)', 2500], ['HbA1c (Diabetes)', 1500], ['Vitamin D', 3000]];
 const HOW = [['Book Test', 'Choose a test and select a lab or collection time.'], ['Visit Lab', 'Go to the partnered lab or collect a home sample.'], ['Get Results', 'Results are uploaded securely to your profile.'], ['Take Action', 'Share with your doctor or book a follow-up consultation.']];
@@ -17,6 +19,9 @@ export default function LabTests() {
   const [showBook, setShowBook] = useState(false);
   const [testName, setTestName] = useState(POPULAR[0][0]);
   const [labId, setLabId] = useState('');
+  const [collecting, setCollecting] = useState(null); // { id, method } | null
+  const [fulfilling, setFulfilling] = useState(false);
+  const [inquiryOrder, setInquiryOrder] = useState(null);
 
   async function load() {
     try {
@@ -46,6 +51,20 @@ export default function LabTests() {
       setError(err.message || 'Could not book this lab test.');
     } finally {
       setBooking(false);
+    }
+  }
+
+  async function handleChooseLab(providerId, address) {
+    if (!collecting) return;
+    setFulfilling(true);
+    try {
+      await api.fulfilRecommendation(collecting.id, { provider_id: providerId, collection_method: collecting.method, delivery_address: address });
+      setCollecting(null);
+      await load();
+    } catch (err) {
+      setError(err.message || 'Could not place this order.');
+    } finally {
+      setFulfilling(false);
     }
   }
 
@@ -94,7 +113,19 @@ export default function LabTests() {
               <tbody>{all.map((t) => (
                 <tr key={t.id}><td><b>{t.name}</b><small>{t.sub}</small></td><td>{t.date}</td><td>{t.lab}</td>
                   <td><span className={`pill ${t.status === 'Completed' ? '' : 'orange'}`}>{t.status}</span></td>
-                  <td>{t.status === 'Completed' ? <Link className="link" to={`/portal/lab-tests/${t.ref || t.id}`}>View Results →</Link> : <span className="muted">Awaiting approval</span>}</td></tr>
+                  <td>
+                    {t.needsCollectionChoice ? (
+                      <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap' }}>
+                        <button className="btn sm" onClick={() => setCollecting({ id: t.id, method: 'physical' })}>Visit a lab</button>
+                        <button className="btn sm" onClick={() => setCollecting({ id: t.id, method: 'home_pickup' })}>Home pickup</button>
+                      </div>
+                    ) : (
+                      <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap', alignItems: 'center' }}>
+                        {t.status === 'Completed' ? <Link className="link" to={`/portal/lab-tests/${t.ref || t.id}`}>View Results →</Link> : <span className="muted">Awaiting approval</span>}
+                        {t.order && <button className="btn sm" onClick={() => setInquiryOrder(t.order)}><Icon name="chat" /> Ask</button>}
+                      </div>
+                    )}
+                  </td></tr>
               ))}</tbody>
             </table>
             </div>
@@ -108,6 +139,19 @@ export default function LabTests() {
             {POPULAR.map(([n, p]) => <div className="list-row" key={n} style={{ padding: '10px 0' }}><span className="tile-icon violet"><Icon name="flask" /></span><div className="grow"><b>{n}</b><small>KES {p.toLocaleString()}</small></div><Icon name="arrow" className="muted" /></div>)}</section>
         </aside>
       </div>
+      )}
+      {collecting && (
+        <ProviderPickerModal
+          title={collecting.method === 'home_pickup' ? 'Choose a lab for your home sample pickup' : 'Choose a lab to visit'}
+          providerType="laboratory"
+          requireAddress={collecting.method === 'home_pickup'}
+          busy={fulfilling}
+          onConfirm={handleChooseLab}
+          onClose={() => setCollecting(null)}
+        />
+      )}
+      {inquiryOrder && (
+        <OrderInquiryModal order={inquiryOrder} myRole="member" onClose={() => setInquiryOrder(null)} />
       )}
     </>
   );

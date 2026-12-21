@@ -14,4 +14,14 @@ export default defineConfig({
     },
     allowedHosts: true,
   },
+  // The built, bundled app (a few files instead of dev mode's 70+ unbundled
+  // ones, and no reload-on-edit). This is what ../share.ps1 puts behind ngrok;
+  // it has its own port so `npm run dev` can keep running on 5173.
+  preview: {
+    port: 4173,
+    proxy: {
+      '/api': { target: 'http://localhost:8200', changeOrigin: true, ws: true },
+    },
+    allowedHosts: true,
+  },
 });

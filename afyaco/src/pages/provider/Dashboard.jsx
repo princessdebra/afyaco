@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, Navigate } from 'react-router-dom';
 import Icon from '../../components/Icon';
 import { initials } from '../../components/Brand';
 import { api, session } from '../../api/client';
@@ -15,12 +15,16 @@ function fmtTime(iso) {
 }
 
 export default function ProviderDashboard() {
+  const isPharmacyOrLab = session.role === 'pharmacy' || session.role === 'laboratory';
   const [pending, setPending] = useState(null);
   const [confirmed, setConfirmed] = useState(null);
   const [members, setMembers] = useState({});
   const [error, setError] = useState('');
 
   useEffect(() => {
+    // This dashboard is built around clinician data (appointments, patients)
+    // — pharmacy/lab staff have their own home (order inquiries) instead.
+    if (isPharmacyOrLab) return;
     let cancelled = false;
     (async () => {
       try {
@@ -40,7 +44,9 @@ export default function ProviderDashboard() {
       }
     })();
     return () => { cancelled = true; };
-  }, []);
+  }, [isPharmacyOrLab]);
+
+  if (isPharmacyOrLab) return <Navigate to="/provider/orders" replace />;
 
   const todaysAppts = (confirmed || []).filter((a) => isToday(a.scheduled_at)).sort((a, b) => new Date(a.scheduled_at) - new Date(b.scheduled_at));
 
