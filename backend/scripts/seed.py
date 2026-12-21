@@ -15,6 +15,7 @@ from app.core.db import SessionLocal
 from app.core.security import hash_password
 from app.models.appointment import Appointment, AppointmentMode, AppointmentStatus
 from app.models.claim import Claim, ClaimStatus
+from app.models.clinical import AllergySeverity, ConditionStatus, MemberAllergy, MemberCondition
 from app.models.consultation import ClinicalRecommendation, Consultation, ConsultationStatus, RecommendationKind
 from app.models.fulfilment import FulfilmentKind, FulfilmentOrder, FulfilmentStatus
 from app.models.member import Member, MemberStatus
@@ -190,7 +191,7 @@ def seed_jubilee(db) -> None:
     print("jubilee providers:")
     dr_mugo = get_or_create_provider(db, tenant.id, "JUB-PRV-001", name="Dr. Felix Mugo", type=ProviderType.CLINICIAN, specialties=["General Physician"], location="Jubilee Medical Centre, Westlands", telemedicine_capable=True, integration_level=IntegrationLevel.PORTAL)
     dr_wafula = get_or_create_provider(db, tenant.id, "JUB-PRV-002", name="Dr. Esther Wafula", type=ProviderType.CLINICIAN, specialties=["Paediatrician"], location="MP Shah Hospital, Parklands", telemedicine_capable=False, integration_level=IntegrationLevel.DIRECT_API)
-    get_or_create_provider(db, tenant.id, "JUB-PRV-003", name="Dr. Brian Kiptoo", type=ProviderType.CLINICIAN, specialties=["Orthopedic Surgeon"], location="Karen Hospital", telemedicine_capable=True, integration_level=IntegrationLevel.MINET_ASSISTED)
+    get_or_create_provider(db, tenant.id, "JUB-PRV-003", name="Dr. Brian Kiptoo", type=ProviderType.CLINICIAN, specialties=["Orthopedic Surgeon"], location="Karen Hospital", telemedicine_capable=True, integration_level=IntegrationLevel.INSURER_ASSISTED)
 
     mp_shah = get_or_create_provider(db, tenant.id, "JUB-FAC-001", name="MP Shah Hospital", type=ProviderType.FACILITY, specialties=["Hospital"], location="Parklands", integration_level=IntegrationLevel.DIRECT_API, latitude=-1.2672, longitude=36.8171, geofence_meters=350)
     mp_shah.latitude, mp_shah.longitude, mp_shah.geofence_meters = -1.2672, 36.8171, 350
@@ -226,6 +227,13 @@ def seed_jubilee(db) -> None:
     print("jubilee claims:")
     get_or_create_claim(db, tenant.id, principal.id, "JUB-CLM-5001", appointment_id=jappt1.id, status=ClaimStatus.APPROVED, lines=[{"provider": "Jubilee Medical Centre", "service": "Teleconsultation", "amount": 2500, "covered": 2500, "member": 0}], submitted_at=now - timedelta(days=4))
     get_or_create_claim(db, tenant.id, principal.id, "JUB-CLM-5002", status=ClaimStatus.IN_REVIEW, lines=[{"provider": "Mediplus Pharmacy", "service": "Pharmacy", "amount": 1200, "covered": 1080, "member": 120}], submitted_at=now - timedelta(days=4))
+
+
+# The demo-sample ICD-11 seeding that used to live here (35 codes recalled
+# from general knowledge, not verified against WHO) has been replaced
+# entirely — see scripts/seed_icd11.py, which crawls the real WHO ICD-11
+# MMS linearization from a self-hosted WHO ICD-API container. Run that
+# script separately; it's not part of this file's idempotent demo-data path.
 
 
 def main() -> None:
@@ -276,8 +284,10 @@ def main() -> None:
                 external_ref=MEMBER_REF,
                 full_name="John Mwangi",
                 is_principal=True,
+                sex="male",
                 scheme="Minet Comprehensive Executive",
                 plan="POL-MIN-884270",
+                date_of_birth=date(1990, 5, 14),
                 status=MemberStatus.ACTIVE,
                 coverage_start=date(2026, 1, 1),
                 coverage_end=date(2026, 12, 31),
@@ -288,6 +298,10 @@ def main() -> None:
             db.flush()
             print(f"created member: {principal.full_name} ({principal.id})")
         else:
+            if principal.date_of_birth is None:
+                principal.date_of_birth = date(1990, 5, 14)
+            if principal.sex is None:
+                principal.sex = "male"
             print(f"member already exists: {principal.full_name}")
 
         member_user = db.query(User).filter(User.tenant_id == tenant.id, User.email == "member@minet.test").first()
@@ -305,17 +319,34 @@ def main() -> None:
         else:
             print("user already exists: member@minet.test")
 
+        # Demo clinical context for John Mwangi, so Clinical Actions has
+        # something real to show a clinician rather than an empty panel.
+        if not db.query(MemberAllergy).filter(MemberAllergy.member_id == principal.id).first():
+            db.add(MemberAllergy(
+                tenant_id=tenant.id, member_id=principal.id, substance="Penicillin",
+                reaction="Hives, swelling", severity=AllergySeverity.SEVERE, confirmed=True,
+            ))
+            db.add(MemberAllergy(
+                tenant_id=tenant.id, member_id=principal.id, substance="Sulfa drugs",
+                reaction="Rash", severity=AllergySeverity.MODERATE, confirmed=False,
+            ))
+            print("  seeded allergies for John Mwangi")
+        if not db.query(MemberCondition).filter(MemberCondition.member_id == principal.id).first():
+            db.add(MemberCondition(tenant_id=tenant.id, member_id=principal.id, name="Hypertension", status=ConditionStatus.ACTIVE))
+            db.add(MemberCondition(tenant_id=tenant.id, member_id=principal.id, name="Seasonal allergic rhinitis", status=ConditionStatus.ACTIVE))
+            print("  seeded conditions for John Mwangi")
+
         print("dependants:")
         get_or_create_dependant(db, tenant.id, principal, "DEP-001234", full_name="Brian Mwangi", relationship_to_principal="Son", date_of_birth=date(2017, 3, 1), status=MemberStatus.ACTIVE)
         get_or_create_dependant(db, tenant.id, principal, "DEP-001235", full_name="Amina Mwangi", relationship_to_principal="Daughter", date_of_birth=date(2011, 6, 1), status=MemberStatus.ACTIVE)
         get_or_create_dependant(db, tenant.id, principal, "DEP-001236", full_name="Grace Mwangi", relationship_to_principal="Spouse", date_of_birth=date(1991, 1, 1), status=MemberStatus.ACTIVE)
 
         print("providers:")
-        dr_amina = get_or_create_provider(db, tenant.id, "PRV-0001", name="Dr. Amina Njoroge", type=ProviderType.CLINICIAN, specialties=["General Physician"], location="Nairobi Health Labs", telemedicine_capable=True, integration_level=IntegrationLevel.MINET_ASSISTED)
+        dr_amina = get_or_create_provider(db, tenant.id, "PRV-0001", name="Dr. Amina Njoroge", type=ProviderType.CLINICIAN, specialties=["General Physician"], location="Nairobi Health Labs", telemedicine_capable=True, integration_level=IntegrationLevel.INSURER_ASSISTED)
         dr_peter = get_or_create_provider(db, tenant.id, "PRV-0002", name="Dr. Peter Otieno", type=ProviderType.CLINICIAN, specialties=["Cardiologist"], location="Aga Khan Hospital, Parklands", telemedicine_capable=False, integration_level=IntegrationLevel.PORTAL)
-        dr_lydia = get_or_create_provider(db, tenant.id, "PRV-0003", name="Dr. Lydia Kamau", type=ProviderType.CLINICIAN, specialties=["Dermatologist"], location="Teleconsultation", telemedicine_capable=True, integration_level=IntegrationLevel.MINET_ASSISTED)
+        dr_lydia = get_or_create_provider(db, tenant.id, "PRV-0003", name="Dr. Lydia Kamau", type=ProviderType.CLINICIAN, specialties=["Dermatologist"], location="Teleconsultation", telemedicine_capable=True, integration_level=IntegrationLevel.INSURER_ASSISTED)
         get_or_create_provider(db, tenant.id, "PRV-0004", name="Dr. Samuel Kiprop", type=ProviderType.CLINICIAN, specialties=["Paediatrician"], location="Westlands, Nairobi", telemedicine_capable=True, integration_level=IntegrationLevel.PORTAL)
-        get_or_create_provider(db, tenant.id, "PRV-0005", name="Dr. Halima Yusuf", type=ProviderType.CLINICIAN, specialties=["Gynaecologist"], location="Karen, Nairobi", telemedicine_capable=False, network_status="out_of_panel", integration_level=IntegrationLevel.MINET_ASSISTED)
+        get_or_create_provider(db, tenant.id, "PRV-0005", name="Dr. Halima Yusuf", type=ProviderType.CLINICIAN, specialties=["Gynaecologist"], location="Karen, Nairobi", telemedicine_capable=False, network_status="out_of_panel", integration_level=IntegrationLevel.INSURER_ASSISTED)
 
         aga_khan = get_or_create_provider(db, tenant.id, "FAC-0001", name="Aga Khan University Hospital", type=ProviderType.FACILITY, specialties=["Hospital"], location="Parklands", integration_level=IntegrationLevel.PORTAL, latitude=-1.2626, longitude=36.8172, geofence_meters=400)
         nairobi_hospital = get_or_create_provider(db, tenant.id, "FAC-0002", name="Nairobi Hospital", type=ProviderType.FACILITY, specialties=["Hospital"], location="Upper Hill", integration_level=IntegrationLevel.PORTAL, latitude=-1.2960, longitude=36.8110, geofence_meters=400)
@@ -348,6 +379,24 @@ def main() -> None:
         else:
             clinician_lydia.provider_id = dr_lydia.id
             print("user already exists: lydia@minet.test")
+
+        pharmacy_user = db.query(User).filter(User.tenant_id == tenant.id, User.email == "pharmacy@minet.test").first()
+        if pharmacy_user is None:
+            pharmacy_user = User(tenant_id=tenant.id, email="pharmacy@minet.test", password_hash=hash_password("ChangeMe123!"), role=UserRole.PHARMACY, full_name="Goodlife Pharmacy Staff", provider_id=goodlife.id)
+            db.add(pharmacy_user)
+            print("created user: pharmacy@minet.test / ChangeMe123! (pharmacy, linked to Goodlife Pharmacy)")
+        else:
+            pharmacy_user.provider_id = goodlife.id
+            print("user already exists: pharmacy@minet.test")
+
+        lab_user = db.query(User).filter(User.tenant_id == tenant.id, User.email == "lab@minet.test").first()
+        if lab_user is None:
+            lab_user = User(tenant_id=tenant.id, email="lab@minet.test", password_hash=hash_password("ChangeMe123!"), role=UserRole.LABORATORY, full_name="Lancet Kenya Laboratories Staff", provider_id=lancet.id)
+            db.add(lab_user)
+            print("created user: lab@minet.test / ChangeMe123! (laboratory, linked to Lancet Kenya Laboratories)")
+        else:
+            lab_user.provider_id = lancet.id
+            print("user already exists: lab@minet.test")
 
         print("appointments + consultations:")
         now = datetime.now(timezone.utc)

@@ -14,6 +14,7 @@ class ProviderOut(BaseModel):
     location: str | None
     telemedicine_capable: bool
     network_status: str
+    availability_status: str
     integration_level: IntegrationLevel
     latitude: float | None
     longitude: float | None

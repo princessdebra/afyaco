@@ -41,7 +41,7 @@ from sqlalchemy.orm import Session
 
 router = APIRouter(prefix="/identity", tags=["identity-assurance"])
 
-FACILITY_ROLES = (UserRole.PROVIDER_PARTICIPANT, UserRole.MINET_OPS, UserRole.TENANT_ADMIN)
+FACILITY_ROLES = (UserRole.PROVIDER_PARTICIPANT, UserRole.INSURER_OPS, UserRole.TENANT_ADMIN)
 
 
 def _decode_frames(frames_base64: list[str]) -> list[bytes]:

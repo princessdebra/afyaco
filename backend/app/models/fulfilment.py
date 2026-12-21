@@ -51,3 +51,7 @@ class FulfilmentOrder(IdMixin, TimestampMixin, Base):
     external_order_id: Mapped[str | None] = mapped_column(String(128), nullable=True)
     result_ref: Mapped[str | None] = mapped_column(String(255), nullable=True)  # pointer to secured result document
     fulfilled_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
+    # Free-text, member-supplied — for home lab sample pickup or medicine
+    # delivery. Used only to show a fixed point on the member-side map
+    # alongside the pharmacy/lab's own location; never geocoded server-side.
+    delivery_address: Mapped[str | None] = mapped_column(String(500), nullable=True)

@@ -14,7 +14,7 @@ from app.services.claims import submit_claim
 
 router = APIRouter(prefix="/claims", tags=["claims"])
 
-FACILITY_STAFF_ROLES = (UserRole.PROVIDER_PARTICIPANT, UserRole.CLINICIAN, UserRole.MINET_OPS, UserRole.TENANT_ADMIN)
+FACILITY_STAFF_ROLES = (UserRole.PROVIDER_PARTICIPANT, UserRole.CLINICIAN, UserRole.INSURER_OPS, UserRole.TENANT_ADMIN)
 PROVIDER_SCOPED_ROLES = (UserRole.PROVIDER_PARTICIPANT, UserRole.CLINICIAN)
 
 

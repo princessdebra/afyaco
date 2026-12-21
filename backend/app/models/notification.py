@@ -16,6 +16,9 @@ class NotificationType(str, enum.Enum):
     APPOINTMENT_CONFIRMED = "appointment_confirmed"
     APPOINTMENT_DECLINED = "appointment_declined"
     INCOMING_CALL = "incoming_call"
+    WELLNESS_CRISIS = "wellness_crisis"
+    WELLNESS_SUPPORT = "wellness_support"
+    WELLNESS_REMINDER = "wellness_reminder"
 
 
 class Notification(IdMixin, TimestampMixin, Base):

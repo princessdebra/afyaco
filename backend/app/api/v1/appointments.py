@@ -16,7 +16,7 @@ from app.services import audit
 from app.schemas.appointment import AppointmentCreate, AppointmentOut
 from app.services.appointments import book_appointment
 
-FACILITY_STAFF_ROLES = (UserRole.PROVIDER_PARTICIPANT, UserRole.CLINICIAN, UserRole.MINET_OPS, UserRole.TENANT_ADMIN)
+FACILITY_STAFF_ROLES = (UserRole.PROVIDER_PARTICIPANT, UserRole.CLINICIAN, UserRole.INSURER_OPS, UserRole.TENANT_ADMIN)
 # Roles scoped to only their own linked provider — ops/admin see the whole tenant.
 PROVIDER_SCOPED_ROLES = (UserRole.PROVIDER_PARTICIPANT, UserRole.CLINICIAN)
 

@@ -23,7 +23,9 @@ class IntegrationLevel(str, enum.Enum):
     DIRECT_API = "1_direct_api"
     PORTAL = "2_portal"
     ACTION_LINK = "3_action_link"
-    MINET_ASSISTED = "4_minet_assisted"
+    # The insurer's own ops staff manually assist — generic across every
+    # insurer tenant, never specific to one.
+    INSURER_ASSISTED = "4_insurer_assisted"
 
 
 class Provider(IdMixin, TimestampMixin, Base):
@@ -42,8 +44,12 @@ class Provider(IdMixin, TimestampMixin, Base):
     location: Mapped[str | None] = mapped_column(String(255), nullable=True)
     telemedicine_capable: Mapped[bool] = mapped_column(Boolean, default=False)
     network_status: Mapped[str] = mapped_column(String(32), default="panel")  # panel | out_of_panel
+    # Clinician-set, manual — "mid-surgery" isn't something we can detect, so
+    # this is just a toggle they flip themselves (brief: busy doctors should
+    # still be reachable via chat/callback instead of a dead-end call).
+    availability_status: Mapped[str] = mapped_column(String(16), default="available")  # available | unavailable
     integration_level: Mapped[IntegrationLevel] = mapped_column(
-        Enum(IntegrationLevel, name="integration_level"), default=IntegrationLevel.MINET_ASSISTED
+        Enum(IntegrationLevel, name="integration_level"), default=IntegrationLevel.INSURER_ASSISTED
     )
     is_active: Mapped[bool] = mapped_column(Boolean, default=True)
 

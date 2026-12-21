@@ -5,6 +5,7 @@ from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
 from app.api.v1.router import api_router
+from app.services.engagement import run_engagement_loop
 from app.services.reminders import run_reminder_loop
 
 logger = logging.getLogger("afyaco")
@@ -47,13 +48,15 @@ def warm_up_biometric_provider() -> None:
 @app.on_event("startup")
 async def start_reminder_loop() -> None:
     app.state.reminder_task = asyncio.create_task(run_reminder_loop())
+    app.state.engagement_task = asyncio.create_task(run_engagement_loop())
 
 
 @app.on_event("shutdown")
 async def stop_reminder_loop() -> None:
-    task = getattr(app.state, "reminder_task", None)
-    if task is not None:
-        task.cancel()
+    for name in ("reminder_task", "engagement_task"):
+        task = getattr(app.state, name, None)
+        if task is not None:
+            task.cancel()
 
 
 @app.get("/health")

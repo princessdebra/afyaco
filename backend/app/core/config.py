@@ -51,5 +51,48 @@ class Settings(BaseSettings):
     ollama_base_url: str = "http://host.docker.internal:11434"
     ollama_translate_model: str = "qwen2.5:1.5b"
 
+    # Where member-uploaded files (e.g. an external paper prescription) are
+    # written — must be a mounted volume (see docker-compose.yml) or uploads
+    # vanish on every container rebuild.
+    uploads_dir: str = "/app/uploads"
+    max_upload_bytes: int = 8 * 1024 * 1024
+
+    # XeAI Gateway (OpenAI-compatible LLM gateway) — powers the AI wellness
+    # chatbot (app/services/xeai_gateway.py). Base URL is an internal LAN
+    # address, safe to commit; the API key is a real secret and must only
+    # ever come from the environment — see .env.example.
+    xeai_gateway_base_url: str = "http://192.168.100.133:4000/v1"
+    xeai_gateway_api_key: str = ""
+    xeai_chat_model: str = "gpt-oss-20b"
+    xeai_embed_model: str = "nomic-embed-text"
+
+    # USDA FoodData Central (verified nutrition values for the food scanner).
+    # DEMO_KEY works but is limited to ~10 requests/hour — get a free real key
+    # at https://fdc.nal.usda.gov/api-key-signup and set USDA_FDC_API_KEY.
+    usda_fdc_api_key: str = "DEMO_KEY"
+
+    # Crisis-line numbers surfaced by the wellness chatbot's crisis flow
+    # (app/services/wellness_prompts.py). Only numbers that were actually
+    # verified against an official source belong here — see
+    # backend/docs/wellness-chatbot.md for how to add more once vetted.
+    # Response deadlines for human-support requests (minutes). Placeholders -
+    # set these to the service level the support team actually commits to.
+    support_sla_routine_minutes: int = 240
+    support_sla_urgent_minutes: int = 30
+    # Retention of wellness crisis transcripts. PLACEHOLDER period - set it to what your
+    # policy/counsel decides. Purging is OFF unless wellness_retention_enforce is true; with
+    # it off, the daily sweep only reports what it WOULD remove (audit log, action
+    # wellness.retention.dry_run).
+    crisis_transcript_retention_days: int = 365
+    # A crisis flag nobody has acknowledged this long after it was raised triggers an alert to the
+    # responders AND tenant admins, repeated hourly up to crisis_unreviewed_max_alerts. PLACEHOLDERS.
+    crisis_unreviewed_alert_minutes: int = 30
+    crisis_unreviewed_max_alerts: int = 4
+    wellness_retention_enforce: bool = False
+    wellness_retention_sweep_hour: int = 2  # East Africa Time
+    kenya_crisis_lines: list[dict] = [
+        {"name": "Kenya Red Cross", "number": "1199", "kind": "general_helpline"},
+    ]
+
 
 settings = Settings()

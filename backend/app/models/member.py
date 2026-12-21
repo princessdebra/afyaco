@@ -37,6 +37,7 @@ class Member(IdMixin, TimestampMixin, Base):
     )
     relationship_to_principal: Mapped[str | None] = mapped_column(String(64), nullable=True)
     date_of_birth: Mapped[date | None] = mapped_column(Date, nullable=True)
+    sex: Mapped[str | None] = mapped_column(String(16), nullable=True)  # free-text, as the adapter reports it
     scheme: Mapped[str | None] = mapped_column(String(255), nullable=True)
     plan: Mapped[str | None] = mapped_column(String(255), nullable=True)
     status: Mapped[MemberStatus] = mapped_column(Enum(MemberStatus, name="member_status"), default=MemberStatus.UNKNOWN)

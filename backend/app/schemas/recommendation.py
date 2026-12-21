@@ -8,11 +8,14 @@ from app.models.fulfilment import FulfilmentStatus
 
 
 class FulfilmentOut(BaseModel):
+    order_id: uuid.UUID
     status: FulfilmentStatus
     provider_name: str | None
+    provider_location: str | None = None
     external_order_id: str | None
     result_ref: str | None
     fulfilled_at: datetime | None
+    delivery_address: str | None = None
 
 
 class RecommendationOut(BaseModel):

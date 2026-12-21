@@ -1,0 +1,4776 @@
+{
+ "source": "Kenya Food Composition Tables 2018",
+ "publisher": "FAO / Government of Kenya",
+ "url": "https://openknowledge.fao.org/handle/20.500.14283/i8897en",
+ "basis": "per 100 g edible portion",
+ "foods": [
+  {
+   "code": "01001",
+   "name": "Amaranth, whole grain, dry, raw",
+   "kcal": 360.0,
+   "protein": 14.7,
+   "fat": 5.6,
+   "carbs": 59.2
+  },
+  {
+   "code": "010010",
+   "name": "Breakfast cereal, wheat biscuits, Weetabix type",
+   "kcal": 366.0,
+   "protein": 11.5,
+   "fat": 1.9,
+   "carbs": 70.7
+  },
+  {
+   "code": "01002",
+   "name": "Amaranth, whole grain, flour",
+   "kcal": 365.0,
+   "protein": 13.8,
+   "fat": 6.3,
+   "carbs": 59.6
+  },
+  {
+   "code": "01003",
+   "name": "Biscuit, Savoury",
+   "kcal": 492.0,
+   "protein": 6.6,
+   "fat": 24.9,
+   "carbs": 58.9
+  },
+  {
+   "code": "01004",
+   "name": "Biscuit, Sweet",
+   "kcal": 460.0,
+   "protein": 6.1,
+   "fat": 17.2,
+   "carbs": 69.3
+  },
+  {
+   "code": "01005",
+   "name": "Bread, Brown",
+   "kcal": 245.0,
+   "protein": 8.0,
+   "fat": 1.5,
+   "carbs": 46.9
+  },
+  {
+   "code": "01006",
+   "name": "Bread, Sweet",
+   "kcal": 368.0,
+   "protein": 8.3,
+   "fat": 14.4,
+   "carbs": 50.6
+  },
+  {
+   "code": "01007",
+   "name": "Bread, White",
+   "kcal": 249.0,
+   "protein": 7.7,
+   "fat": 1.9,
+   "carbs": 48.8
+  },
+  {
+   "code": "01008",
+   "name": "Breakfast cereal, flakes of corn, fortified (iron, thiamine, riboflavin, niacin and folate)",
+   "kcal": 372.0,
+   "protein": 7.5,
+   "fat": 0.7,
+   "carbs": 82.6
+  },
+  {
+   "code": "01009",
+   "name": "Breakfast cereal, flakes of corn",
+   "kcal": 373.0,
+   "protein": 7.5,
+   "fat": 0.7,
+   "carbs": 83.0
+  },
+  {
+   "code": "01011",
+   "name": "Buns, Currant",
+   "kcal": 306.0,
+   "protein": 7.0,
+   "fat": 6.8,
+   "carbs": 52.8
+  },
+  {
+   "code": "01012",
+   "name": "Cake or cupcake, plain butter cake, commercial",
+   "kcal": 363.0,
+   "protein": 7.1,
+   "fat": 15.3,
+   "carbs": 48.8
+  },
+  {
+   "code": "01013",
+   "name": "Cake, Fruit",
+   "kcal": 368.0,
+   "protein": 4.0,
+   "fat": 12.3,
+   "carbs": 58.8
+  },
+  {
+   "code": "01014",
+   "name": "Cake, Sponge, homemade",
+   "kcal": 465.0,
+   "protein": 6.5,
+   "fat": 26.7,
+   "carbs": 49.1
+  },
+  {
+   "code": "01015",
+   "name": "Cake, Sponge, without fat",
+   "kcal": 304.0,
+   "protein": 10.0,
+   "fat": 6.3,
+   "carbs": 51.2
+  },
+  {
+   "code": "01016",
+   "name": "Cakes (Various Fancy Iced)",
+   "kcal": 412.0,
+   "protein": 13.0,
+   "fat": 16.8,
+   "carbs": 51.5
+  },
+  {
+   "code": "01017",
+   "name": "Cornflour, from maize starch",
+   "kcal": 355.0,
+   "protein": 0.5,
+   "fat": 0.4,
+   "carbs": 87.1
+  },
+  {
+   "code": "01018",
+   "name": "Maize, grain, white variety, whole, dry, raw",
+   "kcal": 345.0,
+   "protein": 7.94,
+   "fat": 4.5,
+   "carbs": 63.4
+  },
+  {
+   "code": "01019",
+   "name": "Maize, grain, yellow variety, whole, dry, raw",
+   "kcal": 340.0,
+   "protein": 8.3,
+   "fat": 3.7,
+   "carbs": 62.5
+  },
+  {
+   "code": "01020",
+   "name": "Maize meal, sifted, fortified, packaged, raw",
+   "kcal": 352.0,
+   "protein": 6.8,
+   "fat": 3.0,
+   "carbs": 72.3
+  },
+  {
+   "code": "01021",
+   "name": "Maize, White, Degermed (Muthokoi)",
+   "kcal": 338.0,
+   "protein": 7.3,
+   "fat": 1.7,
+   "carbs": 71.4
+  },
+  {
+   "code": "01022",
+   "name": "Maize, whole, flour, raw",
+   "kcal": 345.0,
+   "protein": 7.9,
+   "fat": 4.5,
+   "carbs": 63.4
+  },
+  {
+   "code": "01023",
+   "name": "Green Maize, white, whole, grain, fresh, raw",
+   "kcal": 157.0,
+   "protein": 4.1,
+   "fat": 2.5,
+   "carbs": 21.4
+  },
+  {
+   "code": "01024",
+   "name": "Millet, bulrush, flour",
+   "kcal": 354.0,
+   "protein": 10.5,
+   "fat": 5.3,
+   "carbs": 61.8
+  },
+  {
+   "code": "01025",
+   "name": "Millet, bulrush, grain, dry, raw",
+   "kcal": 354.0,
+   "protein": 9.8,
+   "fat": 5.3,
+   "carbs": 62.5
+  },
+  {
+   "code": "01026",
+   "name": "Millet, finger, flour",
+   "kcal": 306.0,
+   "protein": 7.4,
+   "fat": 2.0,
+   "carbs": 53.3
+  },
+  {
+   "code": "01027",
+   "name": "Millet, Finger, grain, dried, raw",
+   "kcal": 305.0,
+   "protein": 7.38,
+   "fat": 1.9,
+   "carbs": 53.5
+  },
+  {
+   "code": "01028",
+   "name": "Millet Yeast (germinated millet seeds)",
+   "kcal": 302.0,
+   "protein": 7.4,
+   "fat": 1.9,
+   "carbs": 52.7
+  },
+  {
+   "code": "01029",
+   "name": "Oat bran, unprocessed, uncooked",
+   "kcal": 373.0,
+   "protein": 10.7,
+   "fat": 7.5,
+   "carbs": 57.8
+  },
+  {
+   "code": "01030",
+   "name": "Pasta, macaroni, plain, dry, raw-imported",
+   "kcal": 370.0,
+   "protein": 13.7,
+   "fat": 1.5,
+   "carbs": 73.8
+  },
+  {
+   "code": "01031",
+   "name": "Pasta, spaghetti, dry, raw-imported",
+   "kcal": 354.0,
+   "protein": 12.7,
+   "fat": 1.4,
+   "carbs": 71.0
+  },
+  {
+   "code": "01032",
+   "name": "Rice, Flour",
+   "kcal": 352.0,
+   "protein": 6.0,
+   "fat": 1.1,
+   "carbs": 78.4
+  },
+  {
+   "code": "01033",
+   "name": "Rice, parboiled, raw",
+   "kcal": 345.0,
+   "protein": 7.0,
+   "fat": 0.5,
+   "carbs": 76.2
+  },
+  {
+   "code": "01034",
+   "name": "Rice, white, milled, polished grain, dry, raw",
+   "kcal": 353.0,
+   "protein": 7.6,
+   "fat": 1.0,
+   "carbs": 78.1
+  },
+  {
+   "code": "01035",
+   "name": "Semolina",
+   "kcal": 345.0,
+   "protein": 10.9,
+   "fat": 1.1,
+   "carbs": 70.5
+  },
+  {
+   "code": "01036",
+   "name": "Scone, plain, commercial",
+   "kcal": 375.0,
+   "protein": 7.5,
+   "fat": 15.0,
+   "carbs": 51.4
+  },
+  {
+   "code": "01037",
+   "name": "Sorghum, Grain, Red, Dried, Raw",
+   "kcal": 336.0,
+   "protein": 9.3,
+   "fat": 3.5,
+   "carbs": 59.9
+  },
+  {
+   "code": "01038",
+   "name": "Sorghum, Grain, Red, Flour",
+   "kcal": 336.0,
+   "protein": 9.3,
+   "fat": 3.5,
+   "carbs": 59.9
+  },
+  {
+   "code": "01039",
+   "name": "Sorghum, grain, white, dry, raw",
+   "kcal": 341.0,
+   "protein": 10.8,
+   "fat": 3.5,
+   "carbs": 60.5
+  },
+  {
+   "code": "01040",
+   "name": "Sorghum, grain, white, flour",
+   "kcal": 341.0,
+   "protein": 10.8,
+   "fat": 3.5,
+   "carbs": 60.5
+  },
+  {
+   "code": "01041",
+   "name": "Teff, raw",
+   "kcal": 351.0,
+   "protein": 13.3,
+   "fat": 2.4,
+   "carbs": 65.1
+  },
+  {
+   "code": "01042",
+   "name": "Wheat Flour-Atta",
+   "kcal": 334.0,
+   "protein": 11.4,
+   "fat": 1.8,
+   "carbs": 62.4
+  },
+  {
+   "code": "01043",
+   "name": "Wheat Flour (refined/fortified/sifted packaged), raw",
+   "kcal": 349.0,
+   "protein": 11.2,
+   "fat": 1.6,
+   "carbs": 70.7
+  },
+  {
+   "code": "01044",
+   "name": "Wheat, whole, flour, raw",
+   "kcal": 328.0,
+   "protein": 11.3,
+   "fat": 2.5,
+   "carbs": 58.0
+  },
+  {
+   "code": "01045",
+   "name": "Wheat, whole, grain, dry, raw",
+   "kcal": 328.0,
+   "protein": 11.6,
+   "fat": 2.5,
+   "carbs": 57.8
+  },
+  {
+   "code": "01046",
+   "name": "Amaranth, whole grain, dry, stewed (without salt)",
+   "kcal": 121.0,
+   "protein": 4.9,
+   "fat": 1.9,
+   "carbs": 19.9
+  },
+  {
+   "code": "01047",
+   "name": "Maize, grain, white variety, whole, dry, boiled, drained (without salt)",
+   "kcal": 111.0,
+   "protein": 2.6,
+   "fat": 1.5,
+   "carbs": 20.5
+  },
+  {
+   "code": "01049",
+   "name": "Maize, grain, yellow variety, whole, dry, boiled, drained (without salt)",
+   "kcal": 110.0,
+   "protein": 2.7,
+   "fat": 1.2,
+   "carbs": 20.2
+  },
+  {
+   "code": "01050",
+   "name": "Maize, grain, yellow variety, whole, dry, stewed, drained (without salt)",
+   "kcal": 79.0,
+   "protein": 1.9,
+   "fat": 0.9,
+   "carbs": 14.5
+  },
+  {
+   "code": "01051",
+   "name": "Green maize, white, whole, grain, fresh, boiled, drained (without salt)",
+   "kcal": 146.0,
+   "protein": 3.8,
+   "fat": 2.3,
+   "carbs": 20.0
+  },
+  {
+   "code": "01052",
+   "name": "Green Maize, white, whole, grain, fresh, stewed (without salt)",
+   "kcal": 203.0,
+   "protein": 5.3,
+   "fat": 3.2,
+   "carbs": 27.8
+  },
+  {
+   "code": "01053",
+   "name": "Millet, bulrush, whole, grain, dry, boiled, drained (without salt)",
+   "kcal": 148.0,
+   "protein": 4.1,
+   "fat": 2.2,
+   "carbs": 26.0
+  },
+  {
+   "code": "01054",
+   "name": "Millet, bulrush, whole, grain, dry, stewed, drained (without salt)",
+   "kcal": 148.0,
+   "protein": 4.1,
+   "fat": 2.2,
+   "carbs": 26.0
+  },
+  {
+   "code": "01055",
+   "name": "Sorghum, whole, grain white, dry, boiled, drained (without salt)",
+   "kcal": 142.0,
+   "protein": 4.5,
+   "fat": 1.5,
+   "carbs": 25.2
+  },
+  {
+   "code": "01056",
+   "name": "Sorghum, whole, grain white, dry, stewed, drained (without salt)",
+   "kcal": 142.0,
+   "protein": 4.5,
+   "fat": 1.5,
+   "carbs": 25.2
+  },
+  {
+   "code": "01057",
+   "name": "Sorghum, whole, grain, red, dried, boiled, drained (without salt)",
+   "kcal": 140.0,
+   "protein": 3.9,
+   "fat": 1.5,
+   "carbs": 24.9
+  },
+  {
+   "code": "01058",
+   "name": "Sorghum, whole, grain, red, dried, stewed, drained (without salt)",
+   "kcal": 140.0,
+   "protein": 3.9,
+   "fat": 1.5,
+   "carbs": 24.9
+  },
+  {
+   "code": "01059",
+   "name": "Rice, white, milled, polished grain, dry, boiled (without salt)",
+   "kcal": 119.0,
+   "protein": 2.6,
+   "fat": 0.3,
+   "carbs": 26.2
+  },
+  {
+   "code": "01060",
+   "name": "Rice, parboiled, boiled (without salt)",
+   "kcal": 119.0,
+   "protein": 2.4,
+   "fat": 0.2,
+   "carbs": 26.3
+  },
+  {
+   "code": "01061",
+   "name": "Wheat, whole, grain, dry, boiled (without salt)",
+   "kcal": 184.0,
+   "protein": 6.5,
+   "fat": 1.4,
+   "carbs": 32.5
+  },
+  {
+   "code": "01062",
+   "name": "Wheat, whole, grain, dry, stewed (without salt)",
+   "kcal": 184.0,
+   "protein": 6.5,
+   "fat": 1.4,
+   "carbs": 32.5
+  },
+  {
+   "code": "01063",
+   "name": "Pasta, spaghetti, dry, imported, boiled, drained (without salt)",
+   "kcal": 122.0,
+   "protein": 4.4,
+   "fat": 0.5,
+   "carbs": 24.5
+  },
+  {
+   "code": "01064",
+   "name": "Pasta, spaghetti, dry, imported, boiled in recipe (without salt)",
+   "kcal": 122.0,
+   "protein": 4.4,
+   "fat": 0.5,
+   "carbs": 24.5
+  },
+  {
+   "code": "01065",
+   "name": "Pasta, macaroni, plain, dry, imported, boiled, drained (without salt)",
+   "kcal": 150.0,
+   "protein": 5.6,
+   "fat": 0.6,
+   "carbs": 30.0
+  },
+  {
+   "code": "01066",
+   "name": "Pasta, macaroni, plain, dry, imported boiled in recipe (without salt)",
+   "kcal": 150.0,
+   "protein": 5.6,
+   "fat": 0.6,
+   "carbs": 30.0
+  },
+  {
+   "code": "02001",
+   "name": "Arrowroot, flour",
+   "kcal": 331.0,
+   "protein": 0.2,
+   "fat": 0.2,
+   "carbs": 81.8
+  },
+  {
+   "code": "02003",
+   "name": "Banana, BITA 3, dried, flour",
+   "kcal": 366.0,
+   "protein": 3.9,
+   "fat": 1.8,
+   "carbs": 78.5
+  },
+  {
+   "code": "02004",
+   "name": "Banana, plantain, green, raw",
+   "kcal": 97.0,
+   "protein": 1.4,
+   "fat": 0.4,
+   "carbs": 20.1
+  },
+  {
+   "code": "02005",
+   "name": "Beet root, peeled, raw",
+   "kcal": 44.0,
+   "protein": 2.17,
+   "fat": 0.1,
+   "carbs": 6.9
+  },
+  {
+   "code": "02007",
+   "name": "Cassava, root, white, peeled, raw",
+   "kcal": 173.0,
+   "protein": 1.3,
+   "fat": 0.3,
+   "carbs": 39.1
+  },
+  {
+   "code": "02008",
+   "name": "Cassava, root, yellow, peeled, raw",
+   "kcal": 126.0,
+   "protein": 1.6,
+   "fat": 0.2,
+   "carbs": 27.0
+  },
+  {
+   "code": "02009",
+   "name": "Potato, Irish (English), white variety, peeled, raw",
+   "kcal": 105.0,
+   "protein": 2.4,
+   "fat": 0.1,
+   "carbs": 22.7
+  },
+  {
+   "code": "02010",
+   "name": "Radish, round, red skin, raw",
+   "kcal": 15.0,
+   "protein": 0.8,
+   "fat": 0.16,
+   "carbs": 1.6
+  },
+  {
+   "code": "02011",
+   "name": "Radish, long, red skin, raw",
+   "kcal": 14.0,
+   "protein": 0.6,
+   "fat": 0.1,
+   "carbs": 1.3
+  },
+  {
+   "code": "02012",
+   "name": "Radish, white skin, raw",
+   "kcal": 22.0,
+   "protein": 1.1,
+   "fat": 0.3,
+   "carbs": 2.7
+  },
+  {
+   "code": "02013",
+   "name": "Sweet potato, brown skin, peeled, raw",
+   "kcal": 101.0,
+   "protein": 1.7,
+   "fat": 0.4,
+   "carbs": 20.8
+  },
+  {
+   "code": "02014",
+   "name": "Sweetpotato, orange, biofortified, raw",
+   "kcal": 76.9,
+   "protein": 1.9,
+   "fat": 0.1,
+   "carbs": 15.6
+  },
+  {
+   "code": "02015",
+   "name": "Sweet potato, pink skin",
+   "kcal": 83.0,
+   "protein": 1.8,
+   "fat": 0.6,
+   "carbs": 15.6
+  },
+  {
+   "code": "02016",
+   "name": "Taro, peeled, raw",
+   "kcal": 97.0,
+   "protein": 1.8,
+   "fat": 0.2,
+   "carbs": 20.3
+  },
+  {
+   "code": "02017",
+   "name": "Turnip, root, raw",
+   "kcal": 22.0,
+   "protein": 0.7,
+   "fat": 0.2,
+   "carbs": 3.6
+  },
+  {
+   "code": "02018",
+   "name": "Yam, flour",
+   "kcal": 312.0,
+   "protein": 3.4,
+   "fat": 0.4,
+   "carbs": 67.4
+  },
+  {
+   "code": "02019",
+   "name": "Yam, white, raw",
+   "kcal": 112.0,
+   "protein": 1.9,
+   "fat": 0.2,
+   "carbs": 23.7
+  },
+  {
+   "code": "02020",
+   "name": "Arrowroot, peeled, boiled, drained (without salt)",
+   "kcal": 109.0,
+   "protein": 3.2,
+   "fat": 0.3,
+   "carbs": 22.3
+  },
+  {
+   "code": "02021",
+   "name": "Beet root, peeled, boiled, drained (without salt)",
+   "kcal": 44.0,
+   "protein": 2.2,
+   "fat": 0.1,
+   "carbs": 7.0
+  },
+  {
+   "code": "02023",
+   "name": "Beet root, peeled, stewed (without salt)",
+   "kcal": 41.0,
+   "protein": 2.0,
+   "fat": 0.1,
+   "carbs": 6.5
+  },
+  {
+   "code": "02024",
+   "name": "Cassava, root, yellow, peeled, boiled, drained (without salt)",
+   "kcal": 107.0,
+   "protein": 1.4,
+   "fat": 0.2,
+   "carbs": 23.1
+  },
+  {
+   "code": "02025",
+   "name": "Potato, Irish (English), white variety, peeled, boiled, drained (without salt)",
+   "kcal": 105.0,
+   "protein": 2.4,
+   "fat": 0.1,
+   "carbs": 22.7
+  },
+  {
+   "code": "02026",
+   "name": "Potato, Irish (English), white variety, peeled, steamed (without salt)",
+   "kcal": 107.0,
+   "protein": 2.5,
+   "fat": 0.2,
+   "carbs": 23.2
+  },
+  {
+   "code": "02027",
+   "name": "Sweet potato, brown skin, peeled, boiled, drained (without salt)",
+   "kcal": 101.0,
+   "protein": 1.7,
+   "fat": 0.4,
+   "carbs": 20.8
+  },
+  {
+   "code": "02028",
+   "name": "Sweetpotato, orange, biofortified, boiled, drained (without salt)",
+   "kcal": 77.0,
+   "protein": 1.9,
+   "fat": 0.1,
+   "carbs": 15.6
+  },
+  {
+   "code": "02029",
+   "name": "Sweet potato, pink skin, boiled, drained (without salt)",
+   "kcal": 83.0,
+   "protein": 1.8,
+   "fat": 0.6,
+   "carbs": 15.6
+  },
+  {
+   "code": "02030",
+   "name": "Yam, white, boiled, drained (without salt)",
+   "kcal": 118.0,
+   "protein": 2.0,
+   "fat": 0.2,
+   "carbs": 24.9
+  },
+  {
+   "code": "03001",
+   "name": "Beans, broad, dry, raw",
+   "kcal": 305.0,
+   "protein": 25.7,
+   "fat": 1.53,
+   "carbs": 35.6
+  },
+  {
+   "code": "03002",
+   "name": "Beans, broad, fresh, raw",
+   "kcal": 82.0,
+   "protein": 7.2,
+   "fat": 0.5,
+   "carbs": 8.7
+  },
+  {
+   "code": "03003",
+   "name": "Beans, cluster, fresh, raw",
+   "kcal": 55.0,
+   "protein": 6.19,
+   "fat": 0.4,
+   "carbs": 4.4
+  },
+  {
+   "code": "03004",
+   "name": "Beans, kidney, dry, raw",
+   "kcal": 305.0,
+   "protein": 20.5,
+   "fat": 2.0,
+   "carbs": 40.6
+  },
+  {
+   "code": "03005",
+   "name": "Beans, lima, dry, raw",
+   "kcal": 299.0,
+   "protein": 22.4,
+   "fat": 1.63,
+   "carbs": 39.7
+  },
+  {
+   "code": "03006",
+   "name": "Bean, red, fresh, raw",
+   "kcal": 131.0,
+   "protein": 12.8,
+   "fat": 0.4,
+   "carbs": 14.6
+  },
+  {
+   "code": "03007",
+   "name": "Beans, shellie, canned, solid & liquids",
+   "kcal": 27.0,
+   "protein": 1.8,
+   "fat": 0.2,
+   "carbs": 2.8
+  },
+  {
+   "code": "03008",
+   "name": "Bonavist, dry, raw",
+   "kcal": 319.0,
+   "protein": 23.1,
+   "fat": 1.4,
+   "carbs": 45.3
+  },
+  {
+   "code": "03009",
+   "name": "Bonavist, fresh, raw",
+   "kcal": 124.0,
+   "protein": 5.8,
+   "fat": 0.6,
+   "carbs": 18.8
+  },
+  {
+   "code": "03010",
+   "name": "Chick peas, whole, dry, raw",
+   "kcal": 323.0,
+   "protein": 22.3,
+   "fat": 5.1,
+   "carbs": 34.3
+  },
+  {
+   "code": "03011",
+   "name": "Cowpeas, dry, raw",
+   "kcal": 313.0,
+   "protein": 25.3,
+   "fat": 1.1,
+   "carbs": 43.3
+  },
+  {
+   "code": "03012",
+   "name": "Cowpeas, fresh, raw",
+   "kcal": 125.0,
+   "protein": 4.6,
+   "fat": 0.6,
+   "carbs": 21.5
+  },
+  {
+   "code": "03013",
+   "name": "Flour, soya, full fat",
+   "kcal": 437.0,
+   "protein": 37.0,
+   "fat": 20.2,
+   "carbs": 22.0
+  },
+  {
+   "code": "03014",
+   "name": "Flour, soya, low fat",
+   "kcal": 361.0,
+   "protein": 45.0,
+   "fat": 8.68,
+   "carbs": 17.8
+  },
+  {
+   "code": "03015",
+   "name": "Garden peas, fresh, raw",
+   "kcal": 93.0,
+   "protein": 7.9,
+   "fat": 0.7,
+   "carbs": 9.8
+  },
+  {
+   "code": "03016",
+   "name": "Garden peas, dry, raw",
+   "kcal": 324.0,
+   "protein": 20.4,
+   "fat": 1.9,
+   "carbs": 47.8
+  },
+  {
+   "code": "03017",
+   "name": "Gram, black, dry, raw",
+   "kcal": 316.0,
+   "protein": 24.6,
+   "fat": 1.7,
+   "carbs": 42.5
+  },
+  {
+   "code": "03018",
+   "name": "Gram, Flour",
+   "kcal": 353.0,
+   "protein": 22.7,
+   "fat": 5.4,
+   "carbs": 48.5
+  },
+  {
+   "code": "03019",
+   "name": "Gram, green, dry, raw",
+   "kcal": 311.0,
+   "protein": 27.2,
+   "fat": 1.7,
+   "carbs": 38.4
+  },
+  {
+   "code": "03020",
+   "name": "Lentils, whole, dry, raw",
+   "kcal": 318.0,
+   "protein": 28.4,
+   "fat": 0.6,
+   "carbs": 41.3
+  },
+  {
+   "code": "03021",
+   "name": "Pigeon peas, dry, raw",
+   "kcal": 303.0,
+   "protein": 20.9,
+   "fat": 2.1,
+   "carbs": 38.9
+  },
+  {
+   "code": "03022",
+   "name": "Soybean, dry, raw",
+   "kcal": 386.0,
+   "protein": 34.0,
+   "fat": 19.1,
+   "carbs": 9.7
+  },
+  {
+   "code": "03023",
+   "name": "Beans, broad, dry, unsoaked, boiled, drained (without salt)",
+   "kcal": 109.0,
+   "protein": 9.2,
+   "fat": 0.5,
+   "carbs": 12.7
+  },
+  {
+   "code": "03024",
+   "name": "Beans, broad, dry, unsoaked, boiled (without salt, water not discarded)",
+   "kcal": 66.0,
+   "protein": 5.6,
+   "fat": 0.3,
+   "carbs": 7.7
+  },
+  {
+   "code": "03025",
+   "name": "Beans, broad, dry, water-soaked, boiled in different water, drained (without salt)",
+   "kcal": 109.0,
+   "protein": 9.2,
+   "fat": 0.5,
+   "carbs": 12.7
+  },
+  {
+   "code": "03026",
+   "name": "Beans, broad, dry, water-soaked, boiled in different water (without salt, water not discarded)",
+   "kcal": 66.0,
+   "protein": 5.6,
+   "fat": 0.3,
+   "carbs": 7.7
+  },
+  {
+   "code": "03027",
+   "name": "Beans, broad, fresh, boiled, drained (without salt)",
+   "kcal": 87.0,
+   "protein": 7.5,
+   "fat": 0.5,
+   "carbs": 9.2
+  },
+  {
+   "code": "03028",
+   "name": "Beans, cluster, fresh, boiled, drained (without salt)",
+   "kcal": 58.0,
+   "protein": 6.5,
+   "fat": 0.4,
+   "carbs": 4.6
+  },
+  {
+   "code": "03029",
+   "name": "Beans, kidney, dry, unsoaked, boiled, drained (without salt)",
+   "kcal": 117.0,
+   "protein": 7.9,
+   "fat": 0.8,
+   "carbs": 15.5
+  },
+  {
+   "code": "03030",
+   "name": "Beans, kidney, dry, unsoaked, boiled (without salt, water not discarded)",
+   "kcal": 70.0,
+   "protein": 4.7,
+   "fat": 0.5,
+   "carbs": 9.4
+  },
+  {
+   "code": "03031",
+   "name": "Beans, kidney, dry, water-soaked, boiled in different water, drained (without salt)",
+   "kcal": 117.0,
+   "protein": 7.9,
+   "fat": 0.8,
+   "carbs": 15.5
+  },
+  {
+   "code": "03032",
+   "name": "Beans, kidney, dry, water-soaked, boiled in different water (without salt, water not discarded)",
+   "kcal": 70.0,
+   "protein": 4.7,
+   "fat": 0.5,
+   "carbs": 9.4
+  },
+  {
+   "code": "03033",
+   "name": "Beans, lima, dry, unsoaked, boiled, drained (without salt)",
+   "kcal": 120.0,
+   "protein": 8.9,
+   "fat": 0.7,
+   "carbs": 15.9
+  },
+  {
+   "code": "03034",
+   "name": "Beans, lima, dry, unsoaked, boiled (without salt, water not discarded)",
+   "kcal": 69.0,
+   "protein": 5.2,
+   "fat": 0.4,
+   "carbs": 9.2
+  },
+  {
+   "code": "03035",
+   "name": "Beans, lima, dry, water-soaked, boiled in different water, drained (without salt)",
+   "kcal": 120.0,
+   "protein": 8.9,
+   "fat": 0.7,
+   "carbs": 15.9
+  },
+  {
+   "code": "03036",
+   "name": "Beans, lima, dry, water-soaked, boiled in different water (without salt, water not discarded)",
+   "kcal": 69.0,
+   "protein": 5.2,
+   "fat": 0.4,
+   "carbs": 9.2
+  },
+  {
+   "code": "03037",
+   "name": "Bonavist, dry, unsoaked, boiled, drained (without salt)",
+   "kcal": 122.0,
+   "protein": 8.9,
+   "fat": 0.5,
+   "carbs": 17.4
+  },
+  {
+   "code": "03038",
+   "name": "Bonavist, dry, unsoaked, boiled (without salt, water not discarded)",
+   "kcal": 102.0,
+   "protein": 7.4,
+   "fat": 0.4,
+   "carbs": 14.5
+  },
+  {
+   "code": "03039",
+   "name": "Bonavist, dry, water-soaked, boiled in different water, drained (without salt)",
+   "kcal": 122.0,
+   "protein": 8.9,
+   "fat": 0.5,
+   "carbs": 17.4
+  },
+  {
+   "code": "03040",
+   "name": "Bonavist, dry, water-soaked, boiled in different water (without salt, water not discarded)",
+   "kcal": 77.0,
+   "protein": 5.6,
+   "fat": 0.3,
+   "carbs": 11.0
+  },
+  {
+   "code": "03042",
+   "name": "Chick peas, whole, unsoaked, boiled (without salt, water not discarded)",
+   "kcal": 102.0,
+   "protein": 7.1,
+   "fat": 1.6,
+   "carbs": 10.9
+  },
+  {
+   "code": "03043",
+   "name": "Chick peas, whole, dry, water-soaked, boiled in different water, drained (without salt)",
+   "kcal": 143.0,
+   "protein": 9.9,
+   "fat": 2.3,
+   "carbs": 15.3
+  },
+  {
+   "code": "03044",
+   "name": "Chick peas, whole, dry, water-soaked, boiled in different water (without salt, water not discarded)",
+   "kcal": 102.0,
+   "protein": 7.1,
+   "fat": 1.6,
+   "carbs": 10.9
+  },
+  {
+   "code": "03045",
+   "name": "Cowpeas, dry, unsoaked, boiled, drained (without salt)",
+   "kcal": 117.0,
+   "protein": 9.5,
+   "fat": 0.4,
+   "carbs": 16.2
+  },
+  {
+   "code": "03046",
+   "name": "Cowpeas, unsoaked, boiled (without salt, water not discarded)",
+   "kcal": 71.0,
+   "protein": 5.7,
+   "fat": 0.3,
+   "carbs": 9.8
+  },
+  {
+   "code": "03047",
+   "name": "Cowpeas, dry, water-soaked, boiled in different water, drained (without salt)",
+   "kcal": 117.0,
+   "protein": 9.5,
+   "fat": 0.4,
+   "carbs": 16.2
+  },
+  {
+   "code": "03048",
+   "name": "Cowpeas, dry, water-soaked, boiled in different water (without salt, water not discarded)",
+   "kcal": 71.0,
+   "protein": 5.7,
+   "fat": 0.3,
+   "carbs": 9.8
+  },
+  {
+   "code": "03049",
+   "name": "Cowpeas, fresh, boiled, drained (without salt)",
+   "kcal": 132.0,
+   "protein": 4.8,
+   "fat": 0.6,
+   "carbs": 22.6
+  },
+  {
+   "code": "03050",
+   "name": "Garden peas, fresh, boiled, drained (without salt)",
+   "kcal": 98.0,
+   "protein": 8.3,
+   "fat": 0.7,
+   "carbs": 10.4
+  },
+  {
+   "code": "03051",
+   "name": "Garden peas, dry, unsoaked, boiled, drained (without salt)",
+   "kcal": 120.0,
+   "protein": 7.6,
+   "fat": 0.7,
+   "carbs": 17.7
+  },
+  {
+   "code": "03052",
+   "name": "Garden peas, unsoaked, boiled (without salt, water not discarded)",
+   "kcal": 76.0,
+   "protein": 4.8,
+   "fat": 0.4,
+   "carbs": 11.2
+  },
+  {
+   "code": "03053",
+   "name": "Garden peas, dry, water-soaked, boiled in different water, drained (without salt)",
+   "kcal": 120.0,
+   "protein": 7.6,
+   "fat": 0.7,
+   "carbs": 17.7
+  },
+  {
+   "code": "03054",
+   "name": "Garden peas, dry, water-soaked, boiled in different water (without salt, water not discarded)",
+   "kcal": 76.0,
+   "protein": 4.8,
+   "fat": 0.4,
+   "carbs": 11.2
+  },
+  {
+   "code": "03055",
+   "name": "Gram, black, dry, unsoaked, boiled, drained (without salt)",
+   "kcal": 103.0,
+   "protein": 8.0,
+   "fat": 0.6,
+   "carbs": 13.8
+  },
+  {
+   "code": "03056",
+   "name": "Gram, black, dry, unsoaked, boiled (without salt, water not discarded)",
+   "kcal": 69.0,
+   "protein": 5.3,
+   "fat": 0.4,
+   "carbs": 9.2
+  },
+  {
+   "code": "03057",
+   "name": "Gram, black, dry, water-soaked, boiled in different water, drained (without salt)",
+   "kcal": 103.0,
+   "protein": 8.0,
+   "fat": 0.6,
+   "carbs": 13.8
+  },
+  {
+   "code": "03058",
+   "name": "Gram, black, dry, water-soaked, boiled in different water (without salt, water not discarded)",
+   "kcal": 69.0,
+   "protein": 5.3,
+   "fat": 0.4,
+   "carbs": 9.2
+  },
+  {
+   "code": "03059",
+   "name": "Gram, green, dry, unsoaked, boiled, drained (without salt)",
+   "kcal": 116.0,
+   "protein": 10.1,
+   "fat": 0.6,
+   "carbs": 14.3
+  },
+  {
+   "code": "03060",
+   "name": "Gram, green, dry, unsoaked, boiled (without salt, water not discarded)",
+   "kcal": 73.0,
+   "protein": 6.4,
+   "fat": 0.4,
+   "carbs": 9.0
+  },
+  {
+   "code": "03061",
+   "name": "Gram, green, dry, water-soaked, boiled in different water, drained (without salt)",
+   "kcal": 116.0,
+   "protein": 10.1,
+   "fat": 0.6,
+   "carbs": 14.3
+  },
+  {
+   "code": "03062",
+   "name": "Gram, green, dry, water-soaked, boiled in different water (without salt, water not discarded)",
+   "kcal": 73.0,
+   "protein": 6.4,
+   "fat": 0.4,
+   "carbs": 9.0
+  },
+  {
+   "code": "03063",
+   "name": "Lentils, whole, dry, unsoaked, boiled, drained (without salt)",
+   "kcal": 120.0,
+   "protein": 10.7,
+   "fat": 0.2,
+   "carbs": 15.6
+  },
+  {
+   "code": "03064",
+   "name": "Lentils, whole, unsoaked, boiled (without salt, water not discarded)",
+   "kcal": 75.0,
+   "protein": 6.7,
+   "fat": 0.2,
+   "carbs": 9.7
+  },
+  {
+   "code": "03065",
+   "name": "Lentils, whole, dry, water-soaked, boiled in different water, drained (without salt)",
+   "kcal": 120.0,
+   "protein": 10.7,
+   "fat": 0.2,
+   "carbs": 15.6
+  },
+  {
+   "code": "03066",
+   "name": "Lentils, whole, dry, water-soaked, boiled in different water (without salt, water not discarded)",
+   "kcal": 75.0,
+   "protein": 6.7,
+   "fat": 0.2,
+   "carbs": 9.7
+  },
+  {
+   "code": "03067",
+   "name": "Pigeon peas, dry, unsoaked, boiled, drained (without salt)",
+   "kcal": 132.0,
+   "protein": 9.1,
+   "fat": 0.9,
+   "carbs": 16.9
+  },
+  {
+   "code": "03068",
+   "name": "Pigeon peas, dry, unsoaked, boiled (without salt, water not discarded)",
+   "kcal": 95.0,
+   "protein": 6.5,
+   "fat": 0.7,
+   "carbs": 12.1
+  },
+  {
+   "code": "03069",
+   "name": "Pigeon peas, dry, water-soaked, boiled in different water, drained (without salt)",
+   "kcal": 132.0,
+   "protein": 9.1,
+   "fat": 0.9,
+   "carbs": 16.9
+  },
+  {
+   "code": "03070",
+   "name": "Pigeon peas, dry, water-soaked, boiled in different water (without salt, water not discarded)",
+   "kcal": 95.0,
+   "protein": 6.5,
+   "fat": 0.7,
+   "carbs": 12.1
+  },
+  {
+   "code": "03071",
+   "name": "Soybean, dry, unsoaked, boiled, drained (without salt)",
+   "kcal": 159.0,
+   "protein": 14.0,
+   "fat": 7.9,
+   "carbs": 4.0
+  },
+  {
+   "code": "03072",
+   "name": "Soybean, dry, water-soaked, boiled in different water, drained (without salt)",
+   "kcal": 159.0,
+   "protein": 14.0,
+   "fat": 7.9,
+   "carbs": 4.0
+  },
+  {
+   "code": "04001",
+   "name": "Amaranth, leaves, picked, raw",
+   "kcal": 36.0,
+   "protein": 3.7,
+   "fat": 0.2,
+   "carbs": 1.3
+  },
+  {
+   "code": "04002",
+   "name": "Bitter gourd, whole, different varieties, raw",
+   "kcal": 32.0,
+   "protein": 1.5,
+   "fat": 0.2,
+   "carbs": 4.2
+  },
+  {
+   "code": "04003",
+   "name": "Black (African) nightshade, indigenous, leaves, picked, raw",
+   "kcal": 31.0,
+   "protein": 3.8,
+   "fat": 0.1,
+   "carbs": 1.3
+  },
+  {
+   "code": "04004",
+   "name": "Broccoli, tops and stems, raw",
+   "kcal": 34.0,
+   "protein": 3.3,
+   "fat": 0.3,
+   "carbs": 2.7
+  },
+  {
+   "code": "04006",
+   "name": "Cabbage, leaf head, red raw",
+   "kcal": 26.0,
+   "protein": 1.3,
+   "fat": 0.2,
+   "carbs": 3.1
+  },
+  {
+   "code": "04007",
+   "name": "Cabbage, leaf head, white, raw",
+   "kcal": 18.0,
+   "protein": 1.1,
+   "fat": 0.1,
+   "carbs": 2.2
+  },
+  {
+   "code": "04008",
+   "name": "Capsicum (sweet peper), green, raw",
+   "kcal": 23.0,
+   "protein": 1.5,
+   "fat": 0.1,
+   "carbs": 2.9
+  },
+  {
+   "code": "04009",
+   "name": "Capsicum (sweet peper), red, raw",
+   "kcal": 26.0,
+   "protein": 1.7,
+   "fat": 0.2,
+   "carbs": 3.5
+  },
+  {
+   "code": "04010",
+   "name": "Capsicum (sweet peper), yellow, raw",
+   "kcal": 21.0,
+   "protein": 1.4,
+   "fat": 0.2,
+   "carbs": 2.3
+  },
+  {
+   "code": "04011",
+   "name": "Carrot, peeled, raw",
+   "kcal": 30.0,
+   "protein": 0.7,
+   "fat": 0.2,
+   "carbs": 4.5
+  },
+  {
+   "code": "04012",
+   "name": "Cauliflower, tops and stems, raw",
+   "kcal": 19.0,
+   "protein": 2.0,
+   "fat": 0.2,
+   "carbs": 0.9
+  },
+  {
+   "code": "04013",
+   "name": "Celery, stalk, raw",
+   "kcal": 27.0,
+   "protein": 0.6,
+   "fat": 0.1,
+   "carbs": 5.3
+  },
+  {
+   "code": "04014",
+   "name": "Courgette, green, unpeeled, raw",
+   "kcal": 19.0,
+   "protein": 0.9,
+   "fat": 0.3,
+   "carbs": 2.5
+  },
+  {
+   "code": "04015",
+   "name": "Cowpea, leaves, picked, raw",
+   "kcal": 30.0,
+   "protein": 3.4,
+   "fat": 0.4,
+   "carbs": 0.7
+  },
+  {
+   "code": "04016",
+   "name": "Cucumber, green, unpeeled, raw",
+   "kcal": 11.0,
+   "protein": 0.6,
+   "fat": 0.1,
+   "carbs": 1.3
+  },
+  {
+   "code": "04017",
+   "name": "Eggplant / Brinjal, different varieties, whole edible, raw",
+   "kcal": 27.0,
+   "protein": 1.2,
+   "fat": 0.3,
+   "carbs": 2.8
+  },
+  {
+   "code": "04018",
+   "name": "Jute mallow, picked leaves, raw",
+   "kcal": 45.0,
+   "protein": 4.6,
+   "fat": 0.2,
+   "carbs": 2.1
+  },
+  {
+   "code": "04019",
+   "name": "Kale, Ethiopian (kanzera), leaves, raw",
+   "kcal": 27.0,
+   "protein": 3.3,
+   "fat": 0.6,
+   "carbs": 0.2
+  },
+  {
+   "code": "04020",
+   "name": "Kale (sukuma wiki) raw",
+   "kcal": 29.0,
+   "protein": 3.0,
+   "fat": 0.3,
+   "carbs": 1.2
+  },
+  {
+   "code": "04021",
+   "name": "Leeks, bulb and stem, raw",
+   "kcal": 54.0,
+   "protein": 1.7,
+   "fat": 0.4,
+   "carbs": 9.5
+  },
+  {
+   "code": "04022",
+   "name": "Lettuce, not further defined, raw",
+   "kcal": 17.0,
+   "protein": 1.2,
+   "fat": 0.2,
+   "carbs": 1.9
+  },
+  {
+   "code": "04023",
+   "name": "Mushroom, fresh, raw",
+   "kcal": 35.0,
+   "protein": 2.3,
+   "fat": 0.4,
+   "carbs": 4.5
+  },
+  {
+   "code": "04024",
+   "name": "Mushroom, dried, raw",
+   "kcal": 283.0,
+   "protein": 12.3,
+   "fat": 2.9,
+   "carbs": 32.4
+  },
+  {
+   "code": "04025",
+   "name": "Mushroom, raw, canned in brine (drained)",
+   "kcal": 18.0,
+   "protein": 1.5,
+   "fat": 0.4,
+   "carbs": 0.2
+  },
+  {
+   "code": "04026",
+   "name": "Okra, fresh, raw",
+   "kcal": 32.0,
+   "protein": 2.0,
+   "fat": 0.2,
+   "carbs": 3.5
+  },
+  {
+   "code": "04027",
+   "name": "Pumpkin, flesh, yellow w/o seeds, raw",
+   "kcal": 32.0,
+   "protein": 1.2,
+   "fat": 0.2,
+   "carbs": 5.2
+  },
+  {
+   "code": "04028",
+   "name": "Pumpkin, leaves, raw",
+   "kcal": 37.0,
+   "protein": 4.2,
+   "fat": 0.7,
+   "carbs": 2.2
+  },
+  {
+   "code": "04029",
+   "name": "Spider plant, leaves, raw",
+   "kcal": 43.0,
+   "protein": 4.8,
+   "fat": 0.8,
+   "carbs": 2.1
+  },
+  {
+   "code": "04030",
+   "name": "Spinach, leaves, raw",
+   "kcal": 27.0,
+   "protein": 2.8,
+   "fat": 0.4,
+   "carbs": 1.1
+  },
+  {
+   "code": "04031",
+   "name": "Spinach, Swiss chard, leaves, raw",
+   "kcal": 25.0,
+   "protein": 3.1,
+   "fat": 0.2,
+   "carbs": 0.7
+  },
+  {
+   "code": "04032",
+   "name": "Squash, butternut, peeled, flesh, raw",
+   "kcal": 43.0,
+   "protein": 1.5,
+   "fat": 0.1,
+   "carbs": 7.8
+  },
+  {
+   "code": "04033",
+   "name": "Stinging nettle, leaves, raw",
+   "kcal": 59.0,
+   "protein": 5.4,
+   "fat": 0.7,
+   "carbs": 6.7
+  },
+  {
+   "code": "04034",
+   "name": "Sweet Potato (Leaves)",
+   "kcal": 36.0,
+   "protein": 4.3,
+   "fat": 0.5,
+   "carbs": 0.8
+  },
+  {
+   "code": "04035",
+   "name": "Tomato, green, raw",
+   "kcal": 23.0,
+   "protein": 1.1,
+   "fat": 0.2,
+   "carbs": 3.3
+  },
+  {
+   "code": "04036",
+   "name": "Tomato, red, ripe, raw",
+   "kcal": 22.0,
+   "protein": 1.0,
+   "fat": 0.2,
+   "carbs": 3.3
+  },
+  {
+   "code": "04037",
+   "name": "Tomato, canned, whole contents",
+   "kcal": 20.0,
+   "protein": 1.0,
+   "fat": 0.1,
+   "carbs": 3.1
+  },
+  {
+   "code": "04038",
+   "name": "Vine (African) spinach, picked leaves, raw",
+   "kcal": 28.0,
+   "protein": 3.4,
+   "fat": 0.7,
+   "carbs": 0.2
+  },
+  {
+   "code": "04039",
+   "name": "Amaranth, leaves, picked, boiled, drained (without salt)",
+   "kcal": 38.0,
+   "protein": 3.9,
+   "fat": 0.3,
+   "carbs": 1.3
+  },
+  {
+   "code": "04040",
+   "name": "Amaranth, leaves, picked, stewed (without salt)",
+   "kcal": 45.0,
+   "protein": 4.6,
+   "fat": 0.3,
+   "carbs": 1.5
+  },
+  {
+   "code": "04044",
+   "name": "Broccoli, tops and stems, boiled, drained (without salt)",
+   "kcal": 31.0,
+   "protein": 3.0,
+   "fat": 0.3,
+   "carbs": 2.4
+  },
+  {
+   "code": "04045",
+   "name": "Broccoli, tops and stems, steamed (without salt)",
+   "kcal": 33.0,
+   "protein": 3.2,
+   "fat": 0.3,
+   "carbs": 2.6
+  },
+  {
+   "code": "04046",
+   "name": "Cabbage, leaf head, Chinese, boiled, drained (without salt)",
+   "kcal": 10.0,
+   "protein": 0.9,
+   "fat": 0.3,
+   "carbs": 0.4
+  },
+  {
+   "code": "04047",
+   "name": "Cabbage, leaf head, Chinese, steamed (without salt)",
+   "kcal": 10.0,
+   "protein": 0.9,
+   "fat": 0.3,
+   "carbs": 0.4
+  },
+  {
+   "code": "04048",
+   "name": "Cabbage, leaf head, red, boiled, drained (without salt)",
+   "kcal": 27.0,
+   "protein": 1.3,
+   "fat": 0.2,
+   "carbs": 3.2
+  },
+  {
+   "code": "04049",
+   "name": "Cabbage, leaf head, red, stewed (without salt)",
+   "kcal": 24.0,
+   "protein": 1.2,
+   "fat": 0.2,
+   "carbs": 2.9
+  },
+  {
+   "code": "04050",
+   "name": "Cabbage, leaf head, white, boiled, drained (without salt)",
+   "kcal": 19.0,
+   "protein": 1.1,
+   "fat": 0.1,
+   "carbs": 2.2
+  },
+  {
+   "code": "04051",
+   "name": "Cabbage, leaf head, white, stewed (without salt)",
+   "kcal": 20.0,
+   "protein": 1.2,
+   "fat": 0.1,
+   "carbs": 2.4
+  },
+  {
+   "code": "04054",
+   "name": "Capsicum (sweet peper), green, baked (without salt)",
+   "kcal": 23.0,
+   "protein": 1.6,
+   "fat": 0.1,
+   "carbs": 3.0
+  },
+  {
+   "code": "04055",
+   "name": "Capsicum (sweet peper), red, boiled, drained (without salt)",
+   "kcal": 30.0,
+   "protein": 2.0,
+   "fat": 0.2,
+   "carbs": 4.0
+  },
+  {
+   "code": "04056",
+   "name": "Capsicum (sweet peper), red, grilled (without salt and fat)",
+   "kcal": 28.0,
+   "protein": 1.8,
+   "fat": 0.2,
+   "carbs": 3.8
+  },
+  {
+   "code": "04057",
+   "name": "Capsicum (sweet peper), red, baked (without salt)",
+   "kcal": 27.0,
+   "protein": 1.8,
+   "fat": 0.2,
+   "carbs": 3.6
+  },
+  {
+   "code": "04059",
+   "name": "Capsicum (sweet peper), yellow, grilled (without salt and fat)",
+   "kcal": 22.0,
+   "protein": 1.5,
+   "fat": 0.2,
+   "carbs": 2.4
+  },
+  {
+   "code": "04060",
+   "name": "Capsicum (sweet peper), yellow, baked (without salt)",
+   "kcal": 22.0,
+   "protein": 1.4,
+   "fat": 0.2,
+   "carbs": 2.4
+  },
+  {
+   "code": "04061",
+   "name": "Carrot, peeled, boiled, drained (without salt)",
+   "kcal": 32.0,
+   "protein": 0.8,
+   "fat": 0.3,
+   "carbs": 4.8
+  },
+  {
+   "code": "04062",
+   "name": "Carrot, peeled, stewed (without salt)",
+   "kcal": 31.0,
+   "protein": 0.8,
+   "fat": 0.2,
+   "carbs": 4.7
+  },
+  {
+   "code": "04063",
+   "name": "Cauliflower, tops and stems, boiled, drained (without salt)",
+   "kcal": 19.0,
+   "protein": 2.0,
+   "fat": 0.2,
+   "carbs": 0.9
+  },
+  {
+   "code": "04064",
+   "name": "Celery, stalk, boiled, drained (without salt)",
+   "kcal": 30.0,
+   "protein": 0.7,
+   "fat": 0.1,
+   "carbs": 5.8
+  },
+  {
+   "code": "04065",
+   "name": "Courgette, green, unpeeled, boiled, drained (without salt)",
+   "kcal": 21.0,
+   "protein": 1.0,
+   "fat": 0.3,
+   "carbs": 2.8
+  },
+  {
+   "code": "04066",
+   "name": "Cowpea, leaves, picked, boiled, drained (without salt)",
+   "kcal": 28.0,
+   "protein": 3.2,
+   "fat": 0.4,
+   "carbs": 0.6
+  },
+  {
+   "code": "04067",
+   "name": "Cowpea, leaves, picked, steamed (without salt)",
+   "kcal": 26.0,
+   "protein": 2.9,
+   "fat": 0.4,
+   "carbs": 0.6
+  },
+  {
+   "code": "04070",
+   "name": "Jute mallow, picked leaves, boiled, drained (without salt)",
+   "kcal": 47.0,
+   "protein": 4.9,
+   "fat": 0.2,
+   "carbs": 2.2
+  },
+  {
+   "code": "04071",
+   "name": "Jute mallow, picked leaves, stewed (without salt)",
+   "kcal": 56.0,
+   "protein": 5.7,
+   "fat": 0.2,
+   "carbs": 2.6
+  },
+  {
+   "code": "04073",
+   "name": "Kale, Ethiopian (kanzera), leaves, steamed (without salt)",
+   "kcal": 24.0,
+   "protein": 2.8,
+   "fat": 0.5,
+   "carbs": 0.2
+  },
+  {
+   "code": "04074",
+   "name": "Kale (sukuma wiki), boiled, drained (without salt)",
+   "kcal": 28.0,
+   "protein": 2.9,
+   "fat": 0.3,
+   "carbs": 1.2
+  },
+  {
+   "code": "04075",
+   "name": "Kale (sukuma wiki), steamed (without salt)",
+   "kcal": 25.0,
+   "protein": 2.6,
+   "fat": 0.3,
+   "carbs": 1.1
+  },
+  {
+   "code": "04076",
+   "name": "Leeks, bulb and stem, boiled, drained (without salt)",
+   "kcal": 66.0,
+   "protein": 2.0,
+   "fat": 0.5,
+   "carbs": 11.4
+  },
+  {
+   "code": "04077",
+   "name": "Mushroom, fresh, boiled, drained (without salt)",
+   "kcal": 48.0,
+   "protein": 3.2,
+   "fat": 0.5,
+   "carbs": 6.1
+  },
+  {
+   "code": "04078",
+   "name": "Mushroom, fresh, stewed (without salt)",
+   "kcal": 43.0,
+   "protein": 2.8,
+   "fat": 0.5,
+   "carbs": 5.5
+  },
+  {
+   "code": "04079",
+   "name": "Mushroom, dried, boiled, drained (without salt)",
+   "kcal": 162.0,
+   "protein": 7.0,
+   "fat": 1.6,
+   "carbs": 18.5
+  },
+  {
+   "code": "04080",
+   "name": "Okra, fresh, boiled, drained (without salt)",
+   "kcal": 29.0,
+   "protein": 1.8,
+   "fat": 0.2,
+   "carbs": 4.1
+  },
+  {
+   "code": "04081",
+   "name": "Okra, fresh, stewed (without salt)",
+   "kcal": 35.0,
+   "protein": 2.2,
+   "fat": 0.2,
+   "carbs": 6.1
+  },
+  {
+   "code": "04084",
+   "name": "Pumpkin, leaves, boiled, drained (without salt)",
+   "kcal": 35.0,
+   "protein": 4.0,
+   "fat": 0.7,
+   "carbs": 2.1
+  },
+  {
+   "code": "04085",
+   "name": "Pumpkin, leaves, steamed (without salt)",
+   "kcal": 32.0,
+   "protein": 3.7,
+   "fat": 0.6,
+   "carbs": 1.9
+  },
+  {
+   "code": "04086",
+   "name": "Spider plant, leaves, boiled, drained (without salt)",
+   "kcal": 41.0,
+   "protein": 4.6,
+   "fat": 0.7,
+   "carbs": 2.0
+  },
+  {
+   "code": "04087",
+   "name": "Spider plant, leaves, steamed (without salt)",
+   "kcal": 38.0,
+   "protein": 4.2,
+   "fat": 0.7,
+   "carbs": 1.9
+  },
+  {
+   "code": "04088",
+   "name": "Spinach, leaves, boiled, drained (without salt)",
+   "kcal": 28.0,
+   "protein": 2.9,
+   "fat": 0.4,
+   "carbs": 1.2
+  },
+  {
+   "code": "04089",
+   "name": "Spinach, leaves, stewed (without salt)",
+   "kcal": 33.0,
+   "protein": 3.5,
+   "fat": 0.4,
+   "carbs": 1.4
+  },
+  {
+   "code": "04091",
+   "name": "Spinach, Swiss chard, leaves, stewed (without salt)",
+   "kcal": 30.0,
+   "protein": 3.9,
+   "fat": 0.3,
+   "carbs": 0.9
+  },
+  {
+   "code": "04094",
+   "name": "Squash, butternut, peeled, flesh, baked (without salt)",
+   "kcal": 51.0,
+   "protein": 1.7,
+   "fat": 0.1,
+   "carbs": 9.2
+  },
+  {
+   "code": "04095",
+   "name": "Stinging nettle, leaves, boiled, drained (without salt)",
+   "kcal": 56.0,
+   "protein": 5.1,
+   "fat": 0.7,
+   "carbs": 6.4
+  },
+  {
+   "code": "04096",
+   "name": "Stinging nettle, leaves, steamed (without salt)",
+   "kcal": 51.0,
+   "protein": 4.7,
+   "fat": 0.6,
+   "carbs": 5.8
+  },
+  {
+   "code": "04097",
+   "name": "Tomato, green, boiled, drained (without salt)",
+   "kcal": 29.0,
+   "protein": 1.4,
+   "fat": 0.3,
+   "carbs": 4.2
+  },
+  {
+   "code": "04098",
+   "name": "Tomato, red, ripe, boiled, drained (without salt)",
+   "kcal": 28.0,
+   "protein": 1.3,
+   "fat": 0.3,
+   "carbs": 4.2
+  },
+  {
+   "code": "05001",
+   "name": "Apple, green skin, unpeeled, raw",
+   "kcal": 55.0,
+   "protein": 0.3,
+   "fat": 0.0,
+   "carbs": 12.2
+  },
+  {
+   "code": "05002",
+   "name": "Apple, red, unpeeled, raw",
+   "kcal": 57.0,
+   "protein": 0.3,
+   "fat": 0.1,
+   "carbs": 12.4
+  },
+  {
+   "code": "05003",
+   "name": "Avocado, ripe, raw",
+   "kcal": 185.0,
+   "protein": 1.6,
+   "fat": 19.6,
+   "carbs": 0.0
+  },
+  {
+   "code": "05004",
+   "name": "Banana, cavendish, raw",
+   "kcal": 95.0,
+   "protein": 1.08,
+   "fat": 0.3,
+   "carbs": 20.6
+  },
+  {
+   "code": "05005",
+   "name": "Baobab fruit, powderly part, dry, raw",
+   "kcal": 315.0,
+   "protein": 2.3,
+   "fat": 0.4,
+   "carbs": 72.2
+  },
+  {
+   "code": "05006",
+   "name": "Custard apple, peeled, raw",
+   "kcal": 92.0,
+   "protein": 1.7,
+   "fat": 0.7,
+   "carbs": 17.0
+  },
+  {
+   "code": "05007",
+   "name": "Date, dried",
+   "kcal": 305.0,
+   "protein": 2.4,
+   "fat": 0.2,
+   "carbs": 68.7
+  },
+  {
+   "code": "05008",
+   "name": "Date, raw",
+   "kcal": 152.0,
+   "protein": 1.6,
+   "fat": 0.1,
+   "carbs": 35.3
+  },
+  {
+   "code": "05009",
+   "name": "Doumpalm fruit, raw",
+   "kcal": 280.0,
+   "protein": 2.8,
+   "fat": 0.7,
+   "carbs": 58.3
+  },
+  {
+   "code": "05010",
+   "name": "Grapes, green, raw",
+   "kcal": 71.0,
+   "protein": 0.6,
+   "fat": 0.1,
+   "carbs": 16.0
+  },
+  {
+   "code": "05011",
+   "name": "Guava, pink-fleshed, raw",
+   "kcal": 48.0,
+   "protein": 1.1,
+   "fat": 1.1,
+   "carbs": 0.9
+  },
+  {
+   "code": "05012",
+   "name": "Jackfruit, fruit, yellow-fleshed, peeled, raw",
+   "kcal": 95.0,
+   "protein": 1.4,
+   "fat": 0.2,
+   "carbs": 20.5
+  },
+  {
+   "code": "05013",
+   "name": "Lemon, juice, home squeezed",
+   "kcal": 47.0,
+   "protein": 0.6,
+   "fat": 0.2,
+   "carbs": 9.5
+  },
+  {
+   "code": "05014",
+   "name": "Lemon peel, raw",
+   "kcal": 52.0,
+   "protein": 1.5,
+   "fat": 0.3,
+   "carbs": 5.4
+  },
+  {
+   "code": "05015",
+   "name": "Lemon, pulp, raw",
+   "kcal": 37.0,
+   "protein": 0.82,
+   "fat": 0.2,
+   "carbs": 6.7
+  },
+  {
+   "code": "05016",
+   "name": "Lime, juice",
+   "kcal": 30.0,
+   "protein": 0.7,
+   "fat": 0.2,
+   "carbs": 4.3
+  },
+  {
+   "code": "05017",
+   "name": "Lime, pulp, raw",
+   "kcal": 42.0,
+   "protein": 0.7,
+   "fat": 0.2,
+   "carbs": 7.4
+  },
+  {
+   "code": "05018",
+   "name": "Loquat, peeled, raw",
+   "kcal": 51.0,
+   "protein": 0.62,
+   "fat": 0.2,
+   "carbs": 9.5
+  },
+  {
+   "code": "05019",
+   "name": "Mango, ripe, raw",
+   "kcal": 64.0,
+   "protein": 0.6,
+   "fat": 0.3,
+   "carbs": 14.0
+  },
+  {
+   "code": "05020",
+   "name": "Mango, unripe, raw",
+   "kcal": 45.0,
+   "protein": 0.8,
+   "fat": 0.1,
+   "carbs": 8.9
+  },
+  {
+   "code": "05021",
+   "name": "Mulberry, raw",
+   "kcal": 35.0,
+   "protein": 1.6,
+   "fat": 0.2,
+   "carbs": 5.6
+  },
+  {
+   "code": "05022",
+   "name": "Orange, Juice",
+   "kcal": 18.0,
+   "protein": 0.4,
+   "fat": 0.1,
+   "carbs": 3.6
+  },
+  {
+   "code": "05023",
+   "name": "Orange, pulp, raw",
+   "kcal": 42.0,
+   "protein": 0.9,
+   "fat": 0.2,
+   "carbs": 7.5
+  },
+  {
+   "code": "05024",
+   "name": "Papaya, yellow skin, peeled, raw",
+   "kcal": 36.0,
+   "protein": 0.6,
+   "fat": 0.3,
+   "carbs": 6.8
+  },
+  {
+   "code": "05025",
+   "name": "Passion fruit, dark purple skin, raw",
+   "kcal": 75.0,
+   "protein": 2.4,
+   "fat": 0.9,
+   "carbs": 8.7
+  },
+  {
+   "code": "05026",
+   "name": "Passion Fruit, juice",
+   "kcal": 96.0,
+   "protein": 0.8,
+   "fat": 0.1,
+   "carbs": 22.9
+  },
+  {
+   "code": "05027",
+   "name": "Peach, yellow-fleshed, unpeeled, raw",
+   "kcal": 48.0,
+   "protein": 1.0,
+   "fat": 0.1,
+   "carbs": 9.9
+  },
+  {
+   "code": "05028",
+   "name": "Pear, unpeeled, raw",
+   "kcal": 48.0,
+   "protein": 0.4,
+   "fat": 0.2,
+   "carbs": 9.1
+  },
+  {
+   "code": "05029",
+   "name": "Pineapple, canned in syrup, whole contents",
+   "kcal": 93.0,
+   "protein": 0.3,
+   "fat": 0.6,
+   "carbs": 21.2
+  },
+  {
+   "code": "05030",
+   "name": "Pineapple, raw",
+   "kcal": 41.0,
+   "protein": 0.48,
+   "fat": 0.2,
+   "carbs": 8.1
+  },
+  {
+   "code": "05031",
+   "name": "Plum, purple skin, raw",
+   "kcal": 47.0,
+   "protein": 0.7,
+   "fat": 0.1,
+   "carbs": 9.9
+  },
+  {
+   "code": "05032",
+   "name": "Pomegranate, raw",
+   "kcal": 74.0,
+   "protein": 1.6,
+   "fat": 0.2,
+   "carbs": 13.3
+  },
+  {
+   "code": "05033",
+   "name": "Raspberry, raw",
+   "kcal": 54.0,
+   "protein": 1.4,
+   "fat": 0.2,
+   "carbs": 8.9
+  },
+  {
+   "code": "05034",
+   "name": "Strawberry, raw",
+   "kcal": 35.0,
+   "protein": 0.7,
+   "fat": 0.2,
+   "carbs": 6.3
+  },
+  {
+   "code": "05035",
+   "name": "Tangerine, juice, non-commercial",
+   "kcal": 46.0,
+   "protein": 0.6,
+   "fat": 0.2,
+   "carbs": 10.3
+  },
+  {
+   "code": "05036",
+   "name": "Tangerine, pulp, raw",
+   "kcal": 52.0,
+   "protein": 0.87,
+   "fat": 0.2,
+   "carbs": 10.8
+  },
+  {
+   "code": "05037",
+   "name": "Tree tomato, dark red skin, peeled, raw",
+   "kcal": 43.0,
+   "protein": 2.1,
+   "fat": 0.3,
+   "carbs": 4.6
+  },
+  {
+   "code": "05038",
+   "name": "Watermelon, fruit, green with white stripes, raw",
+   "kcal": 26.0,
+   "protein": 0.6,
+   "fat": 0.3,
+   "carbs": 5.0
+  },
+  {
+   "code": "06001",
+   "name": "Butter (cow milk), no added salt (~80-84% fat)",
+   "kcal": 735.0,
+   "protein": 1.1,
+   "fat": 81.3,
+   "carbs": 0.0
+  },
+  {
+   "code": "06002",
+   "name": "Butter (cow milk), salted (~80% fat)",
+   "kcal": 739.0,
+   "protein": 1.1,
+   "fat": 81.3,
+   "carbs": 0.6
+  },
+  {
+   "code": "06003",
+   "name": "Cheese, cheddar, regular fat",
+   "kcal": 401.0,
+   "protein": 26.0,
+   "fat": 32.8,
+   "carbs": 0.4
+  },
+  {
+   "code": "06004",
+   "name": "Cheese, cottage (cow milk), plain, skimmed",
+   "kcal": 91.0,
+   "protein": 13.3,
+   "fat": 2.5,
+   "carbs": 3.8
+  },
+  {
+   "code": "06005",
+   "name": "Cheese, cottage (cow milk), plain, whole",
+   "kcal": 121.0,
+   "protein": 15.4,
+   "fat": 5.7,
+   "carbs": 2.1
+  },
+  {
+   "code": "06006",
+   "name": "Cheese, cottage, Milk, Cow, Sour",
+   "kcal": 122.0,
+   "protein": 13.7,
+   "fat": 4.3,
+   "carbs": 7.2
+  },
+  {
+   "code": "06007",
+   "name": "Cream, pure, 35% fat",
+   "kcal": 229.0,
+   "protein": 2.4,
+   "fat": 23.6,
+   "carbs": 1.7
+  },
+  {
+   "code": "06008",
+   "name": "Ghee (cow milk)",
+   "kcal": 898.0,
+   "protein": 0.3,
+   "fat": 99.9,
+   "carbs": 0.0
+  },
+  {
+   "code": "06014",
+   "name": "Milk, camel, whole, fresh, raw",
+   "kcal": 52.0,
+   "protein": 2.2,
+   "fat": 2.8,
+   "carbs": 4.5
+  },
+  {
+   "code": "06015",
+   "name": "Milk, cow, condensed, skimmed, sweetened, raw",
+   "kcal": 284.0,
+   "protein": 9.9,
+   "fat": 0.2,
+   "carbs": 60.7
+  },
+  {
+   "code": "06016",
+   "name": "Milk, cow, condensed, whole, sweetened, raw",
+   "kcal": 335.0,
+   "protein": 8.3,
+   "fat": 9.2,
+   "carbs": 54.8
+  },
+  {
+   "code": "06017",
+   "name": "Milk, cow, powder, skimmed",
+   "kcal": 361.0,
+   "protein": 37.2,
+   "fat": 0.9,
+   "carbs": 51.0
+  },
+  {
+   "code": "06018",
+   "name": "Milk, cow, powder, whole",
+   "kcal": 495.0,
+   "protein": 26.1,
+   "fat": 26.4,
+   "carbs": 38.4
+  },
+  {
+   "code": "06019",
+   "name": "Milk, cow, skimmed, raw",
+   "kcal": 38.0,
+   "protein": 3.5,
+   "fat": 0.1,
+   "carbs": 5.8
+  },
+  {
+   "code": "06020",
+   "name": "Milk, cow, whole, fermented (Lala - Industrial)",
+   "kcal": 65.0,
+   "protein": 2.8,
+   "fat": 4.1,
+   "carbs": 4.1
+  },
+  {
+   "code": "06021",
+   "name": "Milk, cow, whole, fermented (Lala - mursik)",
+   "kcal": 58.0,
+   "protein": 3.1,
+   "fat": 3.5,
+   "carbs": 3.6
+  },
+  {
+   "code": "06022",
+   "name": "Milk, cow, whole, fresh, raw",
+   "kcal": 70.0,
+   "protein": 3.3,
+   "fat": 3.5,
+   "carbs": 6.1
+  },
+  {
+   "code": "06023",
+   "name": "Milk, goat, fluid, whole, raw",
+   "kcal": 78.0,
+   "protein": 3.5,
+   "fat": 4.5,
+   "carbs": 5.8
+  },
+  {
+   "code": "06024",
+   "name": "Milk, human/breast, mature, fluid",
+   "kcal": 73.0,
+   "protein": 1.2,
+   "fat": 4.4,
+   "carbs": 7.1
+  },
+  {
+   "code": "06025",
+   "name": "Milk, sheep, fluid, whole, raw",
+   "kcal": 94.0,
+   "protein": 5.1,
+   "fat": 5.8,
+   "carbs": 5.2
+  },
+  {
+   "code": "06026",
+   "name": "Yoghurt, cow milk, whole, plain",
+   "kcal": 85.0,
+   "protein": 2.9,
+   "fat": 3.1,
+   "carbs": 11.3
+  },
+  {
+   "code": "06027",
+   "name": "Milk, camel, whole, fresh, boiled",
+   "kcal": 62.0,
+   "protein": 2.6,
+   "fat": 3.3,
+   "carbs": 5.3
+  },
+  {
+   "code": "06028",
+   "name": "Milk, cow, skimmed, boiled",
+   "kcal": 45.0,
+   "protein": 4.1,
+   "fat": 0.1,
+   "carbs": 6.8
+  },
+  {
+   "code": "06029",
+   "name": "Milk, cow, whole, fresh, boiled",
+   "kcal": 82.0,
+   "protein": 3.9,
+   "fat": 4.2,
+   "carbs": 7.2
+  },
+  {
+   "code": "06030",
+   "name": "Milk, goat, fluid, whole, boiled",
+   "kcal": 92.0,
+   "protein": 4.1,
+   "fat": 5.3,
+   "carbs": 6.8
+  },
+  {
+   "code": "06031",
+   "name": "Milk, sheep, fluid, whole, boiled",
+   "kcal": 110.0,
+   "protein": 6.0,
+   "fat": 6.8,
+   "carbs": 6.2
+  },
+  {
+   "code": "07001",
+   "name": "Beef, high fat, w/o bones, raw",
+   "kcal": 284.0,
+   "protein": 18.6,
+   "fat": 24.1,
+   "carbs": 0.0
+  },
+  {
+   "code": "07002",
+   "name": "Beef, lean, raw",
+   "kcal": 104.0,
+   "protein": 20.6,
+   "fat": 2.3,
+   "carbs": 0.4
+  },
+  {
+   "code": "07003",
+   "name": "Beef, liver, raw",
+   "kcal": 120.0,
+   "protein": 20.0,
+   "fat": 4.2,
+   "carbs": 0.7
+  },
+  {
+   "code": "07004",
+   "name": "Beef, medium fat, w/o bones, raw",
+   "kcal": 151.0,
+   "protein": 19.7,
+   "fat": 7.2,
+   "carbs": 1.8
+  },
+  {
+   "code": "07006",
+   "name": "Camel Meat",
+   "kcal": 197.0,
+   "protein": 18.6,
+   "fat": 8.9,
+   "carbs": 10.8
+  },
+  {
+   "code": "07007",
+   "name": "Cow's blood, raw",
+   "kcal": 95.0,
+   "protein": 13.8,
+   "fat": 0.9,
+   "carbs": 8.0
+  },
+  {
+   "code": "07008",
+   "name": "Duck, meat and skin, fresh, raw",
+   "kcal": 253.0,
+   "protein": 17.8,
+   "fat": 21.2,
+   "carbs": 0.0
+  },
+  {
+   "code": "07009",
+   "name": "Chicken, unespecified part, w/o bone, meat&skin, raw",
+   "kcal": 207.0,
+   "protein": 18.7,
+   "fat": 13.0,
+   "carbs": 3.8
+  },
+  {
+   "code": "07010",
+   "name": "Egg, chicken, white (albumen), raw",
+   "kcal": 48.0,
+   "protein": 11.2,
+   "fat": 0.0,
+   "carbs": 0.9
+  },
+  {
+   "code": "07011",
+   "name": "Egg, chicken, whole, raw",
+   "kcal": 134.0,
+   "protein": 12.7,
+   "fat": 8.1,
+   "carbs": 2.4
+  },
+  {
+   "code": "07012",
+   "name": "Egg, chicken, yolk, raw",
+   "kcal": 331.0,
+   "protein": 16.1,
+   "fat": 28.2,
+   "carbs": 3.2
+  },
+  {
+   "code": "07013",
+   "name": "Goat blood, raw",
+   "kcal": 69.0,
+   "protein": 3.8,
+   "fat": 3.9,
+   "carbs": 4.9
+  },
+  {
+   "code": "07014",
+   "name": "Goat, lean, raw",
+   "kcal": 119.0,
+   "protein": 19.5,
+   "fat": 4.3,
+   "carbs": 0.6
+  },
+  {
+   "code": "07015",
+   "name": "Goat liver, raw",
+   "kcal": 115.0,
+   "protein": 20.2,
+   "fat": 3.9,
+   "carbs": 0.0
+  },
+  {
+   "code": "07016",
+   "name": "Goat, medium fat, raw",
+   "kcal": 166.0,
+   "protein": 18.6,
+   "fat": 8.6,
+   "carbs": 3.5
+  },
+  {
+   "code": "07017",
+   "name": "Guinea fowl, meat, with skin",
+   "kcal": 112.0,
+   "protein": 20.5,
+   "fat": 3.2,
+   "carbs": 0.1
+  },
+  {
+   "code": "07018",
+   "name": "Lamb liver, raw",
+   "kcal": 161.0,
+   "protein": 20.4,
+   "fat": 7.5,
+   "carbs": 3.1
+  },
+  {
+   "code": "07019",
+   "name": "Lamb, raw (unspecified part)",
+   "kcal": 269.0,
+   "protein": 17.0,
+   "fat": 22.7,
+   "carbs": 0.0
+  },
+  {
+   "code": "07020",
+   "name": "Pork, meat, raw (unspecified part)",
+   "kcal": 286.0,
+   "protein": 18.9,
+   "fat": 23.5,
+   "carbs": 0.0
+  },
+  {
+   "code": "07021",
+   "name": "Rabbit meat, raw",
+   "kcal": 151.0,
+   "protein": 24.4,
+   "fat": 4.8,
+   "carbs": 2.5
+  },
+  {
+   "code": "07022",
+   "name": "Sausage, beef, raw",
+   "kcal": 238.0,
+   "protein": 12.0,
+   "fat": 16.3,
+   "carbs": 9.7
+  },
+  {
+   "code": "07023",
+   "name": "Sausage, frankfurters",
+   "kcal": 274.0,
+   "protein": 10.0,
+   "fat": 25.0,
+   "carbs": 1.6
+  },
+  {
+   "code": "07024",
+   "name": "Sausage, liver, raw",
+   "kcal": 322.0,
+   "protein": 13.0,
+   "fat": 28.5,
+   "carbs": 3.4
+  },
+  {
+   "code": "07025",
+   "name": "Sausage, pork, raw",
+   "kcal": 343.0,
+   "protein": 11.5,
+   "fat": 32.0,
+   "carbs": 1.7
+  },
+  {
+   "code": "07026",
+   "name": "Quail, flesh & skin, raw",
+   "kcal": 175.0,
+   "protein": 19.1,
+   "fat": 11.5,
+   "carbs": 0.0
+  },
+  {
+   "code": "07027",
+   "name": "Egg, chicken, whole, boiled (without salt)",
+   "kcal": 134.0,
+   "protein": 12.7,
+   "fat": 8.1,
+   "carbs": 2.0
+  },
+  {
+   "code": "07028",
+   "name": "Egg, chicken, whole, poached (without salt)",
+   "kcal": 152.0,
+   "protein": 14.4,
+   "fat": 9.2,
+   "carbs": 3.0
+  },
+  {
+   "code": "07029",
+   "name": "Egg, chicken, yolk, boiled (without salt)",
+   "kcal": 331.0,
+   "protein": 16.1,
+   "fat": 28.2,
+   "carbs": 3.0
+  },
+  {
+   "code": "07030",
+   "name": "Egg, chicken, white (albumin), boiled (without salt)",
+   "kcal": 48.0,
+   "protein": 11.2,
+   "fat": 0.0,
+   "carbs": 1.0
+  },
+  {
+   "code": "07034",
+   "name": "Beef, lean, boiled (without salt)",
+   "kcal": 209.0,
+   "protein": 41.9,
+   "fat": 4.6,
+   "carbs": 0.0
+  },
+  {
+   "code": "07035",
+   "name": "Beef, lean, grilled (without salt and fat)",
+   "kcal": 142.0,
+   "protein": 28.5,
+   "fat": 3.1,
+   "carbs": 0.0
+  },
+  {
+   "code": "07036",
+   "name": "Beef, lean, stewed (without salt)",
+   "kcal": 194.0,
+   "protein": 38.8,
+   "fat": 4.3,
+   "carbs": 0.0
+  },
+  {
+   "code": "07037",
+   "name": "Beef, liver, boiled (without salt)",
+   "kcal": 178.0,
+   "protein": 30.2,
+   "fat": 6.4,
+   "carbs": 0.0
+  },
+  {
+   "code": "07038",
+   "name": "Beef, medium fat, without bones, boiled (without salt)",
+   "kcal": 197.0,
+   "protein": 32.8,
+   "fat": 7.4,
+   "carbs": 0.0
+  },
+  {
+   "code": "07040",
+   "name": "Beef, medium fat, without bones, stewed (without salt)",
+   "kcal": 224.0,
+   "protein": 30.7,
+   "fat": 11.3,
+   "carbs": 0.0
+  },
+  {
+   "code": "07043",
+   "name": "Goat, lean, boiled (without salt)",
+   "kcal": 174.0,
+   "protein": 29.1,
+   "fat": 6.4,
+   "carbs": 0.0
+  },
+  {
+   "code": "07044",
+   "name": "Goat, lean, grilled (without salt and fat)",
+   "kcal": 169.0,
+   "protein": 28.3,
+   "fat": 6.2,
+   "carbs": 0.0
+  },
+  {
+   "code": "07045",
+   "name": "Goat, liver, boiled (without salt)",
+   "kcal": 176.0,
+   "protein": 30.5,
+   "fat": 6.0,
+   "carbs": 0.0
+  },
+  {
+   "code": "07049",
+   "name": "Lamb, unspecified part, boiled (without salt)",
+   "kcal": 344.0,
+   "protein": 25.4,
+   "fat": 26.9,
+   "carbs": 0.0
+  },
+  {
+   "code": "07053",
+   "name": "Rabbit meat, stewed (without salt)",
+   "kcal": 207.0,
+   "protein": 35.8,
+   "fat": 7.1,
+   "carbs": 0.0
+  },
+  {
+   "code": "07054",
+   "name": "Rabbit meat, roasted (without salt and fat)",
+   "kcal": 160.0,
+   "protein": 27.7,
+   "fat": 5.5,
+   "carbs": 0.0
+  },
+  {
+   "code": "07056",
+   "name": "Sausage, frankfurters, boiled (without salt)",
+   "kcal": 272.0,
+   "protein": 10.3,
+   "fat": 25.3,
+   "carbs": 0.0
+  },
+  {
+   "code": "07058",
+   "name": "Sausage, pork, boiled (without salt)",
+   "kcal": 355.0,
+   "protein": 12.5,
+   "fat": 33.6,
+   "carbs": 0.0
+  },
+  {
+   "code": "07059",
+   "name": "Sausage, pork, grilled (without salt and fat)",
+   "kcal": 419.0,
+   "protein": 16.0,
+   "fat": 39.0,
+   "carbs": 0.0
+  },
+  {
+   "code": "08001",
+   "name": "Cod, fillet, raw",
+   "kcal": 73.0,
+   "protein": 17.0,
+   "fat": 0.6,
+   "carbs": 0.0
+  },
+  {
+   "code": "08003",
+   "name": "Eel, raw",
+   "kcal": 176.0,
+   "protein": 17.7,
+   "fat": 11.7,
+   "carbs": 0.0
+  },
+  {
+   "code": "08004",
+   "name": "Herring stock, raw",
+   "kcal": 114.0,
+   "protein": 18.9,
+   "fat": 4.3,
+   "carbs": 0.0
+  },
+  {
+   "code": "08005",
+   "name": "Lungfish, fillet, raw",
+   "kcal": 73.0,
+   "protein": 15.9,
+   "fat": 1.0,
+   "carbs": 0.0
+  },
+  {
+   "code": "08006",
+   "name": "Mudfish (kamongo), fillet, raw",
+   "kcal": 102.0,
+   "protein": 17.8,
+   "fat": 3.5,
+   "carbs": 0.0
+  },
+  {
+   "code": "08007",
+   "name": "Mackerel, raw",
+   "kcal": 127.0,
+   "protein": 18.7,
+   "fat": 5.9,
+   "carbs": 0.0
+  },
+  {
+   "code": "08008",
+   "name": "Nile perch, dry, raw",
+   "kcal": 388.0,
+   "protein": 71.8,
+   "fat": 10.7,
+   "carbs": 1.2
+  },
+  {
+   "code": "08009",
+   "name": "Nile perch, fillet w/o bones, raw",
+   "kcal": 84.0,
+   "protein": 19.0,
+   "fat": 0.9,
+   "carbs": 0.0
+  },
+  {
+   "code": "08010",
+   "name": "Nile tilapia, fillet, w/o skin and bones, raw",
+   "kcal": 92.0,
+   "protein": 19.7,
+   "fat": 1.5,
+   "carbs": 0.0
+  },
+  {
+   "code": "08011",
+   "name": "Prawns, flesh, raw",
+   "kcal": 99.0,
+   "protein": 18.4,
+   "fat": 1.1,
+   "carbs": 3.9
+  },
+  {
+   "code": "08012",
+   "name": "Sardine, flesh, raw",
+   "kcal": 145.0,
+   "protein": 19.5,
+   "fat": 7.4,
+   "carbs": 0.0
+  },
+  {
+   "code": "08013",
+   "name": "Shark, raw",
+   "kcal": 94.0,
+   "protein": 21.6,
+   "fat": 0.8,
+   "carbs": 0.0
+  },
+  {
+   "code": "08014",
+   "name": "Tuna, raw",
+   "kcal": 118.0,
+   "protein": 25.0,
+   "fat": 2.0,
+   "carbs": 0.0
+  },
+  {
+   "code": "08015",
+   "name": "Cod, fillet, steamed (without salt)",
+   "kcal": 90.0,
+   "protein": 20.7,
+   "fat": 0.7,
+   "carbs": 0.0
+  },
+  {
+   "code": "08016",
+   "name": "Cod, fillet, grilled (without salt and fat)",
+   "kcal": 98.0,
+   "protein": 22.7,
+   "fat": 0.8,
+   "carbs": 0.0
+  },
+  {
+   "code": "08017",
+   "name": "Cod, fillet, boiled in recipe (without salt and fat)",
+   "kcal": 90.0,
+   "protein": 20.7,
+   "fat": 0.7,
+   "carbs": 0.0
+  },
+  {
+   "code": "08019",
+   "name": "Eel, steamed (without salt)",
+   "kcal": 199.0,
+   "protein": 21.3,
+   "fat": 12.6,
+   "carbs": 0.0
+  },
+  {
+   "code": "08020",
+   "name": "Eel, grilled (without salt and fat)",
+   "kcal": 210.0,
+   "protein": 23.0,
+   "fat": 13.1,
+   "carbs": 0.0
+  },
+  {
+   "code": "08021",
+   "name": "Eel, boiled in recipe (without salt and fat)",
+   "kcal": 212.0,
+   "protein": 21.3,
+   "fat": 14.0,
+   "carbs": 0.0
+  },
+  {
+   "code": "08025",
+   "name": "Lungfish, fillet, steamed (without salt)",
+   "kcal": 88.0,
+   "protein": 19.1,
+   "fat": 1.2,
+   "carbs": 0.0
+  },
+  {
+   "code": "08026",
+   "name": "Lungfish, fillet, grilled (without salt and fat)",
+   "kcal": 94.0,
+   "protein": 20.6,
+   "fat": 1.3,
+   "carbs": 0.0
+  },
+  {
+   "code": "08028",
+   "name": "Mudfish (kamongo), fillet, steamed (without salt)",
+   "kcal": 123.0,
+   "protein": 21.5,
+   "fat": 4.2,
+   "carbs": 0.0
+  },
+  {
+   "code": "08031",
+   "name": "Prawns, fresh, steamed (without salt)",
+   "kcal": 119.0,
+   "protein": 22.2,
+   "fat": 1.3,
+   "carbs": 5.0
+  },
+  {
+   "code": "08032",
+   "name": "Prawns, fresh, grilled (without salt and fat)",
+   "kcal": 115.0,
+   "protein": 21.4,
+   "fat": 1.3,
+   "carbs": 4.0
+  },
+  {
+   "code": "08033",
+   "name": "Prawns, fresh, boiled in recipe (without salt and fat)",
+   "kcal": 119.0,
+   "protein": 22.2,
+   "fat": 1.3,
+   "carbs": 5.0
+  },
+  {
+   "code": "08034",
+   "name": "Sardine, fresh, steamed (without salt)",
+   "kcal": 159.0,
+   "protein": 23.0,
+   "fat": 7.4,
+   "carbs": 0.0
+  },
+  {
+   "code": "08035",
+   "name": "Sardine, fresh, grilled (without salt and fat)",
+   "kcal": 175.0,
+   "protein": 26.8,
+   "fat": 7.5,
+   "carbs": 0.0
+  },
+  {
+   "code": "08037",
+   "name": "Shark, steamed (without salt)",
+   "kcal": 113.0,
+   "protein": 26.0,
+   "fat": 1.0,
+   "carbs": 0.0
+  },
+  {
+   "code": "08038",
+   "name": "Shark, grilled (without salt and fat)",
+   "kcal": 122.0,
+   "protein": 28.1,
+   "fat": 1.1,
+   "carbs": 0.0
+  },
+  {
+   "code": "08039",
+   "name": "Shark, boiled in recipe (without salt and fat)",
+   "kcal": 113.0,
+   "protein": 26.0,
+   "fat": 1.0,
+   "carbs": 0.0
+  },
+  {
+   "code": "08040",
+   "name": "Tuna, steamed (without salt)",
+   "kcal": 148.0,
+   "protein": 31.2,
+   "fat": 2.5,
+   "carbs": 0.0
+  },
+  {
+   "code": "08041",
+   "name": "Tuna, grilled (without salt and fat)",
+   "kcal": 160.0,
+   "protein": 33.8,
+   "fat": 2.7,
+   "carbs": 0.0
+  },
+  {
+   "code": "08042",
+   "name": "Tuna, boiled in recipe (without salt and fat)",
+   "kcal": 148.0,
+   "protein": 31.2,
+   "fat": 2.5,
+   "carbs": 0.0
+  },
+  {
+   "code": "09001",
+   "name": "Animal fat/ lard",
+   "kcal": 890.0,
+   "protein": 0.0,
+   "fat": 99.0,
+   "carbs": 0.0
+  },
+  {
+   "code": "09002",
+   "name": "Corn oil",
+   "kcal": 900.0,
+   "protein": 0.0,
+   "fat": 99.9,
+   "carbs": 0.1
+  },
+  {
+   "code": "09003",
+   "name": "Fish liver oil",
+   "kcal": 900.0,
+   "protein": 0.0,
+   "fat": 100.0,
+   "carbs": 0.0
+  },
+  {
+   "code": "09004",
+   "name": "Margarine,20% fat",
+   "kcal": 177.0,
+   "protein": 0.0,
+   "fat": 19.5,
+   "carbs": 0.4
+  },
+  {
+   "code": "09005",
+   "name": "Margarine,60% fat",
+   "kcal": 541.0,
+   "protein": 0.3,
+   "fat": 59.8,
+   "carbs": 0.5
+  },
+  {
+   "code": "09006",
+   "name": "Margarine,80% fat",
+   "kcal": 748.0,
+   "protein": 0.1,
+   "fat": 83.0,
+   "carbs": 0.0
+  },
+  {
+   "code": "09007",
+   "name": "Mustard seed oil",
+   "kcal": 900.0,
+   "protein": 0.0,
+   "fat": 100.0,
+   "carbs": 0.0
+  },
+  {
+   "code": "09008",
+   "name": "Olive oil",
+   "kcal": 900.0,
+   "protein": 0.0,
+   "fat": 100.0,
+   "carbs": 0.0
+  },
+  {
+   "code": "09009",
+   "name": "Peanut oil",
+   "kcal": 900.0,
+   "protein": 0.0,
+   "fat": 100.0,
+   "carbs": 0.0
+  },
+  {
+   "code": "09010",
+   "name": "Red palm oil",
+   "kcal": 891.0,
+   "protein": 0.0,
+   "fat": 99.0,
+   "carbs": 0.0
+  },
+  {
+   "code": "09011",
+   "name": "Shortening, commercial, vegetable fat",
+   "kcal": 900.0,
+   "protein": 0.1,
+   "fat": 100.0,
+   "carbs": 0.0
+  },
+  {
+   "code": "09012",
+   "name": "Soya bean oil",
+   "kcal": 900.0,
+   "protein": 0.0,
+   "fat": 100.0,
+   "carbs": 0.0
+  },
+  {
+   "code": "09013",
+   "name": "Sun flower oil",
+   "kcal": 900.0,
+   "protein": 0.0,
+   "fat": 100.0,
+   "carbs": 0.0
+  },
+  {
+   "code": "10001",
+   "name": "Bambara groundnuts, dried, raw",
+   "kcal": 321.0,
+   "protein": 18.1,
+   "fat": 6.0,
+   "carbs": 34.6
+  },
+  {
+   "code": "10002",
+   "name": "Coconut, fresh, mature fruit, flesh",
+   "kcal": 423.0,
+   "protein": 4.4,
+   "fat": 39.0,
+   "carbs": 8.5
+  },
+  {
+   "code": "10003",
+   "name": "Coconut, fresh, young or immature, flesh",
+   "kcal": 176.0,
+   "protein": 2.0,
+   "fat": 10.8,
+   "carbs": 17.3
+  },
+  {
+   "code": "10004",
+   "name": "Coconut meat, dried (desiccated)",
+   "kcal": 663.0,
+   "protein": 6.7,
+   "fat": 63.7,
+   "carbs": 7.6
+  },
+  {
+   "code": "10005",
+   "name": "Jack fruit, seed, mature, dry, raw",
+   "kcal": 156.0,
+   "protein": 4.8,
+   "fat": 0.6,
+   "carbs": 24.4
+  },
+  {
+   "code": "10006",
+   "name": "Mustard Seeds, Dry, Raw",
+   "kcal": 522.0,
+   "protein": 18.8,
+   "fat": 39.7,
+   "carbs": 15.5
+  },
+  {
+   "code": "10007",
+   "name": "Nut, almond, with or without skin, raw, unsalted",
+   "kcal": 612.0,
+   "protein": 20.2,
+   "fat": 52.8,
+   "carbs": 8.6
+  },
+  {
+   "code": "10008",
+   "name": "Nut, cashew, dry, raw, unsalted",
+   "kcal": 595.0,
+   "protein": 16.5,
+   "fat": 48.0,
+   "carbs": 21.5
+  },
+  {
+   "code": "10009",
+   "name": "Nut, ground nut, with skin, unsalted, dry, raw",
+   "kcal": 593.0,
+   "protein": 20.1,
+   "fat": 48.4,
+   "carbs": 15.0
+  },
+  {
+   "code": "10010",
+   "name": "Nut, macadamia, raw, unsalted",
+   "kcal": 696.0,
+   "protein": 6.8,
+   "fat": 70.9,
+   "carbs": 2.0
+  },
+  {
+   "code": "10011",
+   "name": "Nut, pistachio, raw, unsalted",
+   "kcal": 591.0,
+   "protein": 21.0,
+   "fat": 48.0,
+   "carbs": 13.8
+  },
+  {
+   "code": "10012",
+   "name": "Peanut Butter",
+   "kcal": 593.0,
+   "protein": 20.1,
+   "fat": 48.4,
+   "carbs": 15.0
+  },
+  {
+   "code": "10013",
+   "name": "Seed, pumpkin, hulled & dried, unsalted",
+   "kcal": 575.0,
+   "protein": 24.3,
+   "fat": 47.6,
+   "carbs": 9.6
+  },
+  {
+   "code": "10014",
+   "name": "Seed, sesame (sim sim) unsalted, dry, raw",
+   "kcal": 602.0,
+   "protein": 15.3,
+   "fat": 54.1,
+   "carbs": 6.4
+  },
+  {
+   "code": "10015",
+   "name": "Seed, sunflower, unsalted, dry, raw",
+   "kcal": 595.0,
+   "protein": 18.5,
+   "fat": 49.9,
+   "carbs": 14.7
+  },
+  {
+   "code": "10016",
+   "name": "Water Melon, Seed Kernel, Dry, Raw",
+   "kcal": 590.0,
+   "protein": 30.0,
+   "fat": 47.5,
+   "carbs": 7.6
+  },
+  {
+   "code": "11001",
+   "name": "Honey, Raw",
+   "kcal": 322.0,
+   "protein": 0.4,
+   "fat": 0.0,
+   "carbs": 80.1
+  },
+  {
+   "code": "11002",
+   "name": "Sugarcane, Juice, Raw",
+   "kcal": 37.0,
+   "protein": 0.1,
+   "fat": 0.2,
+   "carbs": 8.5
+  },
+  {
+   "code": "11003",
+   "name": "Sugar, white, granulated or lump",
+   "kcal": 400.0,
+   "protein": 0.0,
+   "fat": 0.0,
+   "carbs": 100.0
+  },
+  {
+   "code": "12001",
+   "name": "Beef, broth",
+   "kcal": 6.0,
+   "protein": 0.9,
+   "fat": 0.3,
+   "carbs": 0.0
+  },
+  {
+   "code": "12002",
+   "name": "Coconut, fresh, water",
+   "kcal": 23.0,
+   "protein": 0.8,
+   "fat": 0.1,
+   "carbs": 4.8
+  },
+  {
+   "code": "12003",
+   "name": "Coffee, instant, dry powder or granules",
+   "kcal": 311.0,
+   "protein": 16.1,
+   "fat": 1.0,
+   "carbs": 50.4
+  },
+  {
+   "code": "12004",
+   "name": "Drinking chocolate, powder",
+   "kcal": 541.0,
+   "protein": 4.4,
+   "fat": 30.9,
+   "carbs": 60.4
+  },
+  {
+   "code": "12005",
+   "name": "Tea, chai, instant dry powder",
+   "kcal": 299.0,
+   "protein": 20.2,
+   "fat": 0.0,
+   "carbs": 50.2
+  },
+  {
+   "code": "13001",
+   "name": "Anise seed",
+   "kcal": 384.0,
+   "protein": 14.9,
+   "fat": 15.9,
+   "carbs": 38.1
+  },
+  {
+   "code": "13002",
+   "name": "Baking powder, dry powder",
+   "kcal": 179.0,
+   "protein": 0.1,
+   "fat": 0.2,
+   "carbs": 43.9
+  },
+  {
+   "code": "13004",
+   "name": "Bay leaf, dried",
+   "kcal": 353.0,
+   "protein": 7.6,
+   "fat": 8.4,
+   "carbs": 48.7
+  },
+  {
+   "code": "13005",
+   "name": "Cardamom, seeds, ground",
+   "kcal": 322.0,
+   "protein": 8.5,
+   "fat": 6.7,
+   "carbs": 42.4
+  },
+  {
+   "code": "13006",
+   "name": "Chilli, fresh, raw",
+   "kcal": 45.0,
+   "protein": 1.2,
+   "fat": 0.4,
+   "carbs": 6.9
+  },
+  {
+   "code": "13007",
+   "name": "Chilli, dried",
+   "kcal": 309.0,
+   "protein": 13.9,
+   "fat": 9.9,
+   "carbs": 25.5
+  },
+  {
+   "code": "13008",
+   "name": "Cinnamon, dried, ground",
+   "kcal": 244.0,
+   "protein": 2.8,
+   "fat": 2.6,
+   "carbs": 26.3
+  },
+  {
+   "code": "13009",
+   "name": "Cloves, dry, raw",
+   "kcal": 251.0,
+   "protein": 6.0,
+   "fat": 10.4,
+   "carbs": 16.0
+  },
+  {
+   "code": "13010",
+   "name": "Coconut, Milk",
+   "kcal": 140.0,
+   "protein": 1.0,
+   "fat": 14.3,
+   "carbs": 1.8
+  },
+  {
+   "code": "13011",
+   "name": "Coriander Leaves, fresh, raw",
+   "kcal": 57.0,
+   "protein": 3.3,
+   "fat": 0.7,
+   "carbs": 7.7
+  },
+  {
+   "code": "13012",
+   "name": "Coriander seed, dried, ground",
+   "kcal": 347.0,
+   "protein": 13.4,
+   "fat": 18.8,
+   "carbs": 10.1
+  },
+  {
+   "code": "13013",
+   "name": "Cumin seeds, dried, raw",
+   "kcal": 432.0,
+   "protein": 13.7,
+   "fat": 25.8,
+   "carbs": 26.1
+  },
+  {
+   "code": "13014",
+   "name": "Curry leaves, fresh, raw",
+   "kcal": 86.0,
+   "protein": 7.7,
+   "fat": 1.3,
+   "carbs": 2.5
+  },
+  {
+   "code": "13015",
+   "name": "Curry powder",
+   "kcal": 344.0,
+   "protein": 10.8,
+   "fat": 13.8,
+   "carbs": 30.6
+  },
+  {
+   "code": "13016",
+   "name": "Fenugreek leaves, fresh, raw",
+   "kcal": 38.0,
+   "protein": 4.4,
+   "fat": 0.2,
+   "carbs": 2.2
+  },
+  {
+   "code": "13017",
+   "name": "Fenugreek seeds, raw",
+   "kcal": 309.0,
+   "protein": 21.4,
+   "fat": 6.4,
+   "carbs": 23.4
+  },
+  {
+   "code": "13018",
+   "name": "Garam masala",
+   "kcal": 368.0,
+   "protein": 15.6,
+   "fat": 15.1,
+   "carbs": 31.0
+  },
+  {
+   "code": "13019",
+   "name": "Garlic, peeled or unpeeled, fresh, raw",
+   "kcal": 152.0,
+   "protein": 6.3,
+   "fat": 2.8,
+   "carbs": 22.7
+  },
+  {
+   "code": "13020",
+   "name": "Ginger, dried, ground",
+   "kcal": 332.0,
+   "protein": 6.9,
+   "fat": 4.5,
+   "carbs": 59.4
+  },
+  {
+   "code": "13021",
+   "name": "Green Ginger (Mature), fresh, raw",
+   "kcal": 89.0,
+   "protein": 2.6,
+   "fat": 1.1,
+   "carbs": 13.4
+  },
+  {
+   "code": "13022",
+   "name": "Mint Leaves, fresh, raw",
+   "kcal": 44.0,
+   "protein": 4.8,
+   "fat": 1.1,
+   "carbs": 0.1
+  },
+  {
+   "code": "13023",
+   "name": "Onion, mature, red skinned, peeled, fresh, raw",
+   "kcal": 42.0,
+   "protein": 1.5,
+   "fat": 0.1,
+   "carbs": 7.6
+  },
+  {
+   "code": "13024",
+   "name": "Onion, spring, raw",
+   "kcal": 31.0,
+   "protein": 1.8,
+   "fat": 0.3,
+   "carbs": 4.1
+  },
+  {
+   "code": "13025",
+   "name": "Parsley, fresh, raw",
+   "kcal": 52.0,
+   "protein": 5.9,
+   "fat": 0.2,
+   "carbs": 4.2
+  },
+  {
+   "code": "13026",
+   "name": "Pepper, ground, black, dry, raw",
+   "kcal": 297.0,
+   "protein": 10.3,
+   "fat": 2.7,
+   "carbs": 44.7
+  },
+  {
+   "code": "13028",
+   "name": "Spice, mixed or all spice",
+   "kcal": 360.0,
+   "protein": 9.4,
+   "fat": 16.3,
+   "carbs": 26.3
+  },
+  {
+   "code": "13029",
+   "name": "Tamarind, fruit, dry, raw",
+   "kcal": 298.0,
+   "protein": 5.0,
+   "fat": 0.6,
+   "carbs": 65.4
+  },
+  {
+   "code": "13030",
+   "name": "Tamarind, fruit, fresh, raw",
+   "kcal": 298.0,
+   "protein": 2.0,
+   "fat": 0.2,
+   "carbs": 69.5
+  },
+  {
+   "code": "13031",
+   "name": "Tomato, sauce (Ketchup)",
+   "kcal": 115.0,
+   "protein": 1.6,
+   "fat": 0.2,
+   "carbs": 26.1
+  },
+  {
+   "code": "13032",
+   "name": "Tomato, paste, with added salt",
+   "kcal": 78.0,
+   "protein": 3.2,
+   "fat": 0.3,
+   "carbs": 13.6
+  },
+  {
+   "code": "13033",
+   "name": "Tomato, soup, condensed, canned",
+   "kcal": 54.0,
+   "protein": 1.0,
+   "fat": 0.3,
+   "carbs": 10.8
+  },
+  {
+   "code": "13034",
+   "name": "Turmeric, dried, ground",
+   "kcal": 300.0,
+   "protein": 6.3,
+   "fat": 3.1,
+   "carbs": 51.7
+  },
+  {
+   "code": "14001",
+   "name": "Grasshopper, Brown, Fresh, Raw",
+   "kcal": 170.0,
+   "protein": 12.8,
+   "fat": 12.8,
+   "carbs": 0.3
+  },
+  {
+   "code": "14002",
+   "name": "Grasshopper, Green, Fresh, Raw",
+   "kcal": 210.0,
+   "protein": 14.5,
+   "fat": 16.3,
+   "carbs": 0.7
+  },
+  {
+   "code": "14003",
+   "name": "Termite, Dry, Raw",
+   "kcal": 557.0,
+   "protein": 35.0,
+   "fat": 43.6,
+   "carbs": 3.4
+  },
+  {
+   "code": "14004",
+   "name": "Termite, Fresh, Raw",
+   "kcal": 367.0,
+   "protein": 30.9,
+   "fat": 27.0,
+   "carbs": 0.0
+  },
+  {
+   "code": "15001",
+   "name": "Uji wa mahindi (Maize Porridge)",
+   "kcal": 52.0,
+   "protein": 1.5,
+   "fat": 1.1,
+   "carbs": 8.5
+  },
+  {
+   "code": "15002",
+   "name": "Sorghum, Finger Millet and Maize Porridge",
+   "kcal": 41.0,
+   "protein": 1.3,
+   "fat": 0.9,
+   "carbs": 6.3
+  },
+  {
+   "code": "15003",
+   "name": "Kaimati (Fried Dumplings)",
+   "kcal": 429.0,
+   "protein": 4.6,
+   "fat": 21.8,
+   "carbs": 52.8
+  },
+  {
+   "code": "15004",
+   "name": "Mahamri (Swahili Doughnuts)",
+   "kcal": 413.0,
+   "protein": 6.0,
+   "fat": 22.1,
+   "carbs": 46.6
+  },
+  {
+   "code": "15005",
+   "name": "Whole Maize Flour Ugali",
+   "kcal": 141.0,
+   "protein": 3.3,
+   "fat": 1.8,
+   "carbs": 26.0
+  },
+  {
+   "code": "15006",
+   "name": "Maize and Finger Millet Flour Ugali",
+   "kcal": 133.0,
+   "protein": 3.1,
+   "fat": 1.3,
+   "carbs": 24.0
+  },
+  {
+   "code": "15007",
+   "name": "Maize, Red Sorghum and Finger Millet Ugali",
+   "kcal": 129.0,
+   "protein": 3.1,
+   "fat": 1.4,
+   "carbs": 23.3
+  },
+  {
+   "code": "15008",
+   "name": "Cassava and Red Sorghum Ugali",
+   "kcal": 116.0,
+   "protein": 2.1,
+   "fat": 0.8,
+   "carbs": 23.4
+  },
+  {
+   "code": "15009",
+   "name": "Refined Maize Flour Ugali",
+   "kcal": 148.0,
+   "protein": 3.4,
+   "fat": 1.9,
+   "carbs": 27.3
+  },
+  {
+   "code": "15010",
+   "name": "Sorghum, Maize flour & Finger Millet Ugali",
+   "kcal": 150.0,
+   "protein": 1.9,
+   "fat": 0.7,
+   "carbs": 32.1
+  },
+  {
+   "code": "15011",
+   "name": "Cassava Flour Ugali",
+   "kcal": 186.0,
+   "protein": 1.1,
+   "fat": 0.3,
+   "carbs": 43.7
+  },
+  {
+   "code": "15012",
+   "name": "Cassava, Millet & Sorghum Porridge",
+   "kcal": 46.0,
+   "protein": 0.5,
+   "fat": 0.1,
+   "carbs": 10.2
+  },
+  {
+   "code": "15013",
+   "name": "Cassava Porridge (Uji wa Muhogo)",
+   "kcal": 28.0,
+   "protein": 0.1,
+   "fat": 0.0,
+   "carbs": 6.8
+  },
+  {
+   "code": "15014",
+   "name": "Finger Millet Porridge (Uji wa Wimbi)",
+   "kcal": 40.0,
+   "protein": 0.7,
+   "fat": 0.2,
+   "carbs": 7.8
+  },
+  {
+   "code": "15015",
+   "name": "Bulrush Millet Porridge (Uji wa Mawele)",
+   "kcal": 83.0,
+   "protein": 2.0,
+   "fat": 1.0,
+   "carbs": 15.7
+  },
+  {
+   "code": "15016",
+   "name": "Rice Flour Porridge (Uji wa Mchele)",
+   "kcal": 56.0,
+   "protein": 0.6,
+   "fat": 1.3,
+   "carbs": 10.2
+  },
+  {
+   "code": "15017",
+   "name": "Omena Stew (Silver Sardine Stew)",
+   "kcal": 180.0,
+   "protein": 8.8,
+   "fat": 13.3,
+   "carbs": 6.0
+  },
+  {
+   "code": "15018",
+   "name": "\"Busara\" (Whole Maize and Finger Millet Porridge)",
+   "kcal": 40.0,
+   "protein": 1.0,
+   "fat": 0.3,
+   "carbs": 7.3
+  },
+  {
+   "code": "15019",
+   "name": "White Chapati",
+   "kcal": 424.0,
+   "protein": 7.8,
+   "fat": 21.1,
+   "carbs": 49.6
+  },
+  {
+   "code": "15020",
+   "name": "Brown Chapati",
+   "kcal": 413.0,
+   "protein": 7.3,
+   "fat": 22.9,
+   "carbs": 40.9
+  },
+  {
+   "code": "15022",
+   "name": "Fried Egg (Mayai ya Kukaangwa)",
+   "kcal": 223.0,
+   "protein": 13.1,
+   "fat": 17.9,
+   "carbs": 2.5
+  },
+  {
+   "code": "15023",
+   "name": "Omelette",
+   "kcal": 121.0,
+   "protein": 6.6,
+   "fat": 7.8,
+   "carbs": 5.3
+  },
+  {
+   "code": "15024",
+   "name": "Spanish Omelette",
+   "kcal": 161.0,
+   "protein": 7.5,
+   "fat": 12.9,
+   "carbs": 3.2
+  },
+  {
+   "code": "15025",
+   "name": "Meat Samosa (Sambusa ya Nyama)",
+   "kcal": 443.0,
+   "protein": 18.8,
+   "fat": 22.2,
+   "carbs": 40.5
+  },
+  {
+   "code": "15026",
+   "name": "Vegetable Samosa (Sambusa ya Mboga)",
+   "kcal": 325.0,
+   "protein": 8.5,
+   "fat": 13.1,
+   "carbs": 40.2
+  },
+  {
+   "code": "15027",
+   "name": "Pancakes (Chapati za Maji)",
+   "kcal": 270.0,
+   "protein": 8.3,
+   "fat": 8.5,
+   "carbs": 39.2
+  },
+  {
+   "code": "15028",
+   "name": "Tosti Mayai (Egg Toast)",
+   "kcal": 280.0,
+   "protein": 12.5,
+   "fat": 10.7,
+   "carbs": 32.4
+  },
+  {
+   "code": "15029",
+   "name": "Drop Scones",
+   "kcal": 449.0,
+   "protein": 7.1,
+   "fat": 29.8,
+   "carbs": 37.4
+  },
+  {
+   "code": "15030",
+   "name": "\"Terere\" (Stir fried amaranth leaves)",
+   "kcal": 83.0,
+   "protein": 3.0,
+   "fat": 5.3,
+   "carbs": 2.9
+  },
+  {
+   "code": "15031",
+   "name": "Sukumawiki (Stir fried kales)",
+   "kcal": 54.0,
+   "protein": 2.5,
+   "fat": 3.2,
+   "carbs": 2.1
+  },
+  {
+   "code": "15032",
+   "name": "Stir-fried Cabbage",
+   "kcal": 100.0,
+   "protein": 1.2,
+   "fat": 8.6,
+   "carbs": 3.1
+  },
+  {
+   "code": "15033",
+   "name": "Mrenda and Seveve (Jute Mallow and Pumpkin leaves)",
+   "kcal": 59.0,
+   "protein": 3.4,
+   "fat": 2.3,
+   "carbs": 5.4
+  },
+  {
+   "code": "15034",
+   "name": "Pumpkin Leaves",
+   "kcal": 99.0,
+   "protein": 3.2,
+   "fat": 6.7,
+   "carbs": 5.5
+  },
+  {
+   "code": "15036",
+   "name": "Pilau (Spiced Rice)",
+   "kcal": 213.0,
+   "protein": 6.9,
+   "fat": 9.4,
+   "carbs": 24.8
+  },
+  {
+   "code": "15037",
+   "name": "Mseto wa Ndengu (Rice with green grams)",
+   "kcal": 103.0,
+   "protein": 3.7,
+   "fat": 1.3,
+   "carbs": 18.4
+  },
+  {
+   "code": "15038",
+   "name": "Mseto wa Maharagwe (Add Rice with Beans)",
+   "kcal": 193.0,
+   "protein": 5.0,
+   "fat": 7.9,
+   "carbs": 23.5
+  },
+  {
+   "code": "15039",
+   "name": "Nderema (Vine Spinach)",
+   "kcal": 72.0,
+   "protein": 3.2,
+   "fat": 5.2,
+   "carbs": 1.4
+  },
+  {
+   "code": "15041",
+   "name": "Qanchibelo (Beef, Maize & Wheat Flour)",
+   "kcal": 133.0,
+   "protein": 9.6,
+   "fat": 3.1,
+   "carbs": 15.7
+  },
+  {
+   "code": "15043",
+   "name": "Gurdo, Marqa (Ugali in Sour Milk)",
+   "kcal": 242.0,
+   "protein": 6.6,
+   "fat": 9.6,
+   "carbs": 29.7
+  },
+  {
+   "code": "15044",
+   "name": "Mchuzi wa ndengu (Green Gram Stew)",
+   "kcal": 109.0,
+   "protein": 6.3,
+   "fat": 4.2,
+   "carbs": 9.3
+  },
+  {
+   "code": "15045",
+   "name": "Mchuzi wa Maharagwe (Bean Stew)",
+   "kcal": 63.0,
+   "protein": 3.5,
+   "fat": 1.4,
+   "carbs": 7.2
+  },
+  {
+   "code": "15046",
+   "name": "Mchuzi wa Ndengu Kamande (Lentil Stew)",
+   "kcal": 108.0,
+   "protein": 7.1,
+   "fat": 3.0,
+   "carbs": 11.1
+  },
+  {
+   "code": "15047",
+   "name": "Nyirinyiri (Camel meat)",
+   "kcal": 521.0,
+   "protein": 34.6,
+   "fat": 33.6,
+   "carbs": 20.0
+  },
+  {
+   "code": "15048",
+   "name": "Mbuboyi (Blood Cooked in Fresh Milk)",
+   "kcal": 97.0,
+   "protein": 11.5,
+   "fat": 2.0,
+   "carbs": 8.3
+  },
+  {
+   "code": "15049",
+   "name": "Ashir",
+   "kcal": 125.0,
+   "protein": 2.7,
+   "fat": 0.9,
+   "carbs": 25.8
+  },
+  {
+   "code": "15051",
+   "name": "Ugali (Cassava, Fingermillet and Sorghum Flour Ugali)",
+   "kcal": 145.0,
+   "protein": 2.0,
+   "fat": 0.6,
+   "carbs": 30.7
+  },
+  {
+   "code": "15052",
+   "name": "Yam Stew",
+   "kcal": 94.0,
+   "protein": 1.5,
+   "fat": 2.4,
+   "carbs": 15.3
+  },
+  {
+   "code": "15053",
+   "name": "Githeri (stewed Maize & Beans)",
+   "kcal": 157.0,
+   "protein": 6.7,
+   "fat": 4.2,
+   "carbs": 19.7
+  },
+  {
+   "code": "15054",
+   "name": "Mukimo (Maize, Beans, Potatoes & Pumpkin Leaves)",
+   "kcal": 118.0,
+   "protein": 5.0,
+   "fat": 0.7,
+   "carbs": 20.5
+  },
+  {
+   "code": "15055",
+   "name": "Githeri (Sauteed Fresh Maize and beans)",
+   "kcal": 185.0,
+   "protein": 6.9,
+   "fat": 7.2,
+   "carbs": 17.8
+  },
+  {
+   "code": "15056",
+   "name": "Matoke (Stewed Green Bananas & Meat)",
+   "kcal": 118.0,
+   "protein": 6.0,
+   "fat": 4.1,
+   "carbs": 13.3
+  },
+  {
+   "code": "15057",
+   "name": "Mukimo (Fresh Maize, Potatoes & Pumpkin Leaves)",
+   "kcal": 109.0,
+   "protein": 3.0,
+   "fat": 1.0,
+   "carbs": 18.5
+  },
+  {
+   "code": "15058",
+   "name": "Stewed Potatoes & Arrowroots",
+   "kcal": 90.0,
+   "protein": 1.9,
+   "fat": 2.1,
+   "carbs": 15.0
+  },
+  {
+   "code": "15059",
+   "name": "Mukimo wa Njahi (Black Beans, Green Bananas & Potatoes)",
+   "kcal": 164.0,
+   "protein": 9.5,
+   "fat": 0.6,
+   "carbs": 26.5
+  },
+  {
+   "code": "15060",
+   "name": "Githeri (Fresh beans and Maize)",
+   "kcal": 180.0,
+   "protein": 7.8,
+   "fat": 7.6,
+   "carbs": 15.1
+  },
+  {
+   "code": "15061",
+   "name": "Mashed Potato and Bananas",
+   "kcal": 179.0,
+   "protein": 2.3,
+   "fat": 8.5,
+   "carbs": 22.1
+  },
+  {
+   "code": "15062",
+   "name": "Mukimo wa Njahi (Raw & Ripe Bananas)",
+   "kcal": 151.0,
+   "protein": 6.4,
+   "fat": 0.6,
+   "carbs": 26.6
+  },
+  {
+   "code": "15063",
+   "name": "Groundnut Sauce",
+   "kcal": 298.0,
+   "protein": 10.6,
+   "fat": 23.4,
+   "carbs": 9.6
+  },
+  {
+   "code": "15064",
+   "name": "Vimumunya vya Chumvi (Pumpkin & Coconut Milk)",
+   "kcal": 72.0,
+   "protein": 1.3,
+   "fat": 4.9,
+   "carbs": 4.6
+  },
+  {
+   "code": "15065",
+   "name": "Vinolo (Banana and Maize Flour Ugali)",
+   "kcal": 124.0,
+   "protein": 2.2,
+   "fat": 0.9,
+   "carbs": 25.5
+  },
+  {
+   "code": "15066",
+   "name": "Biryani rice",
+   "kcal": 152.0,
+   "protein": 2.7,
+   "fat": 3.2,
+   "carbs": 27.9
+  },
+  {
+   "code": "15067",
+   "name": "Vimumunya vya Sukari (Sweetened Pumpkin & Coconut Milk)",
+   "kcal": 93.0,
+   "protein": 1.1,
+   "fat": 3.0,
+   "carbs": 14.5
+  },
+  {
+   "code": "15068",
+   "name": "Wukunu (Sweet potatoes & Dehulled Black Beans)",
+   "kcal": 94.0,
+   "protein": 4.1,
+   "fat": 0.6,
+   "carbs": 15.8
+  },
+  {
+   "code": "15069",
+   "name": "Mushenye (Green Maize and Sweet Potatoes)",
+   "kcal": 153.0,
+   "protein": 7.1,
+   "fat": 4.1,
+   "carbs": 17.6
+  },
+  {
+   "code": "15070",
+   "name": "Ingokho (Stewed Chicken)",
+   "kcal": 211.0,
+   "protein": 18.3,
+   "fat": 12.3,
+   "carbs": 6.4
+  },
+  {
+   "code": "15071",
+   "name": "Malesele (Cow Blood with Sour Milk)",
+   "kcal": 335.0,
+   "protein": 20.0,
+   "fat": 21.2,
+   "carbs": 15.4
+  },
+  {
+   "code": "15072",
+   "name": "Tsiswa (Stewed termites)",
+   "kcal": 515.0,
+   "protein": 31.6,
+   "fat": 38.8,
+   "carbs": 7.3
+  },
+  {
+   "code": "15073",
+   "name": "Ingokho (Fried Chicken)",
+   "kcal": 532.0,
+   "protein": 44.6,
+   "fat": 35.3,
+   "carbs": 9.1
+  },
+  {
+   "code": "15074",
+   "name": "Wali wa Kuchemshwa (Boiled Rice)",
+   "kcal": 138.0,
+   "protein": 2.7,
+   "fat": 2.0,
+   "carbs": 27.2
+  },
+  {
+   "code": "15075",
+   "name": "Wali wa Yasmin (Onion Fried Rice)",
+   "kcal": 185.0,
+   "protein": 3.2,
+   "fat": 5.1,
+   "carbs": 31.2
+  },
+  {
+   "code": "15076",
+   "name": "Stir-fried Spinach",
+   "kcal": 74.0,
+   "protein": 2.8,
+   "fat": 5.4,
+   "carbs": 2.0
+  },
+  {
+   "code": "15077",
+   "name": "Thabai / Thaa (Stinging Nettle Leaves)",
+   "kcal": 34.0,
+   "protein": 1.2,
+   "fat": 2.4,
+   "carbs": 1.9
+  },
+  {
+   "code": "15078",
+   "name": "Rhikhuvi (Stewed Cowpea Leaves)",
+   "kcal": 152.0,
+   "protein": 3.2,
+   "fat": 13.3,
+   "carbs": 3.5
+  },
+  {
+   "code": "15079",
+   "name": "Kunde and Mrenda (Stewed Cowpeas and Jute Mallow leaves)",
+   "kcal": 57.0,
+   "protein": 3.7,
+   "fat": 2.0,
+   "carbs": 4.4
+  },
+  {
+   "code": "15080",
+   "name": "Obwoba (Stewed Mushrooms in Peanut Butter)",
+   "kcal": 117.0,
+   "protein": 4.9,
+   "fat": 6.3,
+   "carbs": 8.3
+  },
+  {
+   "code": "15081",
+   "name": "Chai ya Maziwa (Mixed Tea)",
+   "kcal": 36.0,
+   "protein": 1.1,
+   "fat": 1.2,
+   "carbs": 5.4
+  },
+  {
+   "code": "15082",
+   "name": "Stewed Dried Fish",
+   "kcal": 330.0,
+   "protein": 25.7,
+   "fat": 23.2,
+   "carbs": 3.9
+  },
+  {
+   "code": "15083",
+   "name": "Kimanga cha Ndizi (Smoked Green Bananas and Kidney Beans)",
+   "kcal": 146.0,
+   "protein": 6.5,
+   "fat": 0.9,
+   "carbs": 24.1
+  },
+  {
+   "code": "15084",
+   "name": "Kimanga Cha Mihogo (Mashed Cassava and Pigeon Peas)",
+   "kcal": 194.0,
+   "protein": 4.8,
+   "fat": 0.6,
+   "carbs": 39.6
+  },
+  {
+   "code": "15085",
+   "name": "Ndoto (Sauteed Red Kidney Beans & Red Sorghum)",
+   "kcal": 193.0,
+   "protein": 5.7,
+   "fat": 7.9,
+   "carbs": 21.3
+  },
+  {
+   "code": "15086",
+   "name": "Muthokoi (Dehulled Maize and Beans)",
+   "kcal": 161.0,
+   "protein": 5.0,
+   "fat": 5.9,
+   "carbs": 19.8
+  },
+  {
+   "code": "15087",
+   "name": "Beef Stew",
+   "kcal": 181.0,
+   "protein": 17.7,
+   "fat": 10.4,
+   "carbs": 3.8
+  },
+  {
+   "code": "15088",
+   "name": "Munono (Cow blood, beef, cow fat)",
+   "kcal": 549.0,
+   "protein": 19.5,
+   "fat": 50.3,
+   "carbs": 4.6
+  },
+  {
+   "code": "15089",
+   "name": "Osarge Ogkole (Fresh blood and Fresh milk)",
+   "kcal": 81.0,
+   "protein": 6.1,
+   "fat": 3.1,
+   "carbs": 7.0
+  },
+  {
+   "code": "15090",
+   "name": "Kimanga cha Viazi Vitamu (Mashed Sweet Potato & Black Beans)",
+   "kcal": 112.0,
+   "protein": 5.4,
+   "fat": 0.5,
+   "carbs": 18.9
+  },
+  {
+   "code": "15091",
+   "name": "Kitojo (Sweet Potato Leaves)",
+   "kcal": 144.0,
+   "protein": 3.9,
+   "fat": 12.7,
+   "carbs": 1.4
+  },
+  {
+   "code": "15092",
+   "name": "Mchuzi wa Mbaazi (Pigeon Peas Stew)",
+   "kcal": 118.0,
+   "protein": 5.7,
+   "fat": 4.4,
+   "carbs": 11.0
+  },
+  {
+   "code": "15093",
+   "name": "Nchenga/ Nzenga (Crushed Maize)",
+   "kcal": 129.0,
+   "protein": 2.2,
+   "fat": 3.9,
+   "carbs": 20.3
+  },
+  {
+   "code": "15094",
+   "name": "Mseto wa Viazi (Potatoes in Rice)",
+   "kcal": 111.0,
+   "protein": 2.2,
+   "fat": 1.9,
+   "carbs": 21.1
+  },
+  {
+   "code": "15095",
+   "name": "Likhanga (Stewed Guinea Fowl)",
+   "kcal": 154.0,
+   "protein": 15.8,
+   "fat": 9.0,
+   "carbs": 2.0
+  },
+  {
+   "code": "15096",
+   "name": "Fried tilapia",
+   "kcal": 437.0,
+   "protein": 45.7,
+   "fat": 28.1,
+   "carbs": 0.3
+  },
+  {
+   "code": "15097",
+   "name": "Stewed Green Bananas",
+   "kcal": 84.0,
+   "protein": 1.0,
+   "fat": 3.8,
+   "carbs": 10.4
+  },
+  {
+   "code": "15098",
+   "name": "Stir Fried Beef",
+   "kcal": 255.0,
+   "protein": 26.7,
+   "fat": 14.1,
+   "carbs": 5.0
+  },
+  {
+   "code": "15099",
+   "name": "Stir Fried Goat Meat",
+   "kcal": 383.0,
+   "protein": 32.1,
+   "fat": 23.3,
+   "carbs": 10.4
+  },
+  {
+   "code": "15100",
+   "name": "Finger Millet Ugali",
+   "kcal": 120.0,
+   "protein": 2.9,
+   "fat": 0.7,
+   "carbs": 21.0
+  },
+  {
+   "code": "15101",
+   "name": "Omena wa Kukaangwa (Fried Omena)",
+   "kcal": 450.0,
+   "protein": 19.2,
+   "fat": 39.3,
+   "carbs": 4.6
+  },
+  {
+   "code": "15102",
+   "name": "Aluru (Stewed Quails)",
+   "kcal": 195.0,
+   "protein": 11.3,
+   "fat": 14.2,
+   "carbs": 5.2
+  },
+  {
+   "code": "15103",
+   "name": "Mashed Potatoes",
+   "kcal": 106.0,
+   "protein": 2.5,
+   "fat": 0.2,
+   "carbs": 22.8
+  },
+  {
+   "code": "15104",
+   "name": "Mashed Bananas",
+   "kcal": 81.0,
+   "protein": 1.2,
+   "fat": 0.3,
+   "carbs": 16.9
+  },
+  {
+   "code": "15105",
+   "name": "Enriched Mashed Potatoes",
+   "kcal": 141.0,
+   "protein": 2.0,
+   "fat": 6.2,
+   "carbs": 18.6
+  },
+  {
+   "code": "15106",
+   "name": "Enriched Mashed Bananas",
+   "kcal": 136.0,
+   "protein": 1.0,
+   "fat": 7.8,
+   "carbs": 14.3
+  },
+  {
+   "code": "15107",
+   "name": "Stewed Nile Perch",
+   "kcal": 125.0,
+   "protein": 14.3,
+   "fat": 6.3,
+   "carbs": 2.5
+  },
+  {
+   "code": "15108",
+   "name": "Stewed Goat Meat",
+   "kcal": 222.0,
+   "protein": 17.1,
+   "fat": 14.6,
+   "carbs": 5.2
+  },
+  {
+   "code": "15109",
+   "name": "Pan Fried Sweet Potatoes",
+   "kcal": 248.0,
+   "protein": 3.1,
+   "fat": 13.9,
+   "carbs": 25.3
+  },
+  {
+   "code": "15110",
+   "name": "Potato Chips",
+   "kcal": 326.0,
+   "protein": 4.8,
+   "fat": 13.6,
+   "carbs": 44.4
+  },
+  {
+   "code": "15111",
+   "name": "Kimito (Mashed Beans & Potatoes)",
+   "kcal": 127.0,
+   "protein": 5.7,
+   "fat": 0.8,
+   "carbs": 21.6
+  },
+  {
+   "code": "15112",
+   "name": "Arrowroot Stew",
+   "kcal": 91.0,
+   "protein": 1.9,
+   "fat": 2.3,
+   "carbs": 14.9
+  },
+  {
+   "code": "15113",
+   "name": "Sweet Potatoes with Peanut Butter",
+   "kcal": 89.0,
+   "protein": 2.2,
+   "fat": 4.4,
+   "carbs": 9.3
+  },
+  {
+   "code": "15114",
+   "name": "Black Bean Stew (Dolichos/ Njahi Stew)",
+   "kcal": 62.0,
+   "protein": 3.6,
+   "fat": 1.3,
+   "carbs": 7.7
+  },
+  {
+   "code": "15115",
+   "name": "Bean Stew with Milk and Cream",
+   "kcal": 139.0,
+   "protein": 7.2,
+   "fat": 4.5,
+   "carbs": 14.3
+  },
+  {
+   "code": "15116",
+   "name": "Mcheleng (Rice with Milk)",
+   "kcal": 176.0,
+   "protein": 3.9,
+   "fat": 5.7,
+   "carbs": 27.2
+  },
+  {
+   "code": "15117",
+   "name": "Pan Fried Arrowroots",
+   "kcal": 181.0,
+   "protein": 4.1,
+   "fat": 5.2,
+   "carbs": 28.3
+  },
+  {
+   "code": "15118",
+   "name": "Nyenyi (Mashed Pigeon Peas & Green Maize)",
+   "kcal": 125.0,
+   "protein": 4.9,
+   "fat": 2.3,
+   "carbs": 17.8
+  },
+  {
+   "code": "15119",
+   "name": "Finger Millet and Sorghum Porridge",
+   "kcal": 74.0,
+   "protein": 2.7,
+   "fat": 2.2,
+   "carbs": 9.7
+  },
+  {
+   "code": "15120",
+   "name": "Mashed Pumpkin and Black Nightshade Leaves",
+   "kcal": 67.0,
+   "protein": 3.8,
+   "fat": 2.4,
+   "carbs": 4.9
+  },
+  {
+   "code": "15121",
+   "name": "Enriched Matoke",
+   "kcal": 111.0,
+   "protein": 2.4,
+   "fat": 3.5,
+   "carbs": 15.8
+  },
+  {
+   "code": "15122",
+   "name": "Oatmeal",
+   "kcal": 83.0,
+   "protein": 2.4,
+   "fat": 1.7,
+   "carbs": 12.9
+  },
+  {
+   "code": "15123",
+   "name": "Oat Porridge (Uji wa Shayiri)",
+   "kcal": 86.0,
+   "protein": 1.9,
+   "fat": 1.6,
+   "carbs": 15.3
+  },
+  {
+   "code": "15124",
+   "name": "Enriched Mandazi (East African Doughnuts; Enriched)",
+   "kcal": 379.0,
+   "protein": 7.6,
+   "fat": 16.1,
+   "carbs": 49.9
+  },
+  {
+   "code": "15125",
+   "name": "Basic Mandazi (East African Doughnuts; Basic)",
+   "kcal": 340.0,
+   "protein": 6.4,
+   "fat": 12.9,
+   "carbs": 48.7
+  },
+  {
+   "code": "15126",
+   "name": "Stewed Split Dal",
+   "kcal": 69.0,
+   "protein": 3.7,
+   "fat": 1.9,
+   "carbs": 8.1
+  },
+  {
+   "code": "15127",
+   "name": "Potato Curry",
+   "kcal": 145.0,
+   "protein": 2.2,
+   "fat": 7.0,
+   "carbs": 17.3
+  },
+  {
+   "code": "15128",
+   "name": "Peas and Brinjal Curry",
+   "kcal": 131.0,
+   "protein": 4.2,
+   "fat": 8.5,
+   "carbs": 6.6
+  },
+  {
+   "code": "15129",
+   "name": "Steamed Rice (Wali wa Mvuke)",
+   "kcal": 121.0,
+   "protein": 2.6,
+   "fat": 0.3,
+   "carbs": 26.7
+  },
+  {
+   "code": "15130",
+   "name": "Rotli (Indian Chapati)",
+   "kcal": 374.0,
+   "protein": 8.0,
+   "fat": 16.7,
+   "carbs": 43.8
+  },
+  {
+   "code": "15131",
+   "name": "Potato Bhajia",
+   "kcal": 471.0,
+   "protein": 8.6,
+   "fat": 31.0,
+   "carbs": 37.1
+  },
+  {
+   "code": "15132",
+   "name": "Chaas (Diluted Yoghurt)",
+   "kcal": 60.0,
+   "protein": 2.0,
+   "fat": 2.2,
+   "carbs": 8.0
+  },
+  {
+   "code": "15133",
+   "name": "Siro (Semolina & Nuts)",
+   "kcal": 412.0,
+   "protein": 4.3,
+   "fat": 26.1,
+   "carbs": 39.4
+  },
+  {
+   "code": "15134",
+   "name": "Minced Meat Balls",
+   "kcal": 157.0,
+   "protein": 8.1,
+   "fat": 5.4,
+   "carbs": 18.6
+  },
+  {
+   "code": "15136",
+   "name": "Wheat Flour Porridge (Uji wa Ngano)",
+   "kcal": 111.0,
+   "protein": 2.5,
+   "fat": 3.9,
+   "carbs": 16.1
+  },
+  {
+   "code": "15137",
+   "name": "Okra Meat Dish",
+   "kcal": 94.0,
+   "protein": 8.2,
+   "fat": 5.1,
+   "carbs": 3.2
+  },
+  {
+   "code": "15138",
+   "name": "Hydrabadi Biryani",
+   "kcal": 195.0,
+   "protein": 8.2,
+   "fat": 8.3,
+   "carbs": 21.4
+  },
+  {
+   "code": "15139",
+   "name": "Chick Peas Curry",
+   "kcal": 126.0,
+   "protein": 6.0,
+   "fat": 5.1,
+   "carbs": 10.3
+  },
+  {
+   "code": "15140",
+   "name": "Bhature (Fried Indian Bread)",
+   "kcal": 337.0,
+   "protein": 5.9,
+   "fat": 18.5,
+   "carbs": 35.9
+  },
+  {
+   "code": "15141",
+   "name": "Pumpkins with Peanut Butter",
+   "kcal": 86.0,
+   "protein": 2.6,
+   "fat": 5.5,
+   "carbs": 5.4
+  },
+  {
+   "code": "15142",
+   "name": "Firinda (Skinned bean Stew)",
+   "kcal": 93.0,
+   "protein": 5.2,
+   "fat": 2.3,
+   "carbs": 10.2
+  }
+ ]
+}

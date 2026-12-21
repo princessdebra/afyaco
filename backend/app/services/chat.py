@@ -9,7 +9,7 @@ from app.models.chat import ChatMessage, ChatSenderRole
 from app.models.consultation import Consultation
 from app.models.user import User, UserRole
 
-STAFF_ROLES = (UserRole.PROVIDER_PARTICIPANT, UserRole.CLINICIAN, UserRole.MINET_OPS, UserRole.TENANT_ADMIN)
+STAFF_ROLES = (UserRole.PROVIDER_PARTICIPANT, UserRole.CLINICIAN, UserRole.INSURER_OPS, UserRole.TENANT_ADMIN)
 
 
 def authorize_consultation_access(
@@ -33,7 +33,7 @@ def authorize_consultation_access(
     elif role in (UserRole.PROVIDER_PARTICIPANT, UserRole.CLINICIAN):
         if user.provider_id != appointment.provider_id:
             raise HTTPException(status.HTTP_403_FORBIDDEN, "Not your consultation")
-    elif role not in (UserRole.MINET_OPS, UserRole.TENANT_ADMIN):
+    elif role not in (UserRole.INSURER_OPS, UserRole.TENANT_ADMIN):
         raise HTTPException(status.HTTP_403_FORBIDDEN, "Not permitted")
 
     return consultation, appointment
