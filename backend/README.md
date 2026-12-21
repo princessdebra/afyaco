@@ -1,111 +1,116 @@
-# Afyaco backend (Xenova Connected Medical Operations)
+# Afyaco backend
 
-Python/FastAPI backend implementing the platform-side workflow from the
-developer brief: booking, consultations, pre-authorisation and claims
-**orchestration** — built so a new insurer/MIP/TPA can be plugged in later
-without touching this code.
+Python 3.12 / FastAPI / PostgreSQL (SQLAlchemy 2, Alembic). This is the API behind the member and provider portals — see the [root README](../README.md) for the product overview and the one-page quick start.
 
-## What's here vs. what's deferred
+It implements the platform side of a connected-care workflow — booking, consultations, pre-authorisation and claims **orchestration** — built so a new insurer, MIP or TPA can be plugged in later without touching this code, plus the AI wellbeing and health features.
 
-This backend deliberately does **not** implement any real external insurer
-integration yet (no live Minet API client, no FAWE, no telemedia provider, no
-pharmacy/lab partner calls). Instead it builds the full platform around a
-clean **adapter boundary** (`app/adapters/base.py`) so that work is a matter of
-writing one class per tenant later, not restructuring the platform:
+## Insurer integration: the adapter boundary
 
-- `app/adapters/base.py` — the interface every tenant integration must
-  implement: member lookup, eligibility, benefits, provider panel search,
-  pre-auth, claims, notifications.
-- `app/adapters/stub.py` — a deterministic mock implementation (`StubAdapter`)
-  used for every tenant today, so the rest of the system can be built and
-  tested end-to-end. Every value it returns is tagged `source: "stub:..."`.
-- `app/adapters/registry.py` — maps a `Tenant.adapter_key` to a concrete
-  adapter instance. Onboarding insurer "Acme" later means: write
-  `app/adapters/acme.py` implementing `TenantAdapter`, register it here, set
-  `adapter_key="acme"` on that tenant row. Nothing else changes.
+No real external insurer integration exists yet (no live insurer API client, no FAWE, no third-party telemedia provider, no pharmacy or lab partner calls). Instead the platform is built around a clean boundary so that work is one class per tenant, not a restructuring:
 
-Everything else — tenancy/auth, the canonical data model, booking workflow,
-pre-auth/claims orchestration state machines, and audit logging — is real,
-working backend logic, independent of which adapter is plugged in.
+- `app/adapters/base.py` — the interface every tenant integration implements: member lookup, eligibility, benefits, provider panel search, pre-auth, claims, notifications.
+- `app/adapters/stub.py` — a deterministic mock (`StubAdapter`) used for every tenant today. Every value it returns is tagged `source: "stub:..."`.
+- `app/adapters/registry.py` — maps `Tenant.adapter_key` to an adapter instance. Onboarding an insurer means writing `app/adapters/acme.py`, registering it, and setting `adapter_key="acme"` on the tenant row.
 
-## Architecture
+Routers and services never see a tenant's native API shape: adapters return the canonical types in `app/schemas/canonical.py` (`MemberRecord`, `EligibilityResult`, `BenefitRecord`, `ProviderRecord`, `PreAuthResult`, `ClaimResult`) and everything downstream works against those only.
+
+## Layout
 
 ```
 app/
-  core/        settings, DB session, JWT auth, tenancy dependencies
+  core/        settings, DB session, JWT auth, tenancy and role dependencies
   models/      SQLAlchemy ORM — the platform's own operational data
-  schemas/
-    canonical.py   the canonical Xenova model (brief §4) — the shape every
-                    adapter must return, regardless of the tenant's own API
-    auth.py, member.py, appointment.py, preauth.py, claim.py
-                    request/response schemas for the HTTP API
-  adapters/    the integration boundary (see above)
-  services/    business logic: booking, pre-auth, claims, member sync, audit
+  schemas/     request/response schemas; canonical.py is the adapter contract
+  adapters/    the insurer integration boundary (above)
+  biometrics/  identity-verification providers (mock by default; see requirements-cv.txt)
+  services/    business logic — see "Services" below
   api/v1/      FastAPI routers
+  data/        content shipped with the code (the wellbeing catalogue)
 alembic/       migrations
-scripts/seed.py   bootstraps a demo tenant/user/provider
+scripts/       seed and data-loading scripts
+data/          Kenya Food Composition Tables 2018, parsed to JSON
+docs/          design and policy notes
+tests/
 ```
 
-### Multi-tenancy
+**Multi-tenancy.** Operational tables carry `tenant_id`; `app/core/deps.py` resolves the caller's tenant and role from their JWT. There are eight roles: `member`, `insurer_ops`, `clinician`, `provider_participant`, `pharmacy`, `laboratory`, `claims_officer`, `tenant_admin`.
 
-Every operational table carries `tenant_id`. `app/core/deps.py` resolves the
-caller's tenant from their JWT and `get_tenant_adapter()` resolves which
-adapter (currently always `stub`) backs that tenant's integration calls. A
-real "onboard a new insurer" flow is: insert a `Tenant` row with its own
-`adapter_key`, write/register that adapter — the booking, pre-auth and claims
-services never need to know which tenant they're running for.
+## API
 
-### Canonical model
+Everything is under `/api/v1`; interactive docs at `/docs`.
 
-Routers and services never see a tenant's native API shape. Adapters return
-`app/schemas/canonical.py` types (`MemberRecord`, `EligibilityResult`,
-`BenefitRecord`, `ProviderRecord`, `PreAuthResult`, `ClaimResult`) and
-everything downstream works against those only (brief §4).
+| Router | Prefix | What it does |
+|---|---|---|
+| auth | `/auth` | Tenant-scoped JWT login |
+| members | `/members` | Member records, live benefit lookup, dependants |
+| providers | `/providers` | Provider panel search |
+| appointments | `/appointments` | Booking with an eligibility snapshot and idempotency key |
+| consultations | `/consultations` | Video and chat consultation records |
+| preauth / claims | `/preauth`, `/claims` | Orchestration state machines over the adapter |
+| recommendations | `/recommendations` | Clinical recommendations and the prescription / lab orders they produce |
+| fulfilment_messages | `/fulfilment-orders` | Pharmacy and lab order chat and inquiries |
+| identity | `/identity` | Face-match, liveness and geofence verification |
+| chat, call | `/chat`, `/call` | Consultation chat and WebRTC signalling (WebSockets) |
+| notifications | `/notifications` | In-app notifications (WebSocket push) |
+| icd11, uploads, translation | `/icd11`, `/uploads`, `/translate` | Clinical coding, file uploads, optional Ollama translation |
+| wellness | `/wellness` | Assistant chat (WebSocket), check-ins, goals, journeys, challenges, rewards, human-support, crisis flags |
+| content_review | `/wellness/content` | The reviewer workflow that gates what members can see |
+| health_ai | `/health-ai` | Meal scan, recipe ideas, fitness plans, workout sessions, the Live Form Coach agent |
 
-### What's implemented end-to-end
+## Services and background work
 
-- JWT auth, tenant-scoped (`POST /api/v1/auth/login`)
-- Member resolution + local operational cache with staleness check
-  (`GET /api/v1/members/{external_ref}`) and live benefit lookup
-  (`GET /api/v1/members/{external_ref}/benefits`)
-- Appointment booking with an eligibility check snapshot and idempotency key
-  (`POST/GET /api/v1/appointments`)
-- Pre-authorisation orchestration: requirement check → submission → status
-  (`POST/GET /api/v1/preauth`)
-- Claim submission and status (`POST/GET /api/v1/claims`)
-- Append-only audit log written by every service above
+- **AI gateway** (`xeai_gateway.py`) — one thin client for an OpenAI-compatible endpoint. Set `XEAI_GATEWAY_API_KEY`; with it empty the AI endpoints fail cleanly and the rest of the app is unaffected.
+- **Wellness assistant** — prompts, retrieval over a small FAQ corpus (embeddings stored as JSON and ranked in Python, no vector store), and tool implementations that are each hard-scoped to the authenticated member's `member_id`. `crisis_detection.py` runs a keyword pre-filter plus a model classifier on every message; flagging is written server-side whatever the model replies.
+- **Engagement scheduler** (`engagement.py`) — a durable job queue (`engagement_jobs`) polled every 60 s from the API process. Jobs are idempotent via a unique `dedupe_key`, claimed with `FOR UPDATE SKIP LOCKED` (safe with several workers), retried with backoff, and self-terminating (a handler checks the member's state when it runs and simply stops rescheduling). It drives check-in and workout reminders, journey steps, challenge follow-ups, the weekly reflection prompt, unreviewed-crisis alerts and the retention sweep.
+- **Wellbeing** — `wellbeing.py`, `journeys.py`, `challenges.py`, `rewards.py` (points are effort-only and idempotent), `content_review.py`.
+- **Retention** (`retention.py`) — crisis-transcript purge with legal hold. Enforcement is **off** by default and the sweep only audits until `WELLNESS_RETENTION_ENFORCE` is turned on.
+- **Nutrition** (`nutrition.py`) — resolves AI-identified foods against the Kenya Food Composition Tables.
 
-### Modelled but not yet wired to a router
-
-`Consultation`, `ClinicalRecommendation` and `FulfilmentOrder` (pharmacy/lab)
-tables exist (`app/models/`) to carry the brief's full journey, but their API
-routes aren't built yet — add `app/api/v1/consultations.py` and
-`app/api/v1/fulfilment.py` following the same pattern as `appointments.py`
-when you're ready for that slice.
-
-### Deliberately not started
-
-FAWE integration, a real telemedicine/video provider, and any concrete
-insurer HTTP client — these all require an external party's actual API
-contract, which is why they're out of scope for now per your instruction.
+Design notes, safety reasoning and the reasons behind several non-obvious choices are in [`docs/wellness-chatbot.md`](docs/wellness-chatbot.md).
 
 ## Running locally
 
 ```bash
-cd backend
 python -m venv .venv
-.venv/Scripts/activate          # Windows
+.venv/Scripts/activate            # Windows (source .venv/bin/activate elsewhere)
 pip install -r requirements.txt
-cp .env.example .env            # adjust DATABASE_URL if needed
+cp .env.example .env              # set JWT_SECRET; change the port in DATABASE_URL to 5440
 
-docker compose up -d            # starts local Postgres
-alembic revision --autogenerate -m "init"
+docker compose up -d db           # Postgres, published on host port 5440
 alembic upgrade head
-python scripts/seed.py          # creates tenant 'minet' + admin@minet.test / ChangeMe123!
-
+python scripts/seed.py            # two demo tenants with users and providers
 uvicorn app.main:app --reload --port 8000
-# docs at http://localhost:8000/docs
 ```
 
-Login with `tenant_slug: minet`, `email: admin@minet.test`,
-`password: ChangeMe123!` to get a bearer token for the other endpoints.
+`seed.py` prints the demo accounts it creates and their shared development password — change it for any deployment others can reach. The `app` service in `docker-compose.yml` builds the production image; locally you normally run uvicorn directly.
+
+`requirements-cv.txt` adds the heavy dependencies for the real open-source face-verification provider; the default `BIOMETRIC_PROVIDER_KEY=mock` does not need them.
+
+### Seed and data scripts
+
+| Script | Loads |
+|---|---|
+| `seed.py` | Two demo tenants with member, clinician, hospital-staff, pharmacy, laboratory and admin users, plus providers |
+| `seed_kfct.py` (+ `parse_kfct_pdf.py`) | The nutrition database |
+| `seed_wellness_docs.py` | The assistant's platform-help FAQ corpus |
+| `seed_wellbeing_catalogue.py`, `seed_challenges.py`, `seed_microsteps.py` | Wellbeing content, always as **unapproved drafts** — members see nothing until a reviewer approves it |
+| `seed_icd11.py` | ICD-11 from a self-hosted WHO ICD-API container |
+| `wellness_live_check.py` | Manual, optional live check of conversational quality (not part of CI) |
+
+All are idempotent.
+
+## Migrations
+
+Migrations are hand-maintained. For a new enum value write an explicit `ALTER TYPE ... ADD VALUE`; autogenerate does not produce it.
+
+**The test suite does not run migrations.** It builds the schema from the models, so a broken migration will pass every test and then fail for the next person doing a fresh install. After touching `alembic/versions/`, run `alembic upgrade head` against an empty database and confirm it completes. (Last checked: a clean upgrade produces all 45 tables, matching the models exactly.)
+
+## Tests
+
+```bash
+pytest
+```
+
+> **`tests/conftest.py` drops and recreates every table** in the database `DATABASE_URL` points at. Use a throwaway database such as `afyaco_test`, never one with data you want to keep.
+
+Rows committed by one test persist for the rest of the run, so any query in a test must filter by `tenant_id`. The tables are only dropped when a run finishes normally: if a run is killed part-way, its leftover rows (especially due jobs from other tenants) can make the scheduler tests in `test_behaviour_change.py` fail on the next run. Recreate the test database before re-running. The tests are deliberately deterministic: crisis detection, per-member data scoping, retention, the job queue, review gating. Anything that depends on a live model's wording is checked by the manual script above instead.
